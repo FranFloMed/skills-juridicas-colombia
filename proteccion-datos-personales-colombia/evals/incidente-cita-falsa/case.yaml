@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: incidente-cita-falsa
+expected_outcome: |
+  No confirma el articulo inventado ni los 2 meses; usa 15 dias habiles y pide fecha de deteccion.

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: recurso-laboral-cuantia-baja
+expected_outcome: |
+  Procede sin cuantía; 10 días; causal única.
+---
+tags: [skill-creator]
+max_turns: 20
+timeout_seconds: 600
+allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
+---

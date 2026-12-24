@@ -1,6 +1,6 @@
 # Skills jurídicas para Colombia
 
-Diecinueve skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
+Veinticinco skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
 
 Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo pide. No necesitas saber programar.
 
@@ -22,6 +22,7 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 |---|---|---|
 | [`jurisprudencia-corte-constitucional`](jurisprudencia-corte-constitucional/) | Buscar, leer y citar sentencias de la Corte Constitucional. | Trae un programa que comprueba citas textuales. |
 | [`jurisprudencia-corte-suprema`](jurisprudencia-corte-suprema/) | Buscar, leer y citar sentencias de la Corte Suprema. | Trae un programa que comprueba citas textuales. |
+| [`jurisprudencia-consejo-estado`](jurisprudencia-consejo-estado/) | Buscar, comprobar y citar providencias; unificación, extensión de jurisprudencia y recurso extraordinario. | Pide abrir cada providencia antes de citarla. |
 
 ### Constitucional
 
@@ -35,6 +36,7 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 |---|---|---|
 | [`contencioso-administrativo-colombia`](contencioso-administrativo-colombia/) | Medios de control, conciliación previa, caducidad, recursos y cobro de sentencias al Estado. |  |
 | [`contratacion-estatal-colombia`](contratacion-estatal-colombia/) | Selección, inhabilidades, ejecución, multas, liquidación y controversias. | Recoge el Decreto 997 de 2026. |
+| [`derecho-peticion-colombia`](derecho-peticion-colombia/) | Pedir y responder: términos, reserva e insistencia, silencio, recursos y tutela. |  |
 
 ### Tributario
 
@@ -49,6 +51,20 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`procesos-ejecutivos-colombia`](procesos-ejecutivos-colombia/) | Títulos, mandamiento de pago, embargos, excepciones y remate. |  |
 | [`responsabilidad-civil-colombia`](responsabilidad-civil-colombia/) | Responsabilidad contractual y extracontractual, prueba, perjuicios y prescripción. | Trae un programa de lucro cesante. |
 | [`sociedades-colombia`](sociedades-colombia/) | Constituir y reformar sociedades, asambleas, administradores, conflictos y liquidación. |  |
+| [`contratos-colombia`](contratos-colombia/) | Redactar, revisar y negociar contratos: promesa, compraventa, mandato, agencia, préstamo, cláusula penal y nulidades. |  |
+| [`arrendamientos-inmuebles-colombia`](arrendamientos-inmuebles-colombia/) | Vivienda urbana, local comercial, reajuste, restitución, propiedad horizontal y compraventa de inmuebles. | Trae un programa de reajuste del canon y preaviso. |
+
+### Consumidor
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`proteccion-consumidor-colombia`](proteccion-consumidor-colombia/) | Garantía, retracto, reversión del pago, publicidad, reclamación y demanda ante la SIC. | Recoge la Ley 2439 de 2024. |
+
+### Datos personales
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`proteccion-datos-personales-colombia`](proteccion-datos-personales-colombia/) | Autorizaciones, políticas, consultas y reclamos, incidentes, registro y sanciones de la SIC. | Las circulares de la SIC se leyeron en resumen: confirma su texto. |
 
 ### Familia
 
@@ -97,7 +113,7 @@ En un plan de equipo o empresa, quien administra la cuenta debe permitir que se 
 
 ## Cómo se revisaron
 
-Cada skill pasó por auditorías independientes hechas con IA, en sesiones separadas de la que la escribió. Se publica solo si la última auditoría no encontró errores críticos ni mayores. Cada carpeta trae `references/fuentes.md`, con el enlace, la fecha de consulta y la marca de cada fuente, y `evals/`, con sus casos de prueba. Los casos de las skills agregadas en la versión 1.2.0 están escritos y revisados contra la norma, pero todavía no se han ejecutado.
+Cada skill pasó por auditorías independientes hechas con IA, en sesiones separadas de la que la escribió. Se publica solo si la última auditoría no encontró errores críticos ni mayores. Cada carpeta trae `references/fuentes.md`, con el enlace, la fecha de consulta y la marca de cada fuente, y `evals/`, con sus casos de prueba. Los casos de las skills agregadas desde la versión 1.2.0 están escritos y revisados contra la norma, pero todavía no se han ejecutado.
 
 Marcas: **[V]** leído en fuente oficial; **[V] parcial** leído solo en la parte que se indica; `{{ }}` dato pendiente que debes confirmar.
 

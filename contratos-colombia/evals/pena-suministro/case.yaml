@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pena-suministro
+expected_outcome: |
+  Objeta la multa (tope y naturaleza de interés de mora) y el plazo de 90 días, con texto alternativo.

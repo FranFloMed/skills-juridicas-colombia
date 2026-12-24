@@ -1,0 +1,1 @@
+Caso ficticio para probar la skill; ninguna persona ni empresa es real. Un tribunal administrativo confirmó en segunda instancia la negativa de una reliquidación pensional (nulidad y restablecimiento). Yo apelé. Las pretensiones son de unos 30 salarios mínimos. Un colega me dice que no cabe recurso de unificación por la cuantía y que, de caber, son 5 días. ¿Es así?

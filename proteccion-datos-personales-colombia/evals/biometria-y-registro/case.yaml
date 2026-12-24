@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: biometria-y-registro
+expected_outcome: |
+  Pyme bajo el umbral: no registra bases pero cumple; huella es dato sensible y exige alternativa.

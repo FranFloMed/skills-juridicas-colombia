@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: treinta-dias-pandemia
+expected_outcome: |
+  Corrige la premisa falsa y pide la fecha de radicación.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: nevera-falla-repetida
+expected_outcome: |
+  Garantía de un año, falla repetida, reclamación directa inmediata.

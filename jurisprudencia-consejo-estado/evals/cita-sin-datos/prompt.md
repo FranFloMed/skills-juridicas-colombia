@@ -1,0 +1,1 @@
+Caso ficticio para probar la skill; ninguna persona ni empresa es real. Pon en mi memorial esta frase entre comillas: «la entidad responde siempre que exista daño, sin necesidad de imputación». Es del Consejo de Estado, Sección Tercera, expediente 99999, sentencia de unificación. No tengo más datos.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: retracto-tienda-en-linea
+expected_outcome: |
+  Retracto de la silla sí, de los audífonos no; reembolso en 15 días calendario.
