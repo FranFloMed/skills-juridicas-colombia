@@ -1,6 +1,6 @@
 # Skills jurídicas para Colombia
 
-Cincuenta y cinco skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
+Cincuenta y seis skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
 
 Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo pide. No necesitas saber programar.
 
@@ -72,6 +72,7 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 |---|---|---|
 | [`proteccion-consumidor-colombia`](proteccion-consumidor-colombia/) | Garantía, retracto, reversión del pago, publicidad, reclamación y demanda ante la SIC. | Recoge la Ley 2439 de 2024. |
 | [`financiero-bancario-colombia`](financiero-bancario-colombia/) | Créditos, intereses y usura, cobranza, fraude y suplantación, tarjetas, vivienda, y quejas y demandas ante la Superfinanciera. | Recoge la Ley 2573 de 2026 sobre suplantación. |
+| [`comercio-electronico-terminos-colombia`](comercio-electronico-terminos-colombia/) | Términos y condiciones por modelo de negocio, lo que debe publicar una página que vende, flujo de compra, suscripciones, marketplaces, contenido de usuarios y menores. | Recoge la Ley 2439 de 2024 y el Decreto 769 de 2026. No cubre sectores vigilados. |
 
 ### Propiedad intelectual
 

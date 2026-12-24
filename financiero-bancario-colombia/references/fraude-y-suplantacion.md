@@ -103,7 +103,7 @@ responsabilidades propias de Bre-B. Rigen lo de las secciones 3 a 5 y el contrat
   https://www.banrep.gov.co/sites/default/files/reglamentacion/archivos/compendio-dsp-465.pdf
 - https://banrep.gov.co/es/noticias/breb-b-novedades-regulatorias
 La reversión del art. 51 de la Ley 1480 **no** es la vía para una transferencia entre personas: exige
-venta de bienes a distancia (ver `pagos-tarjetas-libranza-seguros-captacion.md`).
+compra a distancia (ver `pagos-tarjetas-libranza-seguros-captacion.md`).
 
 ## 7. Prueba que se pide a la entidad
 

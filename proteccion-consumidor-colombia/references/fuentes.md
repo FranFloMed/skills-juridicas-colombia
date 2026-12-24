@@ -10,7 +10,7 @@ Los PDF de la biblioteca de la Rama Judicial traen el texto **como se expidió**
 | Ley 1480 con notas | Notas en arts. 56, 58, 59 y otros | https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_1480_2011.htm | [V] parcial: solo etiquetas, hasta el art. 59 |
 | Ley 2439 de 2024 | Reforma arts. 5, 45, 47, 50 y 59 | SIDN + `LEYES%202024/Ley%202439%20de%202024.pdf` | [V] |
 | Ley 2444 de 2025 | Art. 58 par. 2, llamamiento en garantía | SIDN + `LEYES%202025/Ley%202444%20de%202025.pdf` | [V] |
-| C-192 de 2026, M.P. Jorge Enrique Ibáñez Najar, 24 jun 2026 | Reembolso en 15 días para todo retracto | https://www.corteconstitucional.gov.co/relatoria/2026/c-192-26.htm | [V] parcial: resolutiva y regla leídas; es decisión de exequibilidad condicionada |
+| C-192 de 2026, M.P. Jorge Enrique Ibáñez Najar, 24 jun 2026 | Reembolso en 15 días para todo retracto | https://www.corteconstitucional.gov.co/relatoria/2026/c-192-26.htm | [V] parcial: resolutiva, regla y párr. 98; es decisión de exequibilidad condicionada |
 | Ley 1564 de 2012 (CGP) | Arts. 20, 24, 25, 33, 73, 206, 369, 390, 391 y 626 | SIDN + `LEYES%202012/Ley%201564%20de%202012.pdf` | [V] texto original |
 | Ley 1563 de 2012 | Art. 118: deroga el num. 12 del art. 43 de la Ley 1480 | SIDN + `LEYES%202012/Ley%201563%20de%202012.pdf` | [V] parcial: art. 118, texto original |
 | Ley 2220 de 2022 | Art. 56, suspensión por conciliación | SIDN + `LEYES%202022/Ley%202220%20de%202022.pdf` | [V] parcial, texto original |

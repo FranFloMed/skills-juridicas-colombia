@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: suscripcion-permanencia-limite
+expected_outcome: |
+  Tabla de correcciones con artículo y texto nuevo; documento aparte de renovación; deberes por menores.

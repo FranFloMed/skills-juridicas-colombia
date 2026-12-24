@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tienda-instagram
+expected_outcome: |
+  Términos completos en lenguaje sencillo y lista de publicación con artículos, sin cláusulas abusivas.

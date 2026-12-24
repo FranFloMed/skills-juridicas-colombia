@@ -19,8 +19,9 @@ Cesionario: {{ }}.
 9. Controversias: {{ }}.
 Fecha y firmas.
 ```
-Norma: Ley 23, art. 183; Decisión 351, arts. 11 y 31. Si se omite el plazo, la cesión queda en
-5 años; si se omite el territorio, en el país donde se hace.
+Norma: Ley 23, art. 183 (texto de la Ley 1955 de 2019, art. 181); Decisión 351, arts. 11 y 31. Si se omite el plazo, la cesión queda en
+5 años; si se omite el territorio, en el país donde se hace. No escribas «toda obra futura» ni «todo medio conocido
+o por conocer»: es ineficaz. Enumera las modalidades.
 
 ## B. Licencia (obra, software o marca)
 ```

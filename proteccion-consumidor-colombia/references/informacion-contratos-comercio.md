@@ -74,10 +74,9 @@ la redacción corregida.
 - Plazo: **5 días hábiles** desde la entrega del bien o, en servicios, desde la celebración.
 - Se devuelve el producto por los mismos medios y en las mismas condiciones; **el consumidor paga el
   transporte**.
-- Se reintegra lo que el consumidor pagó (art. 47 inc. 1). La frase que prohibía descuentos y
-  retenciones estaba en el inciso final que sustituyó la Ley 2439 art. 3:
-  `{{ confirmar en texto consolidado antes de citarla como vigente }}`. No apliques descuentos sin norma
-  que los permita.
+- Se reintegra lo que el consumidor pagó (art. 47 inc. 1), **sin descuentos ni retenciones**: la Ley 2439
+  art. 3 cambió el inciso final que lo decía, pero la C-192 de 2026 (párr. 98) señala que esa obligación se
+  mantiene. No se descuenta la comisión de la pasarela.
 - Excepciones: servicio ya comenzado con acuerdo del consumidor; precio sujeto a fluctuaciones
   financieras; bienes hechos a la medida o personalizados; bienes que no puedan devolverse o se deterioren
   rápido; apuestas y loterías; perecederos; bienes de uso personal.
@@ -90,7 +89,8 @@ la redacción corregida.
   art. 3 habla del instrumento de pago o el medio acordado: ofrece las opciones y respeta la elección.
 
 ## 6. Reversión del pago (art. 51; Decreto 587 de 2016, en el Decreto 1074 de 2015, arts. 2.2.2.51.1 y ss.)
-- Requiere venta de bienes por comercio electrónico o televenta (internet, PSE, centro de llamadas,
+- El art. 51 habla de «ventas de bienes»; el reglamento, de «bienes o servicios» (D. 1074 art. 2.2.2.51.1): no la
+  descartes solo porque se compró un servicio. Requiere compra por comercio electrónico o televenta (internet, PSE, centro de llamadas,
   tienda virtual) **y** pago con instrumento electrónico.
 - Causales: fraude; operación no solicitada; producto no recibido; no corresponde a lo pedido;
   defectuoso.

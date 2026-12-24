@@ -41,14 +41,18 @@ revive obras que ya estaban en dominio público (art. 14).
 ## 4. Titularidad y contratos
 - Obra por encargo o laboral: ver SKILL.md, paso 2 (Ley 23, art. 20). El titular así presumido puede
   ejercer acciones de protección de derechos morales avisando al autor.
-- Cesión (Ley 23, art. 183, mod. Ley 1450, art. 30):
-  - Se limita a las modalidades, tiempo y territorio pactados; sin tiempo, 5 años; sin territorio, el
+- Cesión **y licencia** (Ley 23, art. 183, texto vigente del art. 181 de la Ley 1955 de 2019; antes, Ley 1450,
+  art. 30):
+  - Se limita a las modalidades de explotación, tiempo y territorio pactados; sin tiempo, 5 años; sin territorio, el
     país donde se transfiere.
-  - **Escrito como condición de validez.**
+  - La transferencia va **por escrito como condición de validez.**
   - Todo acto que enajene o limite el derecho, o implique exclusividad, se inscribe en el Registro
     Nacional del Derecho de Autor para publicidad y oponibilidad ante terceros.
-  - Es inexistente transferir de modo general o indeterminable la producción futura, u obligarse a no
+  - Es **ineficaz** comprometer de modo general o indeterminable la producción futura, u obligarse a no
     producir.
+  - Es **ineficaz** pactar modalidades de explotación inexistentes o desconocidas al momento de convenir (no
+    sirve «por cualquier medio conocido o por conocer»). La Corte declaró exequible este inciso en la
+    **C-077 de 2023** (M.P. Jorge Enrique Ibáñez Najar, 22 mar 2023).
 - Las transferencias y licencias se limitan a las formas pactadas expresamente (D. 351, art. 31).
 - Quien adquirió derechos patrimoniales es considerado titular ante cualquier jurisdicción (Ley 23,
   art. 182 par. 2, Ley 1915, art. 10).

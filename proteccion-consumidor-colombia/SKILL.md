@@ -1,6 +1,6 @@
 ---
 name: proteccion-consumidor-colombia
-description: 'Protección al consumidor en Colombia (Ley 1480 de 2011 y reformas), para consumidores y para empresas: garantía legal, producto defectuoso, publicidad engañosa, cláusulas abusivas, retracto, reversión del pago, comercio electrónico, crédito, reclamación directa, demanda ante la SIC, la Superfinanciera o el juez, denuncia y sanciones, telecomunicaciones, transporte aéreo, vivienda nueva y cobranza. Úsala ante frases como «no me responden por la garantía», «quiero devolver una compra», «reversar el pago», «demandar ante la SIC», «me cobran a toda hora», «me llegó un requerimiento de la SIC» o «revisen nuestros términos y condiciones». No cubre servicios públicos domiciliarios, habeas data financiero, competencia desleal ni la tasación detallada de perjuicios.'
+description: 'Protección al consumidor en Colombia (Ley 1480 de 2011 y reformas), para consumidores y para empresas: garantía legal, producto defectuoso, publicidad engañosa, cláusulas abusivas, retracto, reversión del pago, comercio electrónico, crédito, reclamación directa, demanda ante la SIC, la Superfinanciera o el juez, denuncia y sanciones, telecomunicaciones, transporte aéreo, vivienda nueva y cobranza. Úsala ante frases como «no me responden por la garantía», «quiero devolver una compra», «reversar el pago», «demandar ante la SIC», «me cobran a toda hora», «me llegó un requerimiento de la SIC». Redactar términos y condiciones o montar una tienda en línea es de comercio-electronico-terminos-colombia. No cubre servicios públicos domiciliarios, habeas data financiero, competencia desleal ni la tasación detallada de perjuicios.'
 ---
 
 # Protección al consumidor en Colombia
@@ -21,6 +21,8 @@ fuente oficial con enlace y fecha, `[C]` fuente comercial, `[H]` hueco `{{ }}` q
 
 - Sirve al consumidor que reclama y a la empresa que quiere cumplir o defenderse. El análisis es el
   mismo: se dice también lo que favorece a la otra parte.
+- Redactar los términos y condiciones de una página o aplicación, o diseñar su proceso de compra, es de
+  `comercio-electronico-terminos-colombia`.
 - No cubre servicios públicos domiciliarios, habeas data financiero, competencia desleal, acciones
   populares o de grupo, ni la liquidación detallada de perjuicios. Si la skill del tema no está
   instalada, dilo y trabaja ese punto solo con la norma oficial abierta.

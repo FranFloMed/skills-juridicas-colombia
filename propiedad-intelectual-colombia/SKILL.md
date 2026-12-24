@@ -160,9 +160,11 @@ Produce: el borrador revisado y la respuesta en el «Formato de salida».
 - Creer que registrar la sociedad o el dominio da derecho sobre la marca (art. 154).
 - Creer que el registro de obra en la DNDA crea el derecho: es declarativo (D. 351, arts. 52 y 53).
 - Pagar un software o un logo sin cesión escrita: la ley exige escrito como condición de validez
-  (Ley 23, art. 183).
+  (Ley 23, art. 183, texto de la Ley 1955 de 2019, art. 181).
 - Cesión sin plazo ni territorio: queda en 5 años y en el país donde se hace (art. 183).
-- Pactar "todas las obras futuras": es inexistente (art. 183).
+- Pactar "todas las obras futuras" o "cualquier medio conocido o por conocer": es ineficaz (art. 183;
+  C-077 de 2023).
+- Citar el art. 183 con el texto de la Ley 1450 de 2011, art. 30: lo cambió la Ley 1955 de 2019, art. 181.
 - Licencia o cesión de marca sin registrar en la SIC: no produce efectos frente a terceros (D. 486,
   arts. 161 y 162).
 - Citar el art. 243 de la Ley 23: fue derogado por la Ley 1915 de 2018, art. 37, aunque el art. 390

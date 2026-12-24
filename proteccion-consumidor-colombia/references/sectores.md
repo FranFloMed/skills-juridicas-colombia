@@ -55,8 +55,9 @@
 No se verificó una norma especial de consumo para espectáculos: se aplica la Ley 1480. Información y
 publicidad (arts. 23, 29, 30 y 33); no reintegrar lo pagado si no se ejecuta es cláusula ineficaz (art.
 43 num. 5); retracto si la venta fue a distancia y el servicio no comienza antes de 5 días (art. 47);
-garantía del servicio (art. 11 num. 3). La reversión del art. 51 habla de venta de **bienes**: no des por
-sentado que cubre boletas. Instrucciones de la SIC: `{{ circular única, capítulo de boletería }}`.
+garantía del servicio (art. 11 num. 3). La reversión del art. 51 habla de «ventas de bienes» y su reglamento
+de «bienes o servicios» (D. 1074 art. 2.2.2.51.1): pídela también para boletas compradas en línea, si no hay regulación
+especial, y advierte que puede discutirse. Instrucciones de la SIC: `{{ circular única, capítulo de boletería }}`.
 
 ## 5. Vivienda nueva
 - Garantía legal: estabilidad 10 años, acabados 1 año (Ley 1480 art. 8), desde la entrega. Para partes

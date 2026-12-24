@@ -14,7 +14,9 @@ posteriores a las que se indican.
 | DNDA, pronunciamientos sobre IA | Autoría e IA | https://www.derechodeautor.gov.co/es/pronunciamientos-sobre-ia | Resumen de la página, no de las resoluciones |
 | Ley 23 de 1982 (texto original escaneado) | Art. 21 | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201982/Ley%2023%20de%201982.pdf | Arts. 21, 25 y 26, lectura de OCR |
 | Ley 1915 de 2018 | Reforma de la Ley 23 | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202018/Ley%201915%20de%202018.pdf | Texto |
-| Ley 1450 de 2011 | Arts. 28 a 30 | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202011/Ley%201450%20de%202011.pdf | Texto |
+| Ley 1450 de 2011 | Arts. 28 y 29 (el 30 fue reemplazado por la Ley 1955, art. 181) | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202011/Ley%201450%20de%202011.pdf | Texto |
+| Ley 1955 de 2019 | Art. 181: texto vigente del art. 183 de la Ley 23 | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202019/Ley%201955%20de%202019.pdf | Texto del art. 181. La Ley 2294 de 2023, art. 372, no lo deroga |
+| C-077 de 2023, M.P. Jorge Enrique Ibáñez Najar, 22 mar 2023 | Exequible el inciso final del art. 183 | https://www.corteconstitucional.gov.co/relatoria/2023/C-077-23.htm | Resolutiva, leída en Chrome |
 | Ley 1455 de 2011 (Protocolo de Madrid) | Madrid | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202011/Ley%201455%20de%202011.pdf | Arts. 1-7 y 9 quinquies del Protocolo |
 | Ley 1648 de 2013 | Observancia de propiedad industrial | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202013/Ley%201648%20de%202013.pdf | Texto |
 | Ley 256 de 1996 | Competencia desleal | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201996/Ley%20256%20de%201996.pdf | Texto (OCR) |

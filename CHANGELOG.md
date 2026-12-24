@@ -1,5 +1,20 @@
 # Cambios
 
+## 1.11.0 (24 de diciembre de 2026)
+
+Una skill nueva: `comercio-electronico-terminos-colombia`, para redactar y revisar términos y condiciones y
+saber qué debe publicar una página o aplicación que vende. El catálogo llega a cincuenta y seis.
+
+Correcciones:
+
+- `propiedad-intelectual-colombia`: el artículo 183 de la Ley 23 de 1982 se cita con su texto vigente, el del
+  artículo 181 de la Ley 1955 de 2019. **Si redactaste una cesión o una licencia con la versión anterior, revisa
+  las modalidades de explotación:** es ineficaz pactar las que no existan o no se conozcan, y comprometer toda la
+  producción futura (C-077 de 2023).
+- `proteccion-consumidor-colombia`: el reembolso por retracto va sin descuentos ni retenciones (C-192 de 2026).
+- `proteccion-consumidor-colombia` y `financiero-bancario-colombia`: el reglamento de la reversión del pago habla
+  de bienes y de servicios.
+
 ## 1.10.1 (24 de diciembre de 2026)
 
 - `familia-sucesiones-colombia`: aclara que sí da la alerta, el término y la ruta básica de la medida de

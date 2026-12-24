@@ -18,7 +18,8 @@ oficial antes de usarlo; si no se puede, queda como `{{ }}`.
 - **Hace:** califica, redacta, revisa, propone redacciones alternativas, prepara la negociación,
   diagnostica vicios y calcula plazos para atacar o defender el contrato.
 - **No hace:** arrendamientos (`arrendamientos-inmuebles-colombia`) ni relaciones de consumo
-  (`proteccion-consumidor-colombia`). Si esas skills no están instaladas, dilo y trabaja con el
+  (`proteccion-consumidor-colombia`; términos y condiciones de páginas y aplicaciones,
+  `comercio-electronico-terminos-colombia`). Si esas skills no están instaladas, dilo y trabaja con el
   estatuto especial leído en fuente oficial (para consumo, Ley 1480 de 2011); no apliques las reglas
   generales de esta skill como si bastaran.
 - No cubre contratación estatal, contratos de trabajo, sociedades ni títulos valores.
