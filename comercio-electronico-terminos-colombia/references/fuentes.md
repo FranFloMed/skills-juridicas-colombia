@@ -7,11 +7,11 @@ de vigencia. `SIDN` = `https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_CO
 | Fuente | Uso | Enlace | Estado |
 |---|---|---|---|
 | Ley 1480 de 2011 | Arts. 2, 4, 5, 7, 8, 10, 11, 16, 23, 24, 26, 29, 30, 33 a 35, 37 a 47, 49 a 54, 58, 61, 62 | SIDN + `LEYES%202011/Ley%201480%20de%202011.pdf` | [V] texto original, leído con las reformas de abajo |
-| Ley 2439 de 2024 | Arts. 3 a 9: retracto, arts. 45, 50 y 59 del EC, portal de contacto | SIDN + `LEYES%202024/Ley%202439%20de%202024.pdf` | [V] |
-| Ley 1563 de 2012 | Art. 118 deroga el art. 43 num. 12 del EC | SIDN + `LEYES%202012/Ley%201563%20de%202012.pdf` | [V] parcial |
+| Ley 2439 de 2024 | Arts. 3 a 9: retracto, arts. 45, 50 y 59 de la Ley 1480, portal de contacto | SIDN + `LEYES%202024/Ley%202439%20de%202024.pdf` | [V] |
+| Ley 1563 de 2012 | Art. 118 deroga el art. 43 num. 12 de la Ley 1480 de 2011 | SIDN + `LEYES%202012/Ley%201563%20de%202012.pdf` | [V] parcial |
 | C-192 de 2026, M.P. Jorge Enrique Ibáñez Najar, 24 jun 2026 | 15 días en todo retracto; sin descuentos (párr. 98) | https://www.corteconstitucional.gov.co/relatoria/2026/c-192-26.htm | [V] parcial: resolutiva y párr. 98 |
-| Decreto 1499 de 2014 (D. 1074 de 2015, arts. 2.2.2.37.1 a 2.2.2.37.11) | Ventas a distancia | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/5_DECRETOS/DECRETOS%202014/Decreto%201499%20de%202014%20(Reglamenta%20las%20ventas%20a%20distancia).pdf | [V] texto original (Diario Oficial 49.241) |
-| Decreto 587 de 2016 (D. 1074, arts. 2.2.2.51.1 a 2.2.2.51.14) | Reversión del pago | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/5_DECRETOS/DECRETOS%202016/Decreto%200587%20de%202016.pdf | [V] texto original (Diario Oficial 49.841) |
+| Decreto 1499 de 2014 (Decreto 1074 de 2015, arts. 2.2.2.37.1 a 2.2.2.37.11) | Ventas a distancia | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/5_DECRETOS/DECRETOS%202014/Decreto%201499%20de%202014%20(Reglamenta%20las%20ventas%20a%20distancia).pdf | [V] texto original (Diario Oficial 49.241) |
+| Decreto 587 de 2016 (Decreto 1074 de 2015, arts. 2.2.2.51.1 a 2.2.2.51.14) | Reversión del pago | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/5_DECRETOS/DECRETOS%202016/Decreto%200587%20de%202016.pdf | [V] texto original (Diario Oficial 49.841) |
 | Ley 962 de 2005 | Art. 28, conservación 10 años | SIDN + `LEYES%202005/Ley%20962%20de%202005.pdf` | [V] parcial |
 | Ley 1336 de 2009 | Art. 24: Código Penal art. 218 | SIDN + `LEYES%202009/Ley%201336%20de%202009.pdf` | [V] parcial |
 | SIC, Delegatura para Asuntos Jurisdiccionales, Sentencia 11724 del 9 nov 2023 | Retracto de prenda de vestir; uso personal no probado | https://ambitojuridico.com/sites/default/files/2023-11/Sent-11724-23.pdf | [C] copia en sitio comercial, lectura resumida |

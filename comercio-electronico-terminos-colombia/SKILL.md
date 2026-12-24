@@ -140,7 +140,7 @@ Empieza con las respuestas confirmadas.
 - Excluir del retracto toda la ropa como «uso personal».
 - Negar la reversión porque se vendió un servicio, o escribir que un cobro periódico «no es reembolsable».
 - Escribir «si no cancelas, aceptas el cambio»: el silencio no modifica el contrato.
-- Citar el art. 43 num. 12 del Estatuto del Consumidor: está derogado.
+- Citar el art. 43 num. 12 de la Ley 1480 de 2011: lo derogó la Ley 1563 de 2012 art. 118.
 - Tratar toda venta a una empresa como venta sin consumidor.
 - Llamar portal de contacto a quien fija precios, cobra y resuelve quejas.
 - Pedir una licencia perpetua y para medios por conocer sobre lo que publican los usuarios.

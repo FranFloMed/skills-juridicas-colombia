@@ -39,7 +39,7 @@ Devuelve el producto en las mismas condiciones; el transporte de la devolución 
 todo lo que pagaste, sin descuentos, en máximo 15 días calendario desde que ejerciste el derecho, entregaste el
 producto y nos diste los datos, por el medio que elijas entre {{ opciones: mismo medio de
 pago, transferencia, otro }}. {{ No aplica para {{ producto }} porque {{ excepción
-del art. 47 }}. }}
+del art. 47 de la Ley 1480 de 2011 }}. }}
 
 **8. Reversión del pago.** Si pagaste en línea con un medio electrónico y hubo fraude, no pediste la operación, no
 recibiste lo comprado, llegó otra cosa o llegó defectuoso, puedes pedir que se reverse el pago. Tienes 5 días hábiles

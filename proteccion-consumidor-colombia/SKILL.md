@@ -13,6 +13,7 @@ description: 'Protección al consumidor en Colombia (Ley 1480 de 2011 y reformas
 
 La Ley 1480 se aplica a las relaciones de consumo en todos los sectores sin regulación especial; si
 la hay, manda la especial y la 1480 la suple (art. 2). Sus normas son de orden público (art. 4).
+Los artículos sin otra indicación son de la Ley 1480 de 2011.
 
 Ningún término ni cifra se afirma de memoria. Marcas: `[U]` lo dijo el usuario, `[V]` leído en
 fuente oficial con enlace y fecha, `[C]` fuente comercial, `[H]` hueco `{{ }}` que se pregunta.
@@ -90,7 +91,8 @@ Si es la empresa, pregunta además: **qué recibió** (reclamación, demanda, re
 Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya contestado.
 
 1. **Alerta de términos.** Si algo vence en menos de 15 días, va en la primera línea. Los más cortos:
-   retracto 5 días hábiles (art. 47); reversión 5 días hábiles (art. 51); demanda 1 año (art. 58 num. 3).
+   retracto 5 días hábiles (Ley 1480 art. 47); reversión 5 días hábiles (Ley 1480 art. 51); demanda 1 año
+   (Ley 1480 art. 58 num. 3).
    Produce: alerta con fecha límite.
 2. **¿Hay relación de consumo?** Consumidor es la persona natural o jurídica que, como destinataria
    final, adquiere o usa un producto para una necesidad propia, privada, familiar, doméstica, o
@@ -112,6 +114,7 @@ Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya con
 | Fraude, no entregado, distinto o defectuoso, pagado electrónicamente | Reversión, art. 51 | ídem |
 | Entrega tardía en comercio electrónico | Terminación y devolución, art. 50 lit. h | ídem |
 | Gestión de cobro o mensajes publicitarios | Ley 2300 de 2023 | `sectores.md` |
+
    Produce: figura o figuras y su referencia.
 5. **Reclamación directa**: requisito de la demanda (art. 58 num. 5). Respuesta en 15 días hábiles.
    Produce: texto de la reclamación o constancia de que ya se hizo.
@@ -129,18 +132,21 @@ Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya con
 ## Errores frecuentes
 
 - Creer que todo se puede devolver en 5 días. El retracto no cubre la compra corriente de contado en
-  el local y tiene siete excepciones (art. 47).
+  el local y tiene siete excepciones (Ley 1480 de 2011 art. 47).
 - Decir que la devolución por retracto tarda hasta 30 días. Son 15 días calendario para todas las
-  modalidades (Ley 2439 de 2024 art. 3; C-192 de 2026).
+  modalidades (Ley 1480 de 2011 art. 47, modificado por la Ley 2439 de 2024 art. 3). El alcance a todas lo
+  fijó la C-192 de 2026: ver `references/informacion-contratos-comercio.md`.
 - Descontar comisiones o gastos al devolver el dinero del retracto: se reintegra todo lo pagado.
-  El transporte de la devolución sí lo paga el consumidor (art. 47).
+  El transporte de la devolución sí lo paga el consumidor (Ley 1480 de 2011 art. 47).
 - Negar la reversión solo porque se compró un servicio: el reglamento la prevé para bienes y servicios.
-- Negar la garantía porque no hay factura: su presentación no es condición (art. 27).
-- Contar el año de la demanda desde la compra. Ver las tres reglas del art. 58 num. 3.
+- Negar la garantía porque no hay factura: su presentación no es condición (Ley 1480 de 2011
+  art. 27).
+- Contar el año de la demanda desde la compra. Ver las tres reglas de la Ley 1480 de
+  2011 art. 58 num. 3.
 - Demandar sin reclamación previa, o sin prueba de haber reclamado durante la garantía.
-- Citar el art. 58 como si todo proceso fuera verbal sumario y de única instancia: la vía depende de
+- Citar el art. 58 de la Ley 1480 como si todo proceso fuera verbal sumario y de única instancia: la vía depende de
   la cuantía (CGP art. 390 par. 3).
-- Citar del art. 58 lo que derogó el CGP art. 626 lit. a (la frase sobre no requerir abogado, el
+- Citar del art. 58 de la Ley 1480 lo que derogó el CGP art. 626 lit. a (la frase sobre no requerir abogado, el
   lit. e del num. 5 y el num. 8).
 - Decir que la Aeronáutica Civil resuelve las reclamaciones de pasajeros: desde la Ley 1955 de 2019
   (arts. 109 y 110) es la Superintendencia de Transporte.

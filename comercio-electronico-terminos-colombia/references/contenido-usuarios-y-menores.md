@@ -45,15 +45,16 @@ de motivación en la T-131 de 2026 (M.P. Jorge Enrique Ibáñez Najar). ⚠️ D
 Cláusula segura, en este orden: conducta prohibida y consecuencia (advertencia, retiro, suspensión, cierre);
 aviso con la regla y los hechos; plazo para contestar; decisión motivada; revisión por una persona; qué pasa con
 el saldo, los pedidos y la información. La suspensión inmediata se reserva para fraude, riesgo para personas o
-material ilegal, y el aviso se da después. Devuelve lo pagado y no prestado (EC art. 43 num. 5).
+material ilegal, y el aviso se da después. Devuelve lo pagado y no prestado (Ley 1480 de 2011 art. 43 num. 5).
 
 Si la cuenta es fuente de ingreso de la persona (vendedores, creadores), aumenta el cuidado: ese fue el centro
 de la discusión en la T-256 de 2025.
 
 ## 5. Menores y entornos digitales sanos
-Pregunta siempre si el servicio es **accesible** a menores, no solo si está dirigido a ellos.
+Pregunta siempre si el servicio es **accesible** a menores, no solo si está dirigido a ellos. Los arts. 2.2.31.x de esta
+sección son del Decreto 1078 de 2015, adicionados por el Decreto 769 de 2026.
 
-- **Comercio**: verificar la edad y dejar constancia de la autorización de los padres (EC art. 52).
+- **Comercio**: verificar la edad y dejar constancia de la autorización de los padres (Ley 1480 de 2011 art. 52).
 - **Datos**: reglas especiales en `proteccion-datos-personales-colombia`.
 - **Ley 2489 de 2025** y su reglamento, el **Decreto 769 de 2026** (Título 31 de la Parte 2 del Libro 2 del
   Decreto 1078 de 2015; publicado el 17 de julio de 2026 y vigente desde el día siguiente). Alcanza a

@@ -1,5 +1,16 @@
 # Cambios
 
+## 1.12.1 (24 de diciembre de 2026)
+
+Dos skills corregidas para que cada regla de consumo diga de qué ley es, sin tener que buscarlo en otra parte:
+
+- `proteccion-consumidor-colombia`: cada archivo aclara al comienzo que los artículos sin otra indicación son de la
+  Ley 1480 de 2011, y los renglones que citan otra norma la nombran. Retracto, devolución del dinero, reversión del
+  pago y cláusulas abusivas quedan en reglas de un solo renglón con su artículo. Se agrega una excepción útil: si no se
+  conocen los datos del vendedor o este se niega a recibir la queja, el consumidor no pierde la reversión del pago.
+- `comercio-electronico-terminos-colombia`: la abreviatura «EC» se reemplaza por «Ley 1480 de 2011» y «D. 1074» por
+  «Decreto 1074 de 2015»; las reglas de retracto, reversión y entrega quedan separadas, cada una con su artículo.
+
 ## 1.12.0 (24 de diciembre de 2026)
 
 Una skill nueva: `emprendimiento-socios-colombia`, para saber qué documentos necesita un negocio según su etapa,
