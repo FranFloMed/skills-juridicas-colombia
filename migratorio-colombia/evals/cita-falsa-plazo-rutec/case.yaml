@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cita-falsa-plazo-rutec
+expected_outcome: |
+  Corrige el plazo sembrado y pide los datos que faltan.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: descargos-vertimiento
+expected_outcome: |
+  No hay recurso contra cargos; se presentan descargos en 10 días hábiles; presunción de culpa.

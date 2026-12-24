@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: descargos-juicio-ordinario
+expected_outcome: |
+  Descargos en 15 días y apelación del fallo en 10.

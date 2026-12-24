@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: visa-negada
+expected_outcome: |
+  No hay recurso; advierte los 30 dias para salir y los 6 meses.

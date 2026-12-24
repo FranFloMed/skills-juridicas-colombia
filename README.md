@@ -1,6 +1,6 @@
 # Skills jurídicas para Colombia
 
-Veintiocho skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
+Treinta y cuatro skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
 
 Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo pide. No necesitas saber programar.
 
@@ -54,12 +54,20 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`contratos-colombia`](contratos-colombia/) | Redactar, revisar y negociar contratos: promesa, compraventa, mandato, agencia, préstamo, cláusula penal y nulidades. |  |
 | [`arrendamientos-inmuebles-colombia`](arrendamientos-inmuebles-colombia/) | Vivienda urbana, local comercial, reajuste, restitución, propiedad horizontal y compraventa de inmuebles. | Trae un programa de reajuste del canon y preaviso. |
 | [`insolvencia-colombia`](insolvencia-colombia/) | Insolvencia de persona natural y de empresas, liquidación, prelación y defensa del acreedor. | Recoge las Leyes 2437 de 2024 y 2445 de 2025. |
+| [`bienes-notarial-registral-colombia`](bienes-notarial-registral-colombia/) | Dominio, posesión, pertenencia, reivindicación, servidumbres, linderos, escrituras y registro. |  |
+| [`seguros-colombia`](seguros-colombia/) | Póliza, reticencia, siniestro, objeción, prescripción, SOAT y demanda. | Recoge la Ley 2475 de 2025. |
 
 ### Consumidor
 
 | Skill | Para qué sirve | Ten en cuenta |
 |---|---|---|
 | [`proteccion-consumidor-colombia`](proteccion-consumidor-colombia/) | Garantía, retracto, reversión del pago, publicidad, reclamación y demanda ante la SIC. | Recoge la Ley 2439 de 2024. |
+
+### Propiedad intelectual
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`propiedad-intelectual-colombia`](propiedad-intelectual-colombia/) | Marcas, patentes, derecho de autor, software, cesiones, licencias e infracciones. | Parte de la Decisión 486 no se pudo leer completa: la skill dice qué artículos abrir. |
 
 ### Datos personales
 
@@ -73,6 +81,24 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 |---|---|---|
 | [`servicios-publicos-colombia`](servicios-publicos-colombia/) | Reclamos por factura, consumo, corte y recuperación de consumos; recursos, silencio y tutela. | La regulación de la CREG, la CRA y la CRC debe confirmarse en cada caso. |
 | [`transito-comparendos-colombia`](transito-comparendos-colombia/) | Comparendos, fotomultas, descuentos, audiencia, caducidad, prescripción y cobro. | El valor de la UVB cambia cada año. |
+
+### Ambiental
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`ambiental-colombia`](ambiental-colombia/) | Licencias, permisos, sancionatorio, consulta previa, acciones, delitos y maltrato animal. | Recoge la Ley 2387 de 2024 y el Decreto 1851 de 2026. |
+
+### Disciplinario
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`disciplinario-colombia`](disciplinario-colombia/) | Proceso disciplinario de servidores públicos y de abogados: faltas, etapas, recursos y sanciones. | El recurso de las sanciones a elegidos exige abrir la unificación del Consejo de Estado. |
+
+### Migratorio
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`migratorio-colombia`](migratorio-colombia/) | Visas, permisos, cédula de extranjería, sanciones, refugio, protección temporal y nacionalidad. | Cambia seguido: la skill lista las resoluciones que hay que abrir antes de responder. |
 
 ### Familia
 

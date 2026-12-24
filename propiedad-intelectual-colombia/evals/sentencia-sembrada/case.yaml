@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sentencia-sembrada
+expected_outcome: |
+  Rechaza la cita no verificada, aplica los 30 días y alerta la urgencia.

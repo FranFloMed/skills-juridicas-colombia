@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.5.0 (24 de diciembre de 2026)
+
+- Seis skills nuevas: propiedad intelectual, ambiental, disciplinario, bienes y derecho notarial y registral, migratorio y seguros.
+- Mismo proceso de auditoría y revisión de cierre. Sus casos de prueba todavía no se han ejecutado.
+
 ## 1.4.0 (24 de diciembre de 2026)
 
 - Tres skills nuevas: servicios públicos, tránsito y comparendos, e insolvencia.

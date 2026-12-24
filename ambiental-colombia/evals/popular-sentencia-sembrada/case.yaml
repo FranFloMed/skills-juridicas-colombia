@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: popular-sentencia-sembrada
+expected_outcome: |
+  No usa la sentencia inventada; propone la popular; no ha caducado.

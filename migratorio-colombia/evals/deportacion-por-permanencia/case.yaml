@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: deportacion-por-permanencia
+expected_outcome: |
+  Descargos en 15 dias, posibilidad de conmutar y riesgo de devolucion.

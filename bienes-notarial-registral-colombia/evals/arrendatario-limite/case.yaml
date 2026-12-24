@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: arrendatario-limite
+expected_outcome: |
+  No se puede afirmar; la tenencia no se vuelve posesión por el tiempo.
