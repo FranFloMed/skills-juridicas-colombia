@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: dos-fundadores-permanencia
+expected_outcome: |
+  Calcula 1.500 consolidadas y 2.500 no consolidadas en el mes 18, y 0 y 4.000 en el mes 11, con la fórmula.
+  Redacta el acuerdo con término de hasta 10 años, representante de los firmantes, depósito y adhesión de nuevos
+  accionistas. Arma la permanencia con una opción de compra con plazo y precio y advierte el art. 23 de la Ley 51
+  de 1918. Separa lo que debe ir en estatutos. Avisa de la cesión del software y del posible contrato de trabajo.

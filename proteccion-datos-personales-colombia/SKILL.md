@@ -1,6 +1,6 @@
 ---
 name: proteccion-datos-personales-colombia
-description: 'Asesora en protección de datos personales en Colombia (Ley 1581 de 2012). Úsala para autorizaciones, aviso de privacidad, política de tratamiento, datos sensibles y de menores, consultas y reclamos de titulares y sus términos, queja ante la SIC, deberes de responsable y encargado, contrato de transmisión, transferencia internacional, Registro Nacional de Bases de Datos, incidentes de seguridad, suplantación de identidad (Ley 2573 de 2026), campañas electorales, fintech, sanciones, tutela por hábeas data, videovigilancia, datos de trabajadores, publicidad (Ley 2300 de 2023) e inteligencia artificial. Frases típicas: "me llegó un reclamo de datos", "necesito la política de datos", "¿debo registrar mis bases?", "nos hackearon", "borren mis datos", "¿puedo mandar publicidad?". El reporte en centrales de riesgo (Ley 1266 de 2008) es de habeas-data-financiero-colombia.'
+description: 'Asesora en protección de datos personales en Colombia (Ley 1581 de 2012). Úsala para autorizaciones, aviso de privacidad, política de tratamiento, documentos para negocios pequeños, tiendas y aplicaciones, cookies y píxeles, datos sensibles y de menores, consultas y reclamos de titulares y sus términos, queja ante la SIC, deberes de responsable y encargado, contrato de transmisión, transferencia internacional, Registro Nacional de Bases de Datos, incidentes de seguridad, suplantación de identidad (Ley 2573 de 2026), campañas electorales, fintech, sanciones, tutela por hábeas data, videovigilancia, datos de trabajadores, publicidad (Ley 2300 de 2023) e inteligencia artificial. Frases típicas: "me llegó un reclamo de datos", "necesito la política de datos de mi tienda", "¿debo registrar mis bases?", "nos hackearon", "borren mis datos", "¿puedo mandar publicidad?". El reporte en centrales de riesgo (Ley 1266 de 2008) es de habeas-data-financiero-colombia.'
 ---
 
 # Protección de datos personales en Colombia
@@ -77,7 +77,7 @@ En negrita, las indispensables: sin ellas se entrega con `{{ }}`.
 
 1. **¿De qué lado está?** (dueño de los datos · quien decide sobre ellos, «responsable» · quien los maneja por encargo de otro) (L. 1581 art. 3), y qué necesita (política, autorización, responder, reclamar, atender un incidente, defenderse).
 2. **¿Llegó o pasó algo con fecha?** (consulta · reclamo · incidente · requerimiento o pliego de cargos de la SIC · nada). **Fecha y canal de recibo**; en un incidente, cuándo se detectó.
-3. **¿Qué datos, de quiénes y para qué?** ¿Hay menores, datos sensibles (salud, huella, rostro) o trabajadores?
+3. **¿Qué datos, de quiénes y para qué?** Si es un negocio: ¿por dónde los recoge (página, compras, WhatsApp, cookies o publicidad, cámaras)? ¿Hay menores, datos sensibles (salud, huella, rostro) o trabajadores?
 4. ¿Hay autorización y cómo se prueba? Si piden borrar datos o revocar la autorización: **¿hay un deber legal o contractual que obligue a conservarlos** (contrato vigente, deuda, garantía, facturas)? ¿La persona dice que le suplantaron la identidad?
 5. ¿Es entidad pública o privada? ¿Cuánto suman sus activos (para el registro de bases)?
 6. ¿Salen datos de Colombia (nube, proveedores, casa matriz)?
@@ -121,10 +121,14 @@ condicionado por la C-748 de 2011) tienen reglas propias.
 Produce: base del tratamiento.
 
 ### 3. ¿Qué documentos y controles exige?
+Si es un negocio pequeño, una tienda, una aplicación o un profesional independiente, empieza por el inventario de
+`references/documentos-negocio-pequeno.md`: de ahí salen la política, las autorizaciones, las cookies y los contratos
+con proveedores.
+
 Aviso, política, manual interno, prueba de autorizaciones, canal y área responsable, contrato de
 transmisión, registro de bases, seguridad: `references/obligaciones.md`.
 
-Produce: lista de documentos y controles que faltan.
+Produce: inventario, lista de documentos y controles que faltan y, si se piden, los documentos.
 
 ### 4. ¿Es una solicitud de un titular o una controversia?
 `references/derechos-y-reclamos.md`. La queja ante la SIC exige haber agotado antes la consulta o
@@ -165,6 +169,10 @@ Produce: normas cuya vigencia se comprobó.
 - Leer el art. 8 lit. e como si solo se pudiera revocar tras decisión de la SIC: la C-748 lo
   condicionó.
 - Creer que un dato publicado en internet es «público» (Circular SIC 002 de 2024).
+- Entregar una política sin inventario, o que diga que no se comparten datos cuando hay pasarela, nube y píxeles.
+- Presentar el banner de cookies como exigencia de una norma colombiana específica (es práctica prudente) o, al revés,
+  cargar un píxel sin autorización previa: si trata datos personales, la exigen los arts. 4 lit. c y 9 de la Ley 1581.
+- Llamar transmisión a lo que recibe una red publicitaria que usa los datos para lo suyo.
 - Poner multas en salarios mínimos sin revisar la conversión a UVB (L. 2294 de 2023 art. 313).
 - Aplicar las multas del art. 23 a una entidad pública.
 
@@ -184,7 +192,9 @@ Produce: normas cuya vigencia se comprobó.
 - `references/sanciones-y-tutela.md`: multas, procedimiento ante la SIC, demanda, tutela.
 - `references/contextos.md`: videovigilancia, trabajo, publicidad, inteligencia artificial,
   suplantación, campañas electorales, fintech.
-- `references/plantillas.md`: política, autorización, aviso, respuesta a reclamo.
+- `references/documentos-negocio-pequeno.md`: inventario, paquete mínimo, cookies, proveedores en el exterior, menores.
+- `references/plantillas.md`: política, autorización, aviso, respuesta a reclamo, manual interno, cláusulas con
+  encargados, cookies, mensaje de bienvenida.
 - `references/fuentes.md`: enlaces, fecha y alcance de lo leído.
 
 ## Si no puedes verificar una norma o una sentencia: búscala en Chrome

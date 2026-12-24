@@ -40,7 +40,8 @@ nulidad, inoponibilidad · 8. Impugnación y autoridad
 ## 3. Quórum y mayorías
 
 - SAS: delibera con la mitad más una de las acciones **suscritas**; decide la mitad más una de las
-  **presentes**, salvo que los estatutos exijan una mayoría superior (Ley 1258 art. 22). Reformas: mitad más una de las presentes (art. 29).
+  **presentes**, salvo que los estatutos exijan una mayoría superior (Ley 1258 art. 22). Esa mayoría basta también para
+  colocar acciones sin preferencia: el 70 % del art. 420 num. 5 es de la anónima (Oficio 220-153930 de 2013, no vinculante). Reformas: mitad más una de las presentes (art. 29).
 - SAS, unanimidad de las suscritas: transformación y paso a otro tipo (art. 31); cláusulas del art. 41.
 - Anónima: delibera un número plural con la mitad más una de las suscritas, salvo quórum inferior
   pactado; decide la mayoría de los votos presentes, salvo las mayorías especiales de los arts. 155,

@@ -17,7 +17,7 @@ Los PDF de la biblioteca de la Rama Judicial traen el texto **como se expidió**
 | Decreto 196 de 1971 | Art. 28: causa propia en mínima cuantía | https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_0196_1971.htm | [V] parcial: lectura resumida |
 | Ley 1437 de 2011 | Art. 52 | SIDN + `LEYES%202011/Ley%201437%20de%202011.pdf` | [V] texto original |
 | Ley 2294 de 2023 | Art. 313, UVB | SIDN + `LEYES%202023/Ley%202294%20de%202023.pdf` | [V] parcial: inciso de conversión |
-| Decreto 587 de 2016 | Reversión del pago (arts. 2.2.2.51.4 y 2.2.2.51.11 del D. 1074) | https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=69037 | [V] parcial: lectura resumida, sin texto literal |
+| Decreto 587 de 2016 | Reversión del pago (arts. 2.2.2.51.1, 2.2.2.51.4 y 2.2.2.51.11 del D. 1074) | https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=69037 | [V] parcial: lectura resumida, sin texto literal |
 | Ley 1328 de 2009 | Consumidor financiero, arts. 2, 3, 11 a 15, 20 | SIDN + `LEYES%202009/Ley%201328%20de%202009.pdf` | [V] texto original |
 | Ley 1341 de 2009 | Arts. 53 y 54 | SIDN + `LEYES%202009/Ley%201341%20de%202009.pdf` | [V] texto original |
 | Ley 1978 de 2019 | Art. 27 (cambia art. 53 num. 3) y art. 37 (SIC) | SIDN + `LEYES%202019/Ley%201978%20de%202019.pdf` | [V] parcial |

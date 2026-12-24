@@ -22,8 +22,8 @@
 - **Decreto 1377 de 2013**, compilado en el **Decreto 1074 de 2015** (cap. 25; registro en el
   cap. 26). Cita los dos: «D. 1377 art. 13 (D. 1074 art. 2.2.2.25.3.1)».
 
-Correspondencias leídas: 3→2.2.2.25.1.3; 5→.2.2; 6→.2.3; 8→.2.5; 12→.2.9; 13→.3.1; 15→.3.3;
-16→.3.4; 18→.3.6; 19→.3.7; 20→.4.1; 21→.4.2; 22→.4.3; 23→.4.4; 26→.6.1 (todos con prefijo
+Correspondencias leídas: 3→2.2.2.25.1.3; 5→.2.2; 6→.2.3; 8→.2.5; 12→.2.9; 13→.3.1; 15→.3.3; 16→.3.4;
+18→.3.6; 19→.3.7; 20→.4.1; 21→.4.2; 22→.4.3; 23→.4.4; 24→.5.1; 25→.5.2; 26→.6.1; 27→.6.2 (todos con prefijo
 2.2.2.25). Para los demás artículos, confirma el número compilado: `{{ art. D. 1074 }}`.
 
 ## 2. Ámbito y exclusiones (L. 1581 art. 2)
@@ -83,7 +83,12 @@ caso; y que la opinión del menor debe tenerse en cuenta según su madurez.
 D. 1377 art. 12: responder al interés superior, respetar sus derechos fundamentales, y
 autorización del representante legal previo ejercicio del derecho del menor a ser escuchado.
 En entornos digitales, revisa además la **Ley 2489 de 2025** (17-jul-2025), que ordena una política
-pública de entornos digitales sanos y seguros para niños, niñas y adolescentes.
+pública de entornos digitales sanos y seguros para niños, niñas y adolescentes, y su reglamento, el
+**Decreto 769 de 2026** (16-jul-2026, D. O. 53.556 del 17-jul-2026; D. 1078 de 2015, Título 31): verificación de edad con minimización
+de datos (art. 2.2.31.2.6 lit. c) y privacidad desde el diseño y por defecto (art. 2.2.31.2.8), con la
+Ley 1581 como marco. Alcanza a aplicaciones, videojuegos, inteligencia artificial y plataformas accesibles
+para menores, salvo contenido con control editorial (art. 2.2.31.3.4 y par.); los obligados se identifican según
+el servicio y su interacción con menores (art. 2.2.31.1.2 par. 2).
 
 ## 7. Autorización
 - Previa e informada, por cualquier medio que pueda consultarse después (L. 1581 art. 9).

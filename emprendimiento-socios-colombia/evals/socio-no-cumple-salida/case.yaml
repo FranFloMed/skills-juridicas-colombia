@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: socio-no-cumple-salida
+expected_outcome: |
+  Calcula que C suscribió $45.000.000, pagó $15.000.000 y debe $30.000.000. Dice que sin causal estatutaria no hay
+  exclusión por el art. 39 de la Ley 1258, y que incluirla hoy pide el voto de los titulares de todas las acciones
+  suscritas (art. 41). Explica las medidas por mora del art. 397 del C. Co. y no da por segura la exclusión del art. 125.
+  Dice que A no puede quedarse con todo sin pagar o descontar lo que corresponde, y entrega el borrador de salida con
+  precio, saldo y pasos de registro.

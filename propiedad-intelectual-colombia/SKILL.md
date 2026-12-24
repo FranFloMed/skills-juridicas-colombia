@@ -161,7 +161,8 @@ Produce: el borrador revisado y la respuesta en el «Formato de salida».
 - Creer que el registro de obra en la DNDA crea el derecho: es declarativo (D. 351, arts. 52 y 53).
 - Pagar un software o un logo sin cesión escrita: la ley exige escrito como condición de validez
   (Ley 23, art. 183, texto de la Ley 1955 de 2019, art. 181).
-- Cesión sin plazo ni territorio: queda en 5 años y en el país donde se hace (art. 183).
+- Firmar una cesión sin plazo ni territorio: queda limitada en el tiempo y al país donde se hace. Si no se
+  dicen, son 5 años y ese país (Ley 23 de 1982, art. 183).
 - Pactar "todas las obras futuras" o "cualquier medio conocido o por conocer": es ineficaz (art. 183;
   C-077 de 2023).
 - Citar el art. 183 con el texto de la Ley 1450 de 2011, art. 30: lo cambió la Ley 1955 de 2019, art. 181.

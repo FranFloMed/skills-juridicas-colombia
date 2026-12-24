@@ -31,6 +31,7 @@ Base Cancillería (C): `https://cancilleria.gov.co/sites/default/files/Normogram
 | C. de Comercio 419-452 | asamblea, actas | C`codigo_comercio_pr013.htm` | Resumen |
 | Decreto 398 de 2020 | no presenciales y mixtas | C`decreto_0398_2020.htm` | Resumen |
 | Decreto 46 de 2024 | conflicto de interés | https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=228530 | Resumen |
+| Supersociedades, Oficio 220-153930 de 30-oct-2013 | mayoría de la SAS para colocar sin preferencia | https://www.ambitojuridico.com/sites/default/files/BancoMedios/Archivos/cpto-220-153930-13.pdf | Resumen, copia de prensa; no vinculante |
 | Resolución DIAN 164 de 2021 | RUB | https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0164_2021.htm | Resumen |
 
 El Decreto 19 de 2012 art. 148 se tomó de la nota de vigencia de la Ley 222. La Ley 1563 de 2012 art.

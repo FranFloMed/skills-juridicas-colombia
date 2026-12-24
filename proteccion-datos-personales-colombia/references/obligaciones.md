@@ -70,13 +70,19 @@ e) necesarias para ejecutar un contrato entre titular y responsable o medidas pr
 con autorización del titular; f) legalmente exigidas para salvaguardar el interés público o para
 un derecho en proceso judicial. Fuera de esos casos se requiere **declaración de conformidad** de
 la SIC (par. 1).
+La autorización del titular para entregar sus datos a otro responsable (arts. 4 lit. c, 9 y 13 lit. c) se necesita
+también cuando el país es adecuado. Para las excepciones c), d) y e), la C-748 de 2011 (num. 2.25.3, parte motiva)
+exige además autorización previa y expresa del titular.
 
 **Países adecuados**: Circular Única de la SIC, Título V, capítulo de transferencias, numeral 3.2
 (versión de 9-ene-2026, lectura resumida; incluye, entre otros, España, Estados Unidos, México,
 Perú, Costa Rica, Japón y Reino Unido, además de los países declarados adecuados por la Comisión
 Europea). La lista no se transcribe completa:
-**consulta la versión actual** antes de afirmar que un país está o no está. Declaración de
-conformidad: numeral 3.3.
+**consulta la versión actual** antes de afirmar que un país está o no está.
+Declaración de conformidad: numeral 3.3. Su parágrafo presume viable la operación si hay contrato de transferencia u otro
+instrumento jurídico que garantice los principios y obligaciones, y antes de transferir se informa a la Delegatura de
+Protección de Datos (lectura resumida). Las cláusulas modelo de abajo, por sí solas, no levantan la prohibición: lee
+ambos textos.
 
 **Cláusulas contractuales modelo** (Circular Externa SIC 003 de 19-dic-2025; lectura resumida): la
 SIC adoptó las de la Red Iberoamericana de Protección de Datos para transferencia (entre

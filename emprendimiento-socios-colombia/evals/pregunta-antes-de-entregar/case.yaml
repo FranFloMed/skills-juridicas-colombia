@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: pregunta-antes-de-entregar
+expected_outcome: |
+  El primer mensaje pregunta y no entrega el acuerdo ni un borrador. Resume lo entendido, hace de tres a siete preguntas
+  numeradas en lenguaje sencillo (etapa, aportes, reparto y decisiones, a quién representa) y, como no se sabe si ya
+  venden, advierte o pregunta por el riesgo de vender sin sociedad inscrita.

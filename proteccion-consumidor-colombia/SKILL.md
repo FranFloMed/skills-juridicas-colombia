@@ -132,6 +132,9 @@ Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya con
   el local y tiene siete excepciones (art. 47).
 - Decir que la devolución por retracto tarda hasta 30 días. Son 15 días calendario para todas las
   modalidades (Ley 2439 de 2024 art. 3; C-192 de 2026).
+- Descontar comisiones o gastos al devolver el dinero del retracto: se reintegra todo lo pagado.
+  El transporte de la devolución sí lo paga el consumidor (art. 47).
+- Negar la reversión solo porque se compró un servicio: el reglamento la prevé para bienes y servicios.
 - Negar la garantía porque no hay factura: su presentación no es condición (art. 27).
 - Contar el año de la demanda desde la compra. Ver las tres reglas del art. 58 num. 3.
 - Demandar sin reclamación previa, o sin prueba de haber reclamado durante la garantía.

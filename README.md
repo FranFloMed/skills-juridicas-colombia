@@ -1,6 +1,6 @@
 # Skills jurídicas para Colombia
 
-Cincuenta y seis skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
+Cincuenta y siete skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
 
 Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo pide. No necesitas saber programar.
 
@@ -65,6 +65,7 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`seguros-colombia`](seguros-colombia/) | Póliza, reticencia, siniestro, objeción, prescripción, SOAT y demanda. | Recoge la Ley 2475 de 2025. |
 | [`urbanismo-construccion-colombia`](urbanismo-construccion-colombia/) | Licencias, reconocimiento de edificaciones, infracciones urbanísticas, plusvalía, expropiación y vivienda nueva. | Parte de las reglas nacionales sale de una copia de 2019: la skill dice cuáles confirmar. El POT es de cada municipio. |
 | [`internacional-privado-colombia`](internacional-privado-colombia/) | Ley aplicable, compraventa internacional, exequátur, laudos extranjeros, apostilla, alimentos en el exterior y restitución de menores. | Recoge la Ley 2524 de 2025 y el Convenio de La Haya de 2007 sobre alimentos. |
+| [`emprendimiento-socios-colombia`](emprendimiento-socios-colombia/) | Hoja de ruta de documentos por etapa, acuerdos de fundadores y de accionistas, permanencia, entrada de inversionistas, salida de un socio y alianzas sin sociedad (joint venture, cuentas en participación, consorcio). | No recomienda invertir ni valora empresas. Recoge los Decretos 34 de 2025 y 1044 de 2026. |
 
 ### Consumidor
 

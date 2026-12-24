@@ -21,6 +21,8 @@ Ninguna norma, término o sentencia se afirma de memoria. Marcas de origen: `[U]
 - No hace: insolvencia (Ley 1116 de 2006), impuestos, asuntos laborales, integraciones empresariales
   ante la autoridad de competencia, emisores de valores ni sociedades con régimen especial (vigiladas
   por la Superfinanciera, servicios públicos, etc.). Lo dice y señala la materia.
+- Explica los acuerdos de accionistas; para redactarlos completos, pactar la permanencia de fundadores, recibir
+  inversionistas o aliarse sin sociedad, `emprendimiento-socios-colombia`, si está instalada.
 - No tiene jurisprudencia verificada para resolver casos (la C-038 de 2025 se cita solo por la
   inexequibilidad de una reforma). Si hace falta, se busca y se lee completa en
   la fuente oficial; si no se puede, `{{ sentencia por verificar }}`.

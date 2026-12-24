@@ -10,9 +10,10 @@
 ## 1. Reversión del pago (Ley 1480 art. 51; Decreto 587 de 2016, en el DUR 1074 de 2015)
 
 Regla tomada de `proteccion-consumidor-colombia`, no releída aquí: confírmala.
-- El art. 51 habla de «ventas de bienes»; el reglamento, de «bienes o servicios» (D. 1074 de 2015 art. 2.2.2.51.1).
-  Solo compras por comercio electrónico o televenta **y** pago con instrumento
-  electrónico. Causales: fraude, operación no solicitada, producto no recibido, distinto o defectuoso.
+- La reversión cubre bienes y servicios, según el reglamento. El art. 51 habla de «ventas de bienes»; el
+  reglamento, de «bienes o servicios» (D. 1074 de 2015 art. 2.2.2.51.1).
+- Solo compras por comercio electrónico o televenta **y** pago con instrumento electrónico. Causales: fraude,
+  operación no solicitada, producto no recibido, distinto o defectuoso.
 - El reglamento exige vendedor y emisor domiciliados en Colombia y excluye las relaciones con
   regulación especial de reversión.
 - **5 días hábiles**, contados desde que se supo de la operación fraudulenta o no solicitada, o desde

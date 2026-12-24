@@ -22,7 +22,9 @@ oficial antes de usarlo; si no se puede, queda como `{{ }}`.
   `comercio-electronico-terminos-colombia`). Si esas skills no están instaladas, dilo y trabaja con el
   estatuto especial leído en fuente oficial (para consumo, Ley 1480 de 2011); no apliques las reglas
   generales de esta skill como si bastaran.
-- No cubre contratación estatal, contratos de trabajo, sociedades ni títulos valores.
+- No cubre contratación estatal, contratos de trabajo, sociedades ni títulos valores. Los acuerdos entre socios y
+  los contratos de colaboración (joint venture, cuentas en participación) van a `emprendimiento-socios-colombia`, si está
+  instalada.
 
 ## Primero pregunta, después entrega
 

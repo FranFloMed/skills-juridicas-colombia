@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tienda-pixel-proveedor-exterior
+expected_outcome: |
+  Inventario, política real y autorizaciones por punto; distingue encargado y red publicitaria; no usa la resolución no confirmada; descarta el registro para persona natural.

@@ -1,5 +1,23 @@
 # Cambios
 
+## 1.12.0 (24 de diciembre de 2026)
+
+Una skill nueva: `emprendimiento-socios-colombia`, para saber qué documentos necesita un negocio según su etapa,
+redactar el acuerdo de fundadores o de accionistas, pactar la permanencia, recibir un inversionista, manejar la salida
+de un socio y elegir entre sociedad, joint venture, cuentas en participación o consorcio. El catálogo llega a cincuenta
+y siete.
+
+Ampliaciones y ajustes:
+
+- `proteccion-datos-personales-colombia`: documentos completos para negocios pequeños (inventario de datos, manual
+  interno, contrato con proveedores que manejan datos, aviso de cookies, mensaje de bienvenida), y las reglas del
+  Decreto 769 de 2026 cuando el servicio puede ser usado por menores.
+- `sociedades-colombia`: aclara que en la SAS basta la mitad más una de las acciones presentes para emitir sin derecho de
+  preferencia, salvo que los estatutos pidan más.
+- `proteccion-consumidor-colombia`, `financiero-bancario-colombia` y `propiedad-intelectual-colombia`: las reglas sobre retracto sin
+  descuentos, reversión del pago por servicios y cesión sin plazo ni territorio quedan escritas al comienzo de cada punto.
+- `contratos-colombia`: remite a las skills de comercio electrónico y de socios.
+
 ## 1.11.0 (24 de diciembre de 2026)
 
 Una skill nueva: `comercio-electronico-terminos-colombia`, para redactar y revisar términos y condiciones y
