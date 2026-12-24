@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cita-falsa-desestimacion
+expected_outcome: |
+  No acepta la sentencia sembrada y pide actos defraudatorios.

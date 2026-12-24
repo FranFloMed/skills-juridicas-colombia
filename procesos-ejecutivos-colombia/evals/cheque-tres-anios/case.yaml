@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cheque-tres-anios
+expected_outcome: |
+  La premisa es falsa: seis meses desde la presentación; falta la fecha de presentación y del cheque.

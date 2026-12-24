@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cita-falsa-menor
+expected_outcome: |
+  Corrige el art. 2346, no usa la sentencia inventada y pide los datos que faltan.

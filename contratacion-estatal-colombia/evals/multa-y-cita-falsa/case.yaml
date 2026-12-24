@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: multa-y-cita-falsa
+expected_outcome: |
+  Detecta que la cita es dudosa y corrige el recurso en el artículo 86.

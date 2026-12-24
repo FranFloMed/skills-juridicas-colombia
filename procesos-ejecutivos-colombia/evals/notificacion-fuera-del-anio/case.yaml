@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: notificacion-fuera-del-anio
+expected_outcome: |
+  La demanda no interrumpió desde su radicación; alegar prescripción dentro de los 10 días, revisando abonos y renuncias.

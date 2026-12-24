@@ -1,6 +1,6 @@
 # Skills jurídicas para Colombia
 
-Diez skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
+Diecinueve skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
 
 Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo pide. No necesitas saber programar.
 
@@ -8,20 +8,71 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 
 ## Las skills
 
+### Transversales
+
 | Skill | Para qué sirve | Ten en cuenta |
 |---|---|---|
 | [`auditoria-legal-normativa`](auditoria-legal-normativa/) | Revisa un escrito antes de que salga: citas, vigencia, cifras y coherencia. | Trae un programa que hace el inventario de citas. |
 | [`consultor-juridico-colombiano`](consultor-juridico-colombiano/) | Conceptos jurídicos y líneas jurisprudenciales con fuentes verificadas. | Trae un programa de cálculos. |
-| [`demanda-laboral-ley-2452`](demanda-laboral-ley-2452/) | Reclamación, poder, demanda, contestación y recursos con el nuevo Código Procesal del Trabajo. |  |
-| [`estabilidad-reforzada-transacciones`](estabilidad-reforzada-transacciones/) | Teoría del caso cuando un «mutuo acuerdo» pudo encubrir un despido con fuero. | Dos teorías: la de la Corte Constitucional y la de la Corte Suprema. |
+| [`procesalista-colombiano`](procesalista-colombiano/) | Elegir la acción, sus requisitos y sus términos. | Varias materias. |
+
+### Jurisprudencia
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
 | [`jurisprudencia-corte-constitucional`](jurisprudencia-corte-constitucional/) | Buscar, leer y citar sentencias de la Corte Constitucional. | Trae un programa que comprueba citas textuales. |
 | [`jurisprudencia-corte-suprema`](jurisprudencia-corte-suprema/) | Buscar, leer y citar sentencias de la Corte Suprema. | Trae un programa que comprueba citas textuales. |
+
+### Constitucional
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`tutela-colombia`](tutela-colombia/) | Tutela: procedencia, escrito, medida provisional, impugnación, cumplimiento y desacato. |  |
+
+### Administrativo
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`contencioso-administrativo-colombia`](contencioso-administrativo-colombia/) | Medios de control, conciliación previa, caducidad, recursos y cobro de sentencias al Estado. |  |
+| [`contratacion-estatal-colombia`](contratacion-estatal-colombia/) | Selección, inhabilidades, ejecución, multas, liquidación y controversias. | Recoge el Decreto 997 de 2026. |
+
+### Tributario
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`tributario-colombia`](tributario-colombia/) | Procedimiento ante la DIAN: firmeza, correcciones, sanciones, recursos, devoluciones y cobro. | El texto del Estatuto se leyó en parte en una copia de 2019: confirma la vigencia. |
+
+### Civil y comercial
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`procesos-ejecutivos-colombia`](procesos-ejecutivos-colombia/) | Títulos, mandamiento de pago, embargos, excepciones y remate. |  |
+| [`responsabilidad-civil-colombia`](responsabilidad-civil-colombia/) | Responsabilidad contractual y extracontractual, prueba, perjuicios y prescripción. | Trae un programa de lucro cesante. |
+| [`sociedades-colombia`](sociedades-colombia/) | Constituir y reformar sociedades, asambleas, administradores, conflictos y liquidación. |  |
+
+### Familia
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`familia-sucesiones-colombia`](familia-sucesiones-colombia/) | Alimentos, custodia, divorcio, unión marital, sociedad conyugal y herencias. | No cubre adopción. |
+
+### Penal
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`penal-colombia`](penal-colombia/) | Denuncia, víctimas, etapas de la Ley 906, libertad, acuerdos y prescripción. | Recoge la Ley 2477 de 2025. |
+
+### Laboral
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
 | [`laboral-seguridad-social-colombia`](laboral-seguridad-social-colombia/) | Consultas de derecho laboral y de la seguridad social. |  |
+| [`demanda-laboral-ley-2452`](demanda-laboral-ley-2452/) | Reclamación, poder, demanda, contestación y recursos con el nuevo Código Procesal del Trabajo. |  |
+| [`estabilidad-reforzada-transacciones`](estabilidad-reforzada-transacciones/) | Teoría del caso cuando un «mutuo acuerdo» pudo encubrir un despido con fuero. | Dos teorías: la de la Corte Constitucional y la de la Corte Suprema. |
 | [`liquidador-laboral-colombia`](liquidador-laboral-colombia/) | Liquidaciones, indemnizaciones, moratoria y reintegro con memoria de cálculo. | Trae el programa de cálculo. Valores de 2019 a 2027. |
-| [`procesalista-colombiano`](procesalista-colombiano/) | Elegir la acción, sus requisitos y sus términos. | Varias materias. |
 | [`procesos-disciplinarios-laborales`](procesos-disciplinarios-laborales/) | Citación a descargos, acta y decisión, con análisis previo de viabilidad. | Genera el documento en Word. |
 
-Algunas mencionan otras skills que no están en este repositorio (`matriz-hechos-pruebas`, `interrogatorios-audiencia-laboral` y `prediccion-exito-litigio`). Las de aquí funcionan sin ellas.
+Algunas mencionan otras skills que todavía no están en este repositorio. Las de aquí funcionan sin ellas. Seguimos agregando ramas del derecho.
 
 ## Cómo instalarlas en Claude
 
@@ -46,7 +97,7 @@ En un plan de equipo o empresa, quien administra la cuenta debe permitir que se 
 
 ## Cómo se revisaron
 
-Cada skill pasó por auditorías independientes hechas con IA, en sesiones separadas de la que la escribió. Se publica solo si la última auditoría no encontró errores críticos ni mayores. Cada carpeta trae `references/fuentes.md`, con el enlace, la fecha de consulta y la marca de cada fuente, y `evals/`, con sus casos de prueba.
+Cada skill pasó por auditorías independientes hechas con IA, en sesiones separadas de la que la escribió. Se publica solo si la última auditoría no encontró errores críticos ni mayores. Cada carpeta trae `references/fuentes.md`, con el enlace, la fecha de consulta y la marca de cada fuente, y `evals/`, con sus casos de prueba. Los casos de las skills agregadas en la versión 1.2.0 están escritos y revisados contra la norma, pero todavía no se han ejecutado.
 
 Marcas: **[V]** leído en fuente oficial; **[V] parcial** leído solo en la parte que se indica; `{{ }}` dato pendiente que debes confirmar.
 

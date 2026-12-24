@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: eps-tratamiento-urgente
+expected_outcome: |
+  Tutela con agencia oficiosa, medida provisional, juramento y reparto a juez municipal.

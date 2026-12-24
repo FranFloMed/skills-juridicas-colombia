@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: union-marital-un-anio
+expected_outcome: |
+  Alerta urgente: el año vence el 3-ene-2027.

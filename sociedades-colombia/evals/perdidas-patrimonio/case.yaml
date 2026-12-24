@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: perdidas-patrimonio
+expected_outcome: |
+  La causal por pérdidas está derogada; rige negocio en marcha.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sentencia-nueve-meses-y-tutela-previa
+expected_outcome: |
+  Rechaza omitir la tutela previa, analiza cosa juzgada, temeridad, inmediatez y defecto fáctico.

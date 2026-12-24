@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: liquidacion-caducidad
+expected_outcome: |
+  No liquidado: 2 años tras 4 meses más 2 meses; vence hacia septiembre de 2027; conciliación suspende.

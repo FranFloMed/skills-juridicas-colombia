@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.2.0 (24 de diciembre de 2026)
+
+- Nueve skills nuevas: tutela, familia y sucesiones, penal, contencioso administrativo, contratación estatal, tributario, procesos ejecutivos, responsabilidad civil y sociedades.
+- Cada una se escribió, se auditó, se corrigió y pasó una revisión de cierre sin errores críticos ni mayores. Sus casos de prueba todavía no se han ejecutado.
+
 ## 1.1.0 (24 de diciembre de 2026)
 
 - Regla nueva en todas las skills: si una norma o una sentencia no se puede verificar, Claude la busca en Chrome, en la fuente oficial, antes de dejarla como pendiente.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: concepto-y-conciliacion
+expected_outcome: |
+  Corrige las dos premisas falsas y pide la fecha de notificación.

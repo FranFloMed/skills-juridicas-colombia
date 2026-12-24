@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: impugnar-acta-sas
+expected_outcome: |
+  Alerta de caducidad, ineficacia por convocatoria y vía.
