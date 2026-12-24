@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: estado-antes-de-vacancia
+expected_outcome: |
+  Vence el 15 de enero de 2027.

@@ -1,0 +1,1 @@
+Caso ficticio. Ayer, martes, un policía me puso un comparendo por ruido en mi apartamento (artículo 33 numeral 1). Me dijeron que es multa tipo 4. ¿Cuánto es, hasta cuándo puedo objetar y pierdo algún descuento?

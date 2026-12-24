@@ -60,7 +60,7 @@ los festivos del año.
 ## 6. Silencio administrativo positivo
 - La empresa resuelve en 15 días hábiles desde la presentación. Vencidos, se entiende resuelto a
   favor del usuario, **salvo** que se demuestre que este auspició la demora o que se requirieron
-  pruebas (Ley 142 art. 158, subrogado por el Decreto 2150 de 1995 art. 123).
+  pruebas (Ley 142 art. 158, subrogado por el Decreto 2150 de 1995 art. 123; C-451 de 1999).
 - Dentro de las 72 horas siguientes al vencimiento la empresa debe reconocer los efectos; si no lo
   hace, el usuario puede pedir a la SSPD que imponga sanciones (art. 123).
 - «Petición» comprende las peticiones de interés particular, las quejas y los recursos (art. 123,

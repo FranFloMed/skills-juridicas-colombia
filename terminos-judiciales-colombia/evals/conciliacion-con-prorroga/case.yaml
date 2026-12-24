@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: conciliacion-con-prorroga
+expected_outcome: |
+  Principal: 9 de septiembre de 2027; actuar a más tardar el 8; no cuenta con la prórroga como fecha segura.

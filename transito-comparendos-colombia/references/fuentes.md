@@ -6,7 +6,7 @@ indicado. Base SIDN: `https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COM
 | Fuente | Uso | Enlace | Estado |
 |---|---|---|---|
 | Ley 769 de 2002 | arts. 42, 124-129, 134, 137, 139, 140, 142-149 (texto original) | base SIDN, 2002, Ley 769 | [V] parcial |
-| Ley 769 compilada (arts. 124-161) | texto vigente de 135, 136, 142, 159, 161 | https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0769_2002_pr003.htm | [V] parcial: resumen de la lectura, no literal; puede no traer la última reforma |
+| Ley 769 compilada (arts. 124-161) | texto vigente de 135, 136, 142, 159, 161 | https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0769_2002_pr003.htm y https://cancilleria.gov.co/normograma/compilacion/docs/ley_0769_2002.htm | art. 159: [V], lectura en navegador, 24-dic-2026; los demás: [V] parcial, resumen; puede no traer la última reforma |
 | Ley 1383 de 2010 | arts. 26, 122, 131, 135 | base SIDN, 2010 | [V] parcial |
 | Ley 1696 de 2013 | arts. 3, 4, 5 (art. 152) | base SIDN, 2013 | [V] |
 | Decreto Ley 2106 de 2019 | arts. 109 (cámaras) y 118 (descuentos) | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/5_DECRETOS/DECRETOS%202019/Decreto%202106%20de%202019.pdf | [V] parcial |
@@ -29,5 +29,5 @@ indicado. Base SIDN: `https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COM
 | E.T. art. 830 | 15 días, copia de Cancillería | notas de lectura del 24-12-2026 | [V] parcial |
 
 No verificado: valor de la UVB 2027; resolutivo de la C-980 de 2010; norma sobre el plazo de descuento
-en fotodetección; texto literal vigente del art. 159 (Decreto Ley 019 de 2012 art. 206); reglamentación de
+en fotodetección; reglamentación de
 criterios técnicos de cámaras; normas del SOAT.

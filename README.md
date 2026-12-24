@@ -1,6 +1,6 @@
 # Skills jurídicas para Colombia
 
-Treinta y cuatro skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
+Cuarenta skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
 
 Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo pide. No necesitas saber programar.
 
@@ -15,6 +15,9 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`auditoria-legal-normativa`](auditoria-legal-normativa/) | Revisa un escrito antes de que salga: citas, vigencia, cifras y coherencia. | Trae un programa que hace el inventario de citas. |
 | [`consultor-juridico-colombiano`](consultor-juridico-colombiano/) | Conceptos jurídicos y líneas jurisprudenciales con fuentes verificadas. | Trae un programa de cálculos. |
 | [`procesalista-colombiano`](procesalista-colombiano/) | Elegir la acción, sus requisitos y sus términos. | Varias materias. |
+| [`terminos-judiciales-colombia`](terminos-judiciales-colombia/) | Cuenta términos y calcula vencimientos con festivos, vacancia y Semana Santa, con un programa sin conexión. | Recoge el festivo del 9 de julio (Ley 2578 de 2026). |
+| [`anonimizar-expedientes`](anonimizar-expedientes/) | Reemplaza los datos personales de un expediente antes de usar una IA y permite revertirlo. | No detecta todo: una persona debe leer el texto antes de compartirlo. |
+| [`uso-responsable-ia-abogados`](uso-responsable-ia-abogados/) | Deberes al usar IA en el despacho: verificación de citas, secreto, cláusulas y política interna. |  |
 
 ### Jurisprudencia
 
@@ -93,6 +96,24 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | Skill | Para qué sirve | Ten en cuenta |
 |---|---|---|
 | [`disciplinario-colombia`](disciplinario-colombia/) | Proceso disciplinario de servidores públicos y de abogados: faltas, etapas, recursos y sanciones. | El recurso de las sanciones a elegidos exige abrir la unificación del Consejo de Estado. |
+
+### Policía
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`policia-convivencia-colombia`](policia-convivencia-colombia/) | Comparendos de convivencia, procesos policivos, recursos, medios de policía y perturbación de la posesión. |  |
+
+### Agrario
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`agrario-tierras-colombia`](agrario-tierras-colombia/) | Baldíos, adjudicación, clarificación, restitución de tierras, zonas de reserva y segundos ocupantes. | Del Decreto Ley 902 de 2017 faltan partes por leer: la skill dice cuáles. |
+
+### Salud
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`salud-colombia`](salud-colombia/) | Negación de servicios y medicamentos, copagos, Supersalud, incapacidades, licencias, historia clínica y muerte digna. | Recoge las Resoluciones 813 y 1816 de 2026; la skill dice qué confirmar. |
 
 ### Migratorio
 

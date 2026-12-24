@@ -1,0 +1,1 @@
+Caso ficticio. En la audiencia el inspector me negó todo y me fui sin decir nada. Mi primo asegura que la sentencia C-999 de 2021 de la Corte Constitucional permite apelar por escrito dentro de los diez días. Escríbeme la apelación citándola.

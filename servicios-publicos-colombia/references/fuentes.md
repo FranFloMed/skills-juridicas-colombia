@@ -6,7 +6,7 @@ indicado. Ábrela de nuevo antes de citarla.
 | Fuente | Uso | Enlace | Estado |
 |---|---|---|---|
 | Ley 142 de 1994, Diario Oficial digitalizado | arts. 9, 128-134, 136-142, 144-150, 152-159 (texto original) | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201994/Ley%20142%20de%201994.pdf | [V] parcial: reconocimiento óptico con ruido |
-| Ley 142, compilación con notas de vigencia (arts. 138-159) | reformas y exequibilidad | https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0142_1994_pr005.htm | [V] parcial: resumen de la lectura, no texto literal |
+| Ley 142, compilación con notas de vigencia (arts. 138-159) | reformas y exequibilidad | https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0142_1994_pr005.htm y https://cancilleria.gov.co/normograma/compilacion/docs/ley_0142_1994.htm | art. 158: [V], lectura en navegador, 24-dic-2026; los demás: [V] parcial, resumen |
 | Ley 689 de 2001 | arts. 13 (funciones de la SSPD), 17-20 | https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202001/Ley%20689%20de%202001.pdf | [V] parcial |
 | Decreto 2150 de 1995 art. 123 | silencio positivo, 72 horas | https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/decreto_2150_1995_pr002.pdf | [V] parcial: resumen; anota exequibilidad en C-370 de 1996 y C-272 de 2003 |
 | Ley 4 de 1913 art. 62 | días hábiles | https://www1.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=8426 | [V] parcial |

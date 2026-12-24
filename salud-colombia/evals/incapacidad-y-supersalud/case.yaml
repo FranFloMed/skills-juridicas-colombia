@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: incapacidad-y-supersalud
+expected_outcome: |
+  No procede ante la Supersalud; tramos correctos con marcas.

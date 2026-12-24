@@ -1,5 +1,21 @@
 # Cambios
 
+## 1.6.0 (24 de diciembre de 2026)
+
+Seis skills nuevas: `policia-convivencia-colombia`, `agrario-tierras-colombia`, `salud-colombia`,
+`terminos-judiciales-colombia`, `anonimizar-expedientes` y `uso-responsable-ia-abogados`. El catálogo
+llega a cuarenta.
+
+Correcciones:
+
+- `migratorio-colombia`: se corrige una cita. La Resolución 1747 de 2026 dice «solicitar y acceder al
+  PEP-TUTOR», no «solicitar y obtener».
+- `disciplinario-colombia`: se agregan las siete reglas de unificación del Consejo de Estado sobre
+  sanciones a elegidos y la parte resolutiva de la SU-426 de 2025.
+- `bienes-notarial-registral-colombia`: parte resolutiva de la C-284 de 2021 sobre el proceso divisorio.
+- `transito-comparendos-colombia` y `servicios-publicos-colombia`: artículos 159 de la Ley 769 y 158 de
+  la Ley 142, leídos en su texto vigente.
+
 ## 1.5.0 (24 de diciembre de 2026)
 
 - Seis skills nuevas: propiedad intelectual, ambiental, disciplinario, bienes y derecho notarial y registral, migratorio y seguros.

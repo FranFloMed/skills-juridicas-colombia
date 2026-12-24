@@ -16,18 +16,18 @@
 | 12 | C-101 de 2025 | inhibitoria sobre arts. 20, 225D y 229 de la L. 1952 | https://www.corteconstitucional.gov.co/relatoria/2025/C-101-25.htm |
 | 13 | Corte IDH, resumen oficial, Petro Urrego | resumen | https://www.corteidh.or.cr/docs/casos/articulos/resumen_406_esp.pdf |
 | 14 | Corte Suprema, AC739-2026 | antecedentes, estándar y resolutiva | https://archivodigitalapi.cortesuprema.gov.co/share/2026/2/Sentencias/AC739-2026.pdf |
-| 15 | Consejo de Estado, auto de unificación, exp. 11001-03-15-000-2023-00871-00 (copia en normograma.com, no es la relatoría) | parcial, resumido; reglas 1 a 3; sin resolutiva | https://normograma.com/documentospdf/pgn/v3_iconos/compilacion/docs/11001-03-15-000-2023-00871-00_CE_SUJ.htm |
-| 16 | SU-426 de 2025, M.P. Jorge Enrique Ibáñez Najar | parcial, resumido; sin resolutiva | https://www.corteconstitucional.gov.co/relatoria/2025/SU426-25.htm |
+| 15 | Consejo de Estado, auto de unificación, exp. 11001-03-15-000-2023-00871-00 | siete reglas, según las transcribe la SU-426 de 2025, nota 76 (lectura en navegador, 24-dic-2026); antes, copia parcial en normograma.com. Falta abrirlo en la relatoría del Consejo de Estado | https://www.corteconstitucional.gov.co/relatoria/2025/SU426-25.htm ; copia: https://normograma.com/documentospdf/pgn/v3_iconos/compilacion/docs/11001-03-15-000-2023-00871-00_CE_SUJ.htm |
+| 16 | SU-426 de 2025, M.P. Jorge Enrique Ibáñez Najar | nota 76 y parte resolutiva; lectura en navegador, 24-dic-2026 | https://www.corteconstitucional.gov.co/relatoria/2025/SU426-25.htm |
 
 ## Alcance
 - Los PDF traen el texto expedido, sin notas de vigencia. Las reformas revisadas son las Leyes
   2094 de 2021, 2365 y 2430 de 2024 y la sentencia C-030 de 2023. **No se hizo un barrido
   artículo por artículo de constitucionalidad**: antes de usar un artículo, revisa sus sentencias
   en la relatoría.
-- Las fuentes 10 a 13, 15 y 16 se leyeron por una herramienta que resume: no transcribas sin
+- Las fuentes 10 a 13 se leyeron por una herramienta que resume: no transcribas sin
   abrirlas.
-- Pendiente antes de actuar en casos de elegidos: parte resolutiva y reglas restantes de la fuente
-  15 (en la relatoría del Consejo de Estado) y parte resolutiva de la 16. T-246 de 2026: no leída.
+- Pendiente antes de actuar en casos de elegidos: texto de la fuente
+  15 en la relatoría del Consejo de Estado y providencias posteriores de Sala Plena. T-246 de 2026: no leída.
 - El normograma de Cancillería marca inexequibles apartes de los arts. 2, 14 y 52 num. 1 lit. b de
   la Ley 1952: no los transcribas del texto expedido.
 - Hay un proyecto de reforma a la Ley 1123 (PL 378 de 2025 Senado; solo se vio el título):

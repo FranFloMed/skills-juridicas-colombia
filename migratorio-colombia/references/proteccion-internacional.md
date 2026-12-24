@@ -37,8 +37,8 @@ citarla**.
 
 ## PEP-TUTOR (Decreto 1209 de 2024; D. 1067 arts. 2.2.1.11.2.1.1 a 2.2.1.11.2.1.10)
 - **Plazo para pedirlo: hasta el 31 dic 2026** (Res. 1747 de 2026 de Migración, art. 1, que modifica la
-  Res. 2451 de 2025; leída por resumen: confirma el texto). Después, revisa si hubo nueva ampliación
-  antes de decir que se puede o que no.
+  Res. 2451 de 2025): la solicitud «estará habilitada hasta el 31 de diciembre de 2026». Después, revisa
+  si hubo nueva ampliación antes de decir que se puede o que no. [Res. 1747](https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_1747_2026.htm)
 - Para venezolanos representantes legales o custodios de un menor que al 31 dic 2023 tenía PPT y lo
   tiene vigente; en Colombia al pedirlo; sin PPT ni visa vigentes; sin medida de expulsión, deportación
   o sanción económica vigente; y sin antecedentes penales, anotaciones, sentencias ejecutoriadas ni
@@ -47,10 +47,12 @@ citarla**.
 - Permite trabajar (art. 2.2.1.11.2.1.1) y el tiempo sirve para la visa R, en los términos que fije la
   Cancillería. Vence el 30 may 2031, sin prórroga; si no se reclama en 6 meses pierde vigencia (art.
   2.2.1.11.2.1.5). La visa lo cancela (art. 2.2.1.11.2.1.7).
-- Según la Res. 1747 (art. 2), además hay que inscribirse en el registro y contestar la encuesta
-  socioeconómica antes del 31 dic 2026. El artículo habla de «solicitar y obtener» el PEP-TUTOR antes
-  de esa fecha: no lo dejes para el último día, inicia el trámite de inmediato y guarda constancia. Los requisitos que exija la Res. 2451 de 2025 no se leyeron:
-  ábrela.
+- Según la Res. 1747 (art. 2, nuevo art. 19 de la Res. 2451), hay que inscribirse en el registro (FUT) y en
+  la encuesta socioeconómica «antes del 31 de diciembre de 2026», y «Solicitar y acceder al PEP-TUTOR antes
+  del 31 de diciembre de 2026». Como dice «antes del», no cuentes con el 31: haz todo cuanto antes y guarda
+  constancia. (La fórmula «solicitar y obtener» se usa allí para la visa, no para el PEP-TUTOR.)
+- Los requisitos están en los arts. 4 y 9 de la [Res. 2451 de 2025](https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_2451_2025.htm). El
+  permiso deja salir y entrar al país, afiliarse a salud y pensión y trabajar.
 
 ## Refugio
 Definición (D. 1067 art. 2.2.3.1.1.1; Ley 2136 art. 62): temor fundado de persecución por raza,

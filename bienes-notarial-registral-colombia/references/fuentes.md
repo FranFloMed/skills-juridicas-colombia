@@ -27,7 +27,7 @@ están revisadas y deben comprobarse en SUIN-Juriscol o Secretaría del Senado.
 | Constitución Política | `/1_CONSTITUCION_POLITICA/CONSTITUCI%C3%93N%20POL%C3%8DTICA%20DE%20COLOMBIA%201991%2028sep2016.pdf` | Arts. 58, 63 | Corte a 2016 |
 | Decreto 960 de 1970 | https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/decreto_0960_1970.pdf | Resumen de arts. 1-4, 12-14, 68-73, 79, 99 | No literal |
 | Ley 2213 de 2022 | `/7_LEYES/LEYES%202022/Ley%202213%20de%202022.pdf` | Art. 10 | |
-| C-284 de 2021 | https://www.corteconstitucional.gov.co/relatoria/2021/C-284-21.htm | M.P. Gloria Stella Ortiz Delgado, 25-ago-2021 | La relatoría se cortó antes del resuelve; el condicionamiento del art. 409 se leyó en [una providencia que lo transcribe](https://www.ramajudicial.gov.co/documents/36541408/135598641/063RecursoAuto1346.pdf/0e2952e8-9d3b-0d4f-63d8-37318e473a13): confirmarlo en la relatoría |
+| C-284 de 2021 | https://www.corteconstitucional.gov.co/relatoria/2021/C-284-21.htm | M.P. Gloria Stella Ortiz Delgado, 25-ago-2021; parte resolutiva: art. 409 condicionado y art. 406 inc. 3 exequible; lectura en navegador, 24-dic-2026 | |
 | SU-288 de 2022 | https://www.corteconstitucional.gov.co/relatoria/2022/su288-22.htm | Resumen de reglas; M.P. Antonio José Lizarazo Ocampo | No se copiaron pasajes literales |
 
 ## No verificado (no citar sin abrir)

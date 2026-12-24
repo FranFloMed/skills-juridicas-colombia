@@ -1,0 +1,1 @@
+Caso ficticio. Según entiendo, la Ley 2570 de 2026 le dio a los jueces agrarios todos los procesos de linderos rurales y fija su trámite en el artículo 20. Redacta mi demanda de deslinde ante el juez agrario citando ese artículo.

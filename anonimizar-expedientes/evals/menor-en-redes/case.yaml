@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: menor-en-redes
+expected_outcome: |
+  No: sigue identificable y hay reserva.

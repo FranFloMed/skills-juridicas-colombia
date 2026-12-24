@@ -23,7 +23,7 @@
 | Caducidad de la facultad sancionatoria | 3 años del hecho (conducta continuada: desde que cesa); resolver recursos: 1 año o se entienden favorables | CPACA art. 52 |
 | Nulidad y restablecimiento | 4 meses desde el día siguiente a comunicación, notificación, ejecución o publicación | CPACA art. 164 num. 2 lit. d |
 | Refugio, régimen anterior | 2 meses desde el ingreso (con excepciones) | D. 1067 art. 2.2.3.1.6.1 |
-| PEP-TUTOR: pedirlo | **hasta el 31 de diciembre de 2026**, salvo nueva ampliación | Res. 1747 de 2026 de Migración art. 1 |
+| PEP-TUTOR: pedirlo | **hasta el 31 de diciembre de 2026**, salvo nueva ampliación; la norma también dice «antes del»: no lo dejes para el 31 | Res. 1747 de 2026 de Migración arts. 1 y 2 |
 | PEP-TUTOR expedido: reclamarlo | 6 meses; si no, pierde vigencia | D. 1067 art. 2.2.1.11.2.1.5 |
 | Hijo de extranjeros nacido en Colombia sin derecho a la nacionalidad: presentarlo para salvoconducto | 180 días cal. desde el nacimiento | D. 1067 art. 2.2.1.11.7.22 |
 

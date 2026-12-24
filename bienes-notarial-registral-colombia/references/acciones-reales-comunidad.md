@@ -45,8 +45,9 @@
   **dictamen** con valor, tipo de división, partición y mejoras (art. 406).
 - Material si no hay desmérito; si no, venta (art. 407). Licencia previa si hace falta (art. 408).
 - Traslado 10 días; inscripción de la demanda. En la contestación el demandado puede alegar pacto
-  de indivisión **o prescripción adquisitiva del dominio** (art. 409, exequible condicionado por la
-  C-284 de 2021). Si no alega ninguno, auto de división o venta, apelable (art. 409).
+  de indivisión **o prescripción adquisitiva del dominio** (art. 409; la C-284 de 2021 declaró exequible el
+  aparte sobre pacto de indivisión «en el entendido de que también se admite como medio de defensa en el
+  proceso divisorio la prescripción adquisitiva del dominio», [sentencia](https://www.corteconstitucional.gov.co/relatoria/2021/C-284-21.htm)). Si no alega ninguno, auto de división o venta, apelable (art. 409).
 - Si no está de acuerdo con el dictamen, el demandado aporta otro o pide citar al perito dentro del mismo
   traslado; las excepciones previas se alegan por reposición contra el auto admisorio (art. 409).
 - Mejoras: se reclaman en demanda o contestación con juramento y dictamen (art. 412). Gastos a

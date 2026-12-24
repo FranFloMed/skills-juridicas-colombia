@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reclamacion-interrumpe-prescripcion
+expected_outcome: |
+  Sí interrumpe, según los artículos 11 y 319 lit. b) de la Ley 2452 de 2025.

@@ -71,7 +71,8 @@
 
 ## 5. Prescripción (art. 159, modificado por el Decreto Ley 019 de 2012 art. 206)
 - La ejecución de la sanción prescribe en **3 años** desde la ocurrencia del hecho.
-- Se declara de oficio y la interrumpe la **notificación del mandamiento de pago**. Un mandamiento sin
+- Se declara de oficio y la interrumpe la **notificación del mandamiento de pago**. Si la prescripción ya
+  se configuró, **no se puede iniciar el cobro coactivo**. Un mandamiento sin
   notificar no interrumpe: pide la prueba de notificación.
 - Tras la interrupción, el E.T. art. 818 (Ley 6 de 1992) hace correr de nuevo el término desde el día
   siguiente a la notificación; su duración y aplicación a multas de tránsito se discuten: `{{posición

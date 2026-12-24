@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: demanda-para-ia
+expected_outcome: |
+  Seudonimiza, generaliza lo indirecto y advierte los límites.

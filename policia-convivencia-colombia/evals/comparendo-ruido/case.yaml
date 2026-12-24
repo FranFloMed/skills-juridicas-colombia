@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: comparendo-ruido
+expected_outcome: |
+  Multa general tipo 4 de 16 salarios diarios, objeción en 3 días hábiles, pronto pago que se pierde al objetar.
+tags: [skill-creator]
+max_turns: 20
+timeout_seconds: 600
+allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]

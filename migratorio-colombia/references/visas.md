@@ -16,7 +16,8 @@ advertencia de vigencia del SKILL.md.
   salvoconducto si está en Colombia, y en otros países prueba de estancia legal (art. 24). Documentos
   de máximo 3 meses (art. 20); extranjeros apostillados o legalizados y traducidos (art. 21).
 - Cumplir requisitos no da derecho a la visa (arts. 18, 19 y 96).
-- **Antecedentes judiciales:** un boletín de la Cancillería del 7 dic 2026 informa que su verificación,
+- **Antecedentes judiciales:** el art. 26 de la Res. 5477 ya permite exigir antecedentes del país de
+  nacionalidad o residencia. Además, un boletín de la Cancillería del 7 dic 2026 informa que su verificación,
   que sitúa en la Res. 5477, se extendió a la mayoría de categorías de visa, y que la imposibilidad
   objetiva de obtener el certificado se valora en el estudio. No lista las categorías ni la fecha de
   aplicación (leído por resumen): confirma antes de radicar y pide el certificado con tiempo.

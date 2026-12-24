@@ -27,6 +27,8 @@ Hubo salvamentos parciales de cuatro magistrados.
 - Conocen las Salas Especiales de Decisión del Consejo de Estado (decisiones del Procurador, las
   Salas de Juzgamiento y los delegados) y los Tribunales Administrativos (procuradores
   regionales de juzgamiento) (art. 238B).
+- Para el elegido sancionado, lee las dos viñetas siguientes junto con las reglas 3 y 7 de la unificación
+  (sin más formalidades que legitimidad, oportunidad y sustentación; examen integral).
 - Causales (art. 238C): violación directa o indirecta de la ley sustancial; incongruencia entre
   pliego y fallo; nulidad; error en la dosificación; documentos decisivos recobrados; documentos
   falsos; delito determinante; cambio favorable de precedente de la Corte o del Consejo de Estado.
@@ -38,37 +40,46 @@ Hubo salvamentos parciales de cuatro magistrados.
   se cuentan desde que se produce el hecho que funda la causal.
 - ⚠️ **Para el elegido popularmente no cuentes desde la ejecutoria sin más**: la unificación del
   Consejo de Estado (sección siguiente) cuenta los 30 días desde la **notificación** de la sanción.
-- El recurso también procede contra fallos absolutorios y archivos cuando se trate de violaciones de
+- Aparte del recurso sobre elegidos, la norma también lo prevé contra fallos absolutorios y archivos cuando se trate de violaciones de
   derechos humanos o del DIH; lo interpone el quejoso, víctima o perjudicado (L. 2094, arts. 54 y 57).
 - Para ejecutar la sanción de un elegido se exige certificación judicial de que no se interpuso el
   recurso, fue rechazado o se resolvió desfavorablemente (art. 236 par., texto de la L. 2094).
 
 ## Unificación del Consejo de Estado sobre el recurso de elegidos
 Auto de unificación de la Sala Plena de lo Contencioso Administrativo, exp.
-11001-03-15-000-2023-00871-00, 3 de diciembre de 2024, M.P. Luis Alberto Álvarez Parra. Leído
-**parcialmente**, en una copia y no en la relatoría del Consejo de Estado, mediante una
-herramienta que resume (enlace en `fuentes.md`). Tres de sus reglas:
+11001-03-15-000-2023-00871-00, 3 de diciembre de 2024, M.P. Luis Alberto Álvarez Parra. Sus siete
+reglas, según las transcribe la SU-426 de 2025 (nota 76), en resumen:
 1. **Procedencia:** solo contra decisiones de la Procuraduría de **segunda instancia o de doble
-   conformidad** que impongan destitución, suspensión o inhabilidad, a quien ocupaba cargo de
-   elección popular al ser sancionado, o por falta cometida durante el mandato si la sanción
-   posterior implica inhabilidad. Por eso el primer fallo se apela en el proceso disciplinario.
-2. **Suspensión:** la sanción no se ejecuta hasta que quede en firme la sentencia que resuelve el
-   recurso.
-3. **Intervención del sancionado:** **30 días siguientes a la notificación** de la decisión
-   sancionatoria para presentar sus reparos y pedir pruebas, directamente o con apoderado. No
-   está limitado a las causales del art. 238C.
+   conformidad** con destitución, suspensión o inhabilidad a servidores de elección popular, si están en
+   ejercicio al imponerse la sanción, o por faltas del mandato si la sanción posterior comporta
+   inhabilidad. Por eso el primer fallo se apela en el proceso disciplinario.
+2. **Suspensión:** la ejecución queda suspendida hasta la ejecutoria de la sentencia de revisión.
+3. **Intervención del sancionado:** **dentro de los 30 días siguientes a la notificación** de la
+   decisión sancionatoria puede formular cargos, argumentar, pedir pruebas y contradecir, directamente o
+   con apoderado, sin más exigencias formales que legitimidad, oportunidad y sustentación.
+4. **Inicio:** el trámite inicia con el auto que avoca conocimiento; la Procuraduría puede oponerse
+   (art. 59 de la Ley 2094).
+5. **Contra la sentencia confirmatoria** procede el recurso de doble conformidad, con el trámite del
+   art. 247 del CPACA.
+6. El recurso de doble conformidad contra sentencias de las Salas Especiales lo decide la Sala Especial
+   que siga en orden numérico.
+7. El examen es **integral**: constitucionalidad, convencionalidad y legalidad.
 
-⚠️ Pendiente antes de actuar: abrir el texto en la relatoría del Consejo de Estado, cotejar estas
-reglas, leer **las demás reglas y la parte resolutiva** (no leídas) y revisar lo que se haya
-decidido después. Calcula el plazo desde la notificación y no esperes al último día.
+Calcula el plazo desde la notificación y no esperes al último día.
+
+Si el caso del elegido no encaja en la regla 1 (por ejemplo, multa o amonestación, o ya no ejercía el
+cargo y la falta no es del mandato con inhabilidad), no des por hecho que hay revisión automática: cuenta
+desde ya los 4 meses de nulidad y restablecimiento (abajo) y confirma la vía en el auto de unificación.
 ⚠️ Hay al menos otra providencia posterior de Sala Plena (exp. 11001-03-15-000-2023-07089-00, 2025), no
 leída: ábrela antes de dar por vigentes estas reglas.
 
 ## Sentencia SU-426 de 2025
-M.P. Jorge Enrique Ibáñez Najar, 15 de octubre de 2025. Se leyó solo una parte, mediante una
-herramienta que resume. Recoge la unificación del Consejo de Estado e insta a las autoridades
-competentes para el recurso a cumplir la C-030. ⚠️ **No se leyó la parte resolutiva** ni se
-comprobó qué decide sobre el plazo: no le atribuyas reglas, órdenes ni efectos sin abrirla.
+M.P. Jorge Enrique Ibáñez Najar, 15 de octubre de 2025. Parte resolutiva: ampara el debido proceso de la
+Procuraduría, deja sin efectos la sentencia del 11 de octubre de 2023 de la Sección Segunda (rad.
+2014-00564-01) y ordena decidir de nuevo, porque la Procuraduría sí tenía competencia para sancionar a
+elegidos cuando se expidieron esos actos; e insta a quienes conocen del recurso de los arts. 54 y
+siguientes de la Ley 2094 a cumplir la C-030 de 2023. No fija un plazo distinto para el recurso.
+[sentencia](https://www.corteconstitucional.gov.co/relatoria/2025/SU426-25.htm)
 
 ## Sanciones anteriores al cambio: SU-382 de 2024
 M.P. Natalia Ángel Cabo, 11 de septiembre de 2024. El estándar nuevo (que comenzó con la C-146

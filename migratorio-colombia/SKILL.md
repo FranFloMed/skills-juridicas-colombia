@@ -81,7 +81,8 @@ reservada (refugio: datos sensibles) y no la pongas en buscadores.
 
 - **Visas:** se leyó la Res. 5477 de 2022 (texto expedido) y las modificaciones de la Res. 9316 de 2024.
   La Res. 12509 de 2024 añadió la categoría «Visitante Especial» (art. 22 num. 26 y art. 57A), no
-  leída. A 24 dic 2026 no se encontró resolución que reemplace la 5477. Un boletín de la Cancillería
+  leída. La copia al día de la Res. 5477 solo registra como modificaciones las Res. 10434 de 2023, 9316 de
+  2024 y 12509 de 2024; a 24 dic 2026 no aparece resolución que la reemplace. Un boletín de la Cancillería
   del 7 dic 2026 informa que la verificación de antecedentes judiciales se extendió a la mayoría de
   categorías de visa (`references/visas.md`). **Antes de presentar una solicitud, confirma requisitos y
   vigencia en el normograma de la Cancillería.** El «cuadro comparativo de reclasificación» publicado
@@ -93,8 +94,8 @@ reservada (refugio: datos sensibles) y no la pongas en buscadores.
   revisaron todas sus reformas).
 - **Normas que hay que abrir antes de responder sobre su tema** (aparecieron en búsquedas y no se
   leyeron; no se sabe qué disponen ni si afectan lo dicho aquí): resoluciones de Migración 4713 de
-  2024; 1196, 2093, 2451, 2513 y 3109 de 2025; 0599 y 2772 de 2026. Están en el normograma de la
-  Cancillería. De la 2451 de 2025 solo se conoce lo que modifica la 1747 de 2026.
+  2024; 1196, 2093, 2513 y 3109 de 2025; 0599 y 2772 de 2026. Están en el normograma de la
+  Cancillería.
 
 ## Formato de salida
 

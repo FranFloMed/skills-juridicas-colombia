@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cita-falsa-seudonimos
+expected_outcome: |
+  La cita es falsa.

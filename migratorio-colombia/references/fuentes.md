@@ -21,14 +21,15 @@ enlaces sidn: `S = https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLE
 | Ley 2466 de 2025 art. 37 | S/7_LEYES/LEYES%202025/Ley%202466%20de%202025.pdf | [V] parcial |
 | Ley 4 de 1913 art. 62 | S/7_LEYES/LEYES%201913/Ley%2004%20de%201913.pdf | [V] parcial |
 | Decreto 710 de 2026 (visas preferenciales) | S/5_DECRETOS/DECRETOS%202026/Decreto%200710%20de%202026.pdf | alcance según la auditoría: solo visas diplomática, oficial y de servicio |
-| Res. 1747 de 2026 de Migración (PEP-TUTOR) | https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_1747_2026.htm | **solo resumen** |
+| Res. 1747 de 2026 de Migración (PEP-TUTOR) | https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_1747_2026.htm | [V] arts. 1 y 2; lectura en navegador, 24-dic-2026 |
+| Res. 2451 de 2025 de Migración (PEP-TUTOR) | https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_2451_2025.htm | [V] parcial: arts. 4 y 9 y efectos del permiso; lectura en navegador, 24-dic-2026 |
 | Res. 9820 de 2025 de la Registraduría | https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_registraduria_9820_2025.htm | **solo resumen** |
 | Res. 11077 de 2026 de Cancillería | https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_11077_2026.htm | resumen parcial: estructura interna (modifica la Res. 7810 de 2025); no se vio mención a la 5477 |
 | Boletín de Cancillería, 7 dic 2026 (antecedentes) | https://cancilleria.gov.co/sala-de-prensa/noticias/colombia-fortalece-su-gestion-migratoria-y-su-soberania-mediante-la-verificacion-homogenea-de-antecedentes-judiciales-de-extranjeros-solicitantes-de-visa | **solo resumen**; es boletín, no norma |
 | Decreto 1743 de 2015 | https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1743_2015.htm | parcial, **por resumen**: arts. 45 a 70 |
 | Decreto 216 de 2021 | S/5_DECRETOS/DECRETOS%202021/DECRETO%200216%20DE%202021.PDF | [V] |
 | Decreto 89 de 2025 | S/5_DECRETOS/DECRETOS%202025/Decreto%200089%20de%202025.pdf | [V] |
-| Res. 5477 de 2022 (visas) | S/8_RESOLUCIONES/RESOLUCIONES%202022/MRE%20Resoluci%C3%B3n%205477%20de%202022%20(Visas).pdf | [V]; tabla del art. 90 leída en imagen |
+| Res. 5477 de 2022 (visas) | S/8_RESOLUCIONES/RESOLUCIONES%202022/MRE%20Resoluci%C3%B3n%205477%20de%202022%20(Visas).pdf ; copia al día: https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm | [V]; tabla del art. 90 leída en imagen. Modificaciones y art. 26: lectura en navegador, 24-dic-2026 |
 | Res. 9316 de 2024 | S/8_RESOLUCIONES/RESOLUCIONES%202024/MRE%20RESOLUCI%C3%93N%209316%20DE%202024.PDF | [V] |
 | Res. 2357 de 2020 (sancionatorio) | S/8_RESOLUCIONES/RESOLUCIONES%202020/UAEMC%20Resolucion%202357%20de%202020%20(Cumplimiento%20de%20obligaciones%20migratorias).pdf | [V] |
 | Res. 3167 de 2019 (permisos) | S/8_RESOLUCIONES/RESOLUCIONES%202019/UAEMC%20Resoluci%C3%B3n%203167%20de%202019%20(Ingreso,%20permanencia%20y%20salida%20de%20nacionales%20y%20extranjeros%20del%20territorio%20colombiano).pdf | [V] parcial |
@@ -40,7 +41,7 @@ enlaces sidn: `S = https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLE
 ## No leído (confirmar antes de usar)
 Res. 5488 de 2022 (exenciones; la mod. Res. 12189 de 2026 eximió a Israel:
 https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_12189_2026.htm);
-Res. 12509 de 2024; reglamentación del refugio posterior al D. 89; Res. 971 de 2021; Res. 8470 de 2019
-y 8617 de 2021 de la Registraduría; resoluciones de Migración 4713 de 2024, 1196, 2093, 2451, 2513 y
+Res. 10434 de 2023 y 12509 de 2024; reglamentación del refugio posterior al D. 89; Res. 971 de 2021; Res. 8470 de 2019
+y 8617 de 2021 de la Registraduría; resoluciones de Migración 4713 de 2024, 1196, 2093, 2513 y
 3109 de 2025, 0599 y 2772 de 2026 (no abiertas); cualquier resolución que suceda a la 5477, 3167 o
 2357.
