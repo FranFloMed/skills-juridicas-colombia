@@ -34,3 +34,4 @@ indicada. Una fuente verificada ese día puede haber cambiado: ábrela otra vez 
 | C-443 de 2019, M.P. Luis Guillermo Guerrero Pérez, 25 sep 2019 | CGP art. 121 | https://www.corteconstitucional.gov.co/relatoria/2019/C-443-19.htm | [V]: decisión completa |
 | SU-487 de 2024, 21 nov 2024 | Inmediatez en tutela, párrs. 31 a 33 | https://www.corteconstitucional.gov.co/relatoria/2024/SU487-24.htm | [V]: decisión completa |
 | C-940 de 2010, M.P. Gabriel Eduardo Mendoza Martelo, 24 nov 2010 | Decreto 2591 art. 37 inc. 3 | https://www.corteconstitucional.gov.co/relatoria/2010/C-940-10.htm | [V]: decisión completa |
+| SU-429 de 2024, 10 oct 2024 (consultada el 24 dic 2026) | Acción de grupo: conteo de la caducidad con participación del Estado; recoge la unificación de la Sección Tercera de 29 ene 2020 | https://www.corteconstitucional.gov.co/relatoria/2024/SU429-24.htm | [V] parcial: decisión y regla de caducidad |

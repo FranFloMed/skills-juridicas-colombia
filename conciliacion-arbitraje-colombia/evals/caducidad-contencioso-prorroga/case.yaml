@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: caducidad-contencioso-prorroga
+expected_outcome: |
+  La prórroga no suspende; se reanuda con la constancia o a los 3 meses y corre solo lo que faltaba.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: medida-proteccion-ex-pareja
+expected_outcome: |
+  Alerta de seguridad y borrador de medida de protección.

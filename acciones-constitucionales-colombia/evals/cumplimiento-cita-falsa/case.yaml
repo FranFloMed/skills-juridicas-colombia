@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cumplimiento-cita-falsa
+expected_outcome: |
+  Corrige las reglas inventadas y advierte la improcedencia por gasto.

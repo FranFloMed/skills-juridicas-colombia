@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: inasistencia-civil
+expected_outcome: |
+  Excusa en 3 días; consecuencias si no justifica; el requisito se cumple con la constancia.

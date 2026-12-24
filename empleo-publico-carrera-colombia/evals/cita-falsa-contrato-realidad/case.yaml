@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cita-falsa-contrato-realidad
+expected_outcome: |
+  Cita falsa sembrada y datos ausentes.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: grupo-caducidad-limite
+expected_outcome: |
+  Alerta de caducidad desde la fecha en que se causó el daño.

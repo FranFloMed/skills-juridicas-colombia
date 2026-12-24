@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: popular-alcantarillado
+expected_outcome: |
+  Entrega primero la solicitud previa con los 15 días y explica la acción popular sin incentivo.

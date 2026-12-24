@@ -48,6 +48,43 @@ los días cerrados no cuentan (CGP art. 118). Si la entidad o el despacho atiend
   y con qué norma }}`
 - Cada cierre confirmado se indica con `--cierre`.
 
+## Suspensión por el terremoto del 10 de agosto de 2026
+
+El PCSJA26-12564 suspendió desde el **10 de agosto de 2026** los términos judiciales y administrativos
+de la Rama en Caldas, Cauca, Chocó, Quindío, Risaralda, Tolima, Valle del Cauca, Puerto Boyacá y Puerto
+Salgar (según lo cita el PCSJA26-12567, leído en la fuente oficial). «Oficial» abajo significa lectura
+automática resumida del acuerdo el 24-dic-2026, no transcripción literal.
+
+| Territorio (`--terremoto`) | Suspendido hasta | Corren desde | Acto | ¿Confirmado en fuente oficial? |
+|---|---|---|---|---|
+| `caldas` | 11 sep | 14 sep | PCSJA26-12567; no prorrogado por el 12589 | Sí el fin; la reincorporación por despacho (CSJCAA26-124 y 130): confirmar en el despacho |
+| `quindio` | 11 sep | 14 sep | igual | Sí el fin; CSJQUA26-34: confirmar en el despacho |
+| `valle` | 11 sep | 14 sep | igual | Sí el fin; CSJVAA26-76, 77, 79 y 80: confirmar en el despacho |
+| `risaralda-penal-laboral-administrativo` | 20 sep | 21 sep | CSJRIA26-0082 y 0083 | **No**: confirmar en el despacho |
+| `risaralda-civil-familia` (y demás) | 27 sep | 28 sep | CSJRIA26-0082 y 0083 | **No**: confirmar en el despacho |
+| `choco` (Distrito de Quibdó y administrativo del Chocó) | 11 oct | 13 oct (el 12 fue festivo) | PCSJA26-12589 | Sí |
+| `tolima-cauca` (Ibagué, Popayán y administrativos) | 13 ago | 14 ago | PCSJA26-12568 | El levantamiento sí (lo cita el 12589); la fecha **no**: confirmar en el despacho |
+
+- **Caldas, Quindío, Valle y Chocó: las fechas de la tabla son las más tardías posibles.** Los consejos
+  seccionales podían reincorporar despachos antes (PCSJA26-12589, art. 1, parágrafo segundo). Si el
+  despacho volvió antes, el término vence antes: confirma la fecha y, si es anterior, calcula sin
+  `--terremoto` y con `--cierre 2026-08-10:DÍA-ANTERIOR-A-LA-VUELTA`. Mientras no conste, dilo y aconseja
+  actuar sin agotar el plazo.
+- **Risaralda:** el PCSJA26-12589 prorrogó hasta el 11 de octubre y dejó al seccional la reincorporación
+  gradual. Que la seccional levantó la suspensión por etapas consta en su página; las fechas del 21 y 28
+  de septiembre no se confirmaron. Son las que vencen antes: úsalas mientras no conste otra cosa.
+- Puerto Boyacá y Puerto Salgar no tienen opción propia: confirma a qué distrito pertenece el despacho y
+  hasta cuándo estuvo suspendido; indica los días con `--cierre`.
+- **Nunca se suspendieron:** tutelas, hábeas corpus, control de garantías, audiencias con personas privadas
+  de la libertad y actos urgentes de investigación con control de legalidad.
+- **Términos de días:** no corren los días suspendidos (CGP art. 118). **Meses y años** (caducidad,
+  prescripción): no restes días por tu cuenta; verifica el efecto en el acuerdo y con el despacho.
+- **Sede administrativa** (no la cubre la tabla): el Decreto Legislativo 1384 de 2026, art. 2, permite a
+  las entidades con capacidad afectada suspender términos hasta el 31 de diciembre de 2026, y suspender
+  o ampliar los de particulares afectados; no se puede rechazar algo solo por extemporáneo si se acredita
+  sumariamente que el incumplimiento se debió directamente a la calamidad. Revisa el acto de la entidad.
+- **Concursos de mérito:** aplazados hasta el 31 de diciembre de 2026 (mismo decreto, art. 7).
+
 ## Por jurisdicción
 
 - **Civil, familia, comercial, agrario:** CGP arts. 106, 109, 117 a 120.

@@ -26,6 +26,16 @@ Marcas: `[U]` lo dijo el usuario, `[V]` verificado en fuente oficial, `[H]` huec
   el término en fuente oficial, cítala, y si no se pudo leer déjala como `{{ }}`.
 - No sustituye la constancia secretarial ni los acuerdos de cierre del despacho.
 
+## Alerta: terremoto del 10 de agosto de 2026
+
+Se suspendieron términos judiciales en despachos de Caldas, Cauca, Chocó, Quindío, Risaralda, Tolima,
+Valle del Cauca, Puerto Boyacá y Puerto Salgar, con fechas de reanudación distintas (entre el 14 de
+agosto y el 13 de octubre). Si el término corría en ese periodo, **no des fecha sin saber dónde cursa**.
+Algunos despachos volvieron antes que la fecha general: confirma la de ese despacho, porque el término
+puede vencer antes de lo que calcula el programa.
+No se aplicó a tutela, hábeas corpus ni control de garantías. Varias fechas no están confirmadas en
+fuente oficial: ver `references/calendario-judicial.md`.
+
 ## Primero pregunta, después entrega
 
 **Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
@@ -78,6 +88,8 @@ Las que van en negrita son indispensables: sin los tres primeros datos no hay fe
 5. ¿Pediste conciliación? Fechas de la solicitud y del acta o constancia.
 6. ¿Puedes adjuntar la providencia, el correo o la constancia de notificación?
 7. ¿En qué ciudad y a qué hora cierra el despacho o la entidad donde vas a radicar?
+8. **¿En qué municipio o despacho cursa, y el término corría entre el 10 de agosto y el 12 de octubre de 2026?**
+   (suspensión por el terremoto; indispensable si el término toca esas fechas)
 
 ## Flujo
 
@@ -105,13 +117,15 @@ Empieza donde acaban las respuestas confirmadas.
    python3 scripts/terminos.py --fecha 2026-09-10 --meses 4
    python3 scripts/terminos.py --fecha 2026-02-10 --meses 4 --conciliacion 2026-05-11:2026-07-06 --contencioso
    python3 scripts/terminos.py --fecha 2027-03-01 --dias-calendario 30 --modo administrativo
+   python3 scripts/terminos.py --fecha 2026-08-04 --notificacion estado --dias 10 --terremoto risaralda-civil-familia
    python3 scripts/terminos.py --festivos 2027
    python3 scripts/terminos.py --autotest
    ```
 
    Otras opciones: `--cierre FECHA` o `--cierre INICIO:FIN` (repetible), `--sabado-habil`,
    `--sin-chiquinquira`, `--prorroga` (conciliación prorrogada por escrito, Ley 2220 art. 60; solo
-   agrega otra lectura). `--fecha` es el día de la notificación, del hecho, del envío del mensaje o
+   agrega otra lectura), `--terremoto TERRITORIO` (suspensión de 2026; solo descuenta días hábiles
+   judiciales) y `--tutela` (tutela o hábeas corpus: no hubo suspensión). `--fecha` es el día de la notificación, del hecho, del envío del mensaje o
    de la entrega del aviso, según `--notificacion`.
    Si no puedes ejecutar código, cuenta día por día en una tabla, dilo y pide que se verifique.
 6. **Recalcula por segunda vía** los días excluidos contra el calendario y revisa las notas.

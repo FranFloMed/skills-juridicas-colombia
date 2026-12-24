@@ -26,6 +26,10 @@ Base de leyes: `https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS
 | Ley 906 de 2004 | arts. 157, 169 | [PDF](https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202004/Ley%20906%20de%202004.pdf) | T: art. 169 sin verificar reformas; art. 157 ver arriba |
 | Ley 2220 de 2022 | arts. 56, 60, 67, 96 | [PDF](https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%202022/Ley%202220%20de%202022.pdf) | T |
 | Decreto 2591 de 1991 | arts. 1, 15, 16, 29 a 32 | [PDF](https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/5_DECRETOS/DECRETOS%201991/Decreto%202591%20de%201991(Reglamenta%20la%20acci%C3%B3n%20de%20tutela).pdf) | T (escaneado) |
+| Acuerdo PCSJA26-12567 (12 ago 2026), que cita el 12564 | Suspensión por el terremoto y prórroga al 11 sep | [PDF](https://actosadministrativos.ramajudicial.gov.co/Home/GetFile?nombreArchivo=PCSJA26-12567+MMBD.pdf) | P: lectura automática resumida |
+| Acuerdo PCSJA26-12589 (10 sep 2026), que cita el 12568 | Prórroga al 11 oct en Chocó y Risaralda | [PDF](https://actosadministrativos.ramajudicial.gov.co/Home/GetFile?nombreArchivo=PCSJA26-12589.pdf) | P: lectura automática resumida |
+| Decreto Legislativo 1384 de 2026, arts. 2 y 7 | Sede administrativa y concursos | https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1384_2026.htm | P: art. 2 leído literal; control de constitucionalidad sin revisar |
+| Cronología no oficial (Judiser) | Fechas de reanudación no confirmadas | https://judiser.co/orientacion-judicial/suspension-terminos-judiciales-terremoto-2026/ | No oficial: no sirve de fundamento |
 
 ## Pendiente de verificar (no se usa como fundamento)
 
@@ -38,3 +42,5 @@ Base de leyes: `https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS
 - Estado de la demanda contra la Ley 2578 de 2026.
 - Norma y práctica sobre el 17 de diciembre y el horario de los despachos.
 - Reformas a los artículos leídos solo en texto expedido (marca **T**).
+- Terremoto de 2026: texto de los acuerdos PCSJA26-12564 y 12568, CSJRIA26-0082 y 0083, CSJVAA26-80 y los
+  demás seccionales (índice: https://www.ramajudicial.gov.co/web/medidas-de-emergencia).

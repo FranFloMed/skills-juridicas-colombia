@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: provisional-retiro-por-lista
+expected_outcome: |
+  Verifica protección relativa, motivación y caducidad.

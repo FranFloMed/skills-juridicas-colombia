@@ -25,6 +25,26 @@ AVISOS_FIJOS = [
     "notificación y la fecha resultante antes de confiar en ella. No deje el acto para el último día.",
 ]
 
+# Suspensión de términos judiciales por el terremoto del 10-ago-2026 (ver ../references/calendario-judicial.md)
+TERREMOTO_INICIO = date(2026, 8, 10)
+TERREMOTO_VENTANA_FIN = date(2026, 10, 12)
+_ANTES = ("OJO: es la fecha de reanudación MÁS TARDÍA posible. Los consejos seccionales podían reincorporar "
+          "despachos antes; si el suyo volvió antes, el término vence ANTES de lo calculado. Confirme en el "
+          "despacho; si volvió antes, repita sin --terremoto y con --cierre 2026-08-10:DÍA-ANTERIOR-A-LA-VUELTA.")
+_NO_PRORROGA = "Suspensión hasta el 11-sep según PCSJA26-12567, sin nueva prórroga en PCSJA26-12589. " + _ANTES
+_RISARALDA = ("Fecha de reanudación NO confirmada en fuente oficial (CSJRIA26-0082 y 0083): confirmar en el despacho. "
+              "El PCSJA26-12589 había prorrogado hasta el 11-oct y dejó al seccional la reincorporación gradual.")
+TERRITORIOS = {  # nombre: (primer día en que vuelven a correr, advertencia sobre su grado de verificación)
+    "caldas": (date(2026, 9, 14), _NO_PRORROGA),
+    "quindio": (date(2026, 9, 14), _NO_PRORROGA),
+    "valle": (date(2026, 9, 14), _NO_PRORROGA),
+    "risaralda-penal-laboral-administrativo": (date(2026, 9, 21), _RISARALDA),
+    "risaralda-civil-familia": (date(2026, 9, 28), _RISARALDA),
+    "choco": (date(2026, 10, 13), "Suspensión hasta el 11-oct según PCSJA26-12589; el 12 fue festivo. " + _ANTES),
+    "tolima-cauca": (date(2026, 8, 14), "El PCSJA26-12589 confirma que el PCSJA26-12568 levantó la suspensión; la fecha "
+                     "de reanudación (14-ago) NO está confirmada en fuente oficial: confirmar en el despacho."),
+}
+
 
 class EntradaInvalida(Exception):
     pass
@@ -81,7 +101,8 @@ def festivos(anio, chiquinquira=True):
 
 class Calendario:
     def __init__(self, modo="judicial", cierres=(), sabado_habil=False,
-                 sin_vacancia=False, chiquinquira=True):
+                 sin_vacancia=False, chiquinquira=True, terremoto=None):
+        self.terremoto = terremoto
         self.modo = modo
         self.cierres = set(cierres)
         self.sabado_habil = sabado_habil
@@ -91,6 +112,8 @@ class Calendario:
 
     def motivo(self, d):
         """Por qué el día es inhábil, o None si es hábil."""
+        if self.terremoto and TERREMOTO_INICIO <= d < TERRITORIOS[self.terremoto][0]:
+            return f"suspensión de términos por el terremoto ({self.terremoto})"
         if d in self.cierres:
             return "cierre o suspensión indicados por el usuario"
         if self.modo == "garantias":  # Ley 906 art. 157: todos los días son hábiles
@@ -192,7 +215,7 @@ def contar_dias_habiles(primer_dia, n, cal, excluidos):
 
 
 def calcular(fecha, unidad, n, cal, notificacion="evento", conciliacion=None, contencioso=False,
-             prorroga=False):
+             prorroga=False, terremoto=None, tutela=False):
     """Devuelve dict con vence (principal), temprana, alternativas, excluidos, notas.
 
     Entre dos lecturas jurídicas la principal es la que vence antes, salvo en meses y
@@ -214,6 +237,22 @@ def calcular(fecha, unidad, n, cal, notificacion="evento", conciliacion=None, co
             "En sede administrativa no se suman los dos días de la Ley 2213: la notificación electrónica "
             "queda surtida cuando el interesado accede (CPACA art. 56). Use --notificacion personal con la "
             "fecha certificada del acceso, o revise la norma especial (por ejemplo, la tributaria).")
+    if terremoto:
+        if terremoto not in TERRITORIOS:
+            raise EntradaInvalida(f"Territorio desconocido: {terremoto}. Use: {', '.join(TERRITORIOS)}.")
+        if tutela:
+            raise EntradaInvalida("La suspensión por el terremoto no se aplicó a tutela ni a hábeas corpus: "
+                                  "quite --terremoto.")
+        if cal.modo == "garantias":
+            raise EntradaInvalida("La suspensión por el terremoto no se aplicó a control de garantías: quite --terremoto.")
+        if cal.modo == "administrativo":
+            raise EntradaInvalida("--terremoto es solo para términos judiciales. En sede administrativa revise el acto "
+                                  "de la entidad y el Decreto Legislativo 1384 de 2026, art. 2; si la entidad suspendió "
+                                  "términos, indique esos días con --cierre.")
+    # La suspensión solo se descuenta de términos de días hábiles (CGP art. 118)
+    cal_base = cal
+    if terremoto and unidad == "dias":
+        cal = Calendario(cal.modo, cal.cierres, cal.sabado_habil, cal.sin_vacancia, cal.chiquinquira, terremoto)
     notas, opciones = [], []  # opciones: (fecha, explicación, primer día, excluidos, rango)
     bases = inicios(fecha, notificacion, cal)
 
@@ -335,12 +374,39 @@ def calcular(fecha, unidad, n, cal, notificacion="evento", conciliacion=None, co
     if unidad == "calendario":
         motivos.append(cal.motivo(v) or "")
     if any("Chiquinquirá" in m for m in motivos):
-        otro = Calendario(cal.modo, cal.cierres, cal.sabado_habil, cal.sin_vacancia, False)
-        sin = calcular(fecha, unidad, n, otro, notificacion, conciliacion, contencioso, prorroga)["vence"]
+        otro = Calendario(cal_base.modo, cal.cierres, cal.sabado_habil, cal.sin_vacancia, False)
+        sin = calcular(fecha, unidad, n, otro, notificacion, conciliacion, contencioso, prorroga,
+                       terremoto, tutela)["vence"]
         efecto = f"Sin ese festivo vencería el {sin:%d/%m/%Y}." if sin != v else "La fecha no cambia sin él."
         notas.append("El cálculo toca el festivo de la Virgen de Chiquinquirá (Ley 2578 de 2026), demandado "
                      f"ante la Corte Constitucional: confirme que sigue vigente. {efecto} Ante la duda, actúe "
                      "con la fecha más temprana.")
+    ultima = max(x[0] for x in finales)
+    toca = fecha <= TERREMOTO_VENTANA_FIN and ultima >= TERREMOTO_INICIO
+    if terremoto:
+        reanuda, advertencia = TERRITORIOS[terremoto]
+        if unidad == "dias" and toca:
+            notas.append(f"Terremoto ({terremoto}): no se contaron los días del {TERREMOTO_INICIO:%d/%m/%Y} al "
+                         f"{reanuda - DIA:%d/%m/%Y}; vuelven a correr el {reanuda:%d/%m/%Y}. {advertencia}")
+            if TERREMOTO_INICIO <= fecha < reanuda:
+                notas.append("El hecho o la notificación cae dentro de la suspensión: confirme con el despacho "
+                             "que se surtió válidamente y desde cuándo cuenta.")
+        elif unidad != "dias" and toca:
+            dentro = (" ALERTA DE FECHA: el vencimiento cae dentro de la suspensión y aquí NO se corrió."
+                      if TERREMOTO_INICIO <= temprana < reanuda else "")
+            notas.append(f"Terremoto ({terremoto}): NO se restó ningún día a este término ({unidad}). Verifique el "
+                         "efecto de la suspensión en el acuerdo y con el despacho (CGP art. 118) y entretanto "
+                         f"actúe con la fecha calculada o antes.{dentro} {advertencia}")
+        notas.append("La suspensión no se aplicó a tutela, hábeas corpus, control de garantías, audiencias con "
+                     "personas privadas de la libertad ni actos urgentes de investigación con control de legalidad.")
+    elif toca and not tutela and cal.modo == "judicial":
+        notas.append("ALERTA TERREMOTO: el cálculo toca el periodo del 10/08/2026 al 12/10/2026 y no se descontó ninguna "
+                     "suspensión. ¿En qué municipio o despacho cursa? Si es en Caldas, Quindío, Valle, Risaralda, "
+                     "Chocó, Tolima o Cauca (o en Puerto Boyacá o Puerto Salgar), revise "
+                     "references/calendario-judicial.md y repita con --terremoto TERRITORIO.")
+    elif toca and cal.modo == "administrativo":
+        notas.append("TERREMOTO: si la entidad o el interesado resultaron afectados, revise la suspensión o "
+                     "ampliación de términos (Decreto Legislativo 1384 de 2026, art. 2).")
     return {"vence": v, "temprana": temprana, "nominal": nominal, "primer_dia": arranque, "como": como,
             "excluidos": ex, "alternativas": alternativas, "notas": notas}
 
@@ -541,7 +607,39 @@ def autotest():
         r = calcular(d("2026-03-02"), "dias", 3, j, forma)
         ok(f"retiro de copias con {forma}", any("art. 91" in x for x in r["notas"]), True)
 
+    # Terremoto 2026: estado del mar 4-ago; corren 5 y 6 (el 7 es festivo) y faltan 8 días hábiles
+    def t(territorio, fecha="2026-08-04", n=10, forma="estado"):
+        return v(fecha, "dias", n, notificacion=forma, terremoto=territorio)
+
+    ok("sin suspensión", t(None), d("2026-08-20"))
+    ok("Pereira civil: corre el 28-sep", t("risaralda-civil-familia"), d("2026-10-07"))
+    ok("Pereira laboral: corre el 21-sep", t("risaralda-penal-laboral-administrativo"), d("2026-09-30"))
+    ok("Caldas: corre el 14-sep", t("caldas"), d("2026-09-23"))
+    ok("Chocó: corre el 13-oct", t("choco"), d("2026-10-22"))
+    ok("Tolima y Cauca: corre el 14-ago", t("tolima-cauca"), d("2026-08-26"))
+    ok("Valle: estado durante la suspensión", t("valle", "2026-08-31", 3), d("2026-09-16"))
+    ok("Quindío: mensaje de datos al reanudar", t("quindio", "2026-09-10", 3, "mensaje-datos"), d("2026-09-18"))
+    r = calcular(d("2026-05-05"), "meses", 4, j, terremoto="caldas")
+    ok("meses: no resta días", (r["vence"], r["temprana"]), (d("2026-09-07"), d("2026-09-07")))
+    ok("meses: avisa que se verifique", any("NO se restó" in x and "art. 118" in x and "ALERTA DE FECHA" in x
+                                             for x in r["notas"]), True)
+
+    def pregunta(**kw):
+        cal = kw.pop("cal", j)
+        return any("¿En qué municipio" in x for x in calcular(d("2026-08-04"), "dias", 10, cal, "estado", **kw)["notas"])
+
+    ok("sin la opción pregunta el territorio", pregunta(), True)
+    ok("con la opción no pregunta", pregunta(terremoto="caldas"), False)
+    ok("tutela: no pregunta", pregunta(tutela=True), False)
+    ok("garantías: no pregunta", pregunta(cal=g), False)
+    ok("fuera del periodo no pregunta",
+       any("TERREMOTO" in x for x in calcular(d("2026-11-03"), "dias", 5, j, "estado")["notas"]), False)
+
     for nombre, llamada in [
+        ("terremoto en tutela", lambda: v("2026-08-04", "dias", 3, terremoto="caldas", tutela=True)),
+        ("terremoto en garantías", lambda: v("2026-08-04", "dias", 3, g, terremoto="caldas")),
+        ("terremoto en sede administrativa", lambda: v("2026-08-04", "dias", 3, a, terremoto="caldas")),
+        ("territorio desconocido", lambda: v("2026-08-04", "dias", 3, terremoto="pereira")),
         ("fecha que no existe", lambda: leer_fecha("2027-02-29")),
         ("formato", lambda: leer_fecha("10/01/2027")),
         ("año absurdo", lambda: leer_fecha("1700-01-01")),
@@ -585,6 +683,10 @@ def main(argv=None):
     p.add_argument("--sabado-habil", action="store_true", help="la entidad o despacho atiende sábados")
     p.add_argument("--sin-vacancia", action="store_true", help="despacho sin vacaciones colectivas")
     p.add_argument("--sin-chiquinquira", action="store_true", help="si la Ley 2578 de 2026 dejó de regir")
+    p.add_argument("--terremoto", choices=list(TERRITORIOS), metavar="TERRITORIO",
+                   help="suspensión de términos judiciales por el terremoto del 10-ago-2026: " + ", ".join(TERRITORIOS))
+    p.add_argument("--tutela", action="store_true",
+                   help="tutela o hábeas corpus: la suspensión por el terremoto no aplica")
     p.add_argument("--conciliacion", help="SOLICITUD:FIN (constancia, acta o ejecutoria de la improbación)")
     p.add_argument("--contencioso", action="store_true", help="conciliación ante el Ministerio Público (tope 3 meses)")
     p.add_argument("--prorroga", action="store_true",
@@ -620,7 +722,7 @@ def main(argv=None):
             conc = leer_rango(args.conciliacion)
         cal = Calendario(args.modo, cierres, args.sabado_habil, args.sin_vacancia, not args.sin_chiquinquira)
         r = calcular(leer_fecha(args.fecha), unidad, n, cal, args.notificacion, conc, args.contencioso,
-                     args.prorroga)
+                     args.prorroga, args.terremoto, args.tutela)
         imprimir(r, cal, unidad, n)
         return 0
     except EntradaInvalida as e:

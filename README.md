@@ -1,6 +1,6 @@
 # Skills jurídicas para Colombia
 
-Cuarenta skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
+Cuarenta y cinco skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
 
 Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo pide. No necesitas saber programar.
 
@@ -15,9 +15,10 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`auditoria-legal-normativa`](auditoria-legal-normativa/) | Revisa un escrito antes de que salga: citas, vigencia, cifras y coherencia. | Trae un programa que hace el inventario de citas. |
 | [`consultor-juridico-colombiano`](consultor-juridico-colombiano/) | Conceptos jurídicos y líneas jurisprudenciales con fuentes verificadas. | Trae un programa de cálculos. |
 | [`procesalista-colombiano`](procesalista-colombiano/) | Elegir la acción, sus requisitos y sus términos. | Varias materias. |
-| [`terminos-judiciales-colombia`](terminos-judiciales-colombia/) | Cuenta términos y calcula vencimientos con festivos, vacancia y Semana Santa, con un programa sin conexión. | Recoge el festivo del 9 de julio (Ley 2578 de 2026). |
+| [`terminos-judiciales-colombia`](terminos-judiciales-colombia/) | Cuenta términos y calcula vencimientos con festivos, vacancia y Semana Santa, con un programa sin conexión. | Recoge el festivo del 9 de julio (Ley 2578 de 2026) y la suspensión por el terremoto de agosto de 2026. |
 | [`anonimizar-expedientes`](anonimizar-expedientes/) | Reemplaza los datos personales de un expediente antes de usar una IA y permite revertirlo. | No detecta todo: una persona debe leer el texto antes de compartirlo. |
 | [`uso-responsable-ia-abogados`](uso-responsable-ia-abogados/) | Deberes al usar IA en el despacho: verificación de citas, secreto, cláusulas y política interna. |  |
+| [`conciliacion-arbitraje-colombia`](conciliacion-arbitraje-colombia/) | Conciliación extrajudicial y sus efectos, amigable composición, transacción y arbitraje, con el arbitraje ejecutivo. | Recoge las Leyes 2220 de 2022 y 2540 de 2025. |
 
 ### Jurisprudencia
 
@@ -32,6 +33,7 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | Skill | Para qué sirve | Ten en cuenta |
 |---|---|---|
 | [`tutela-colombia`](tutela-colombia/) | Tutela: procedencia, escrito, medida provisional, impugnación, cumplimiento y desacato. |  |
+| [`acciones-constitucionales-colombia`](acciones-constitucionales-colombia/) | Acción popular, de grupo, de cumplimiento, hábeas corpus y demanda de inconstitucionalidad. | La tutela tiene su propia skill. |
 
 ### Administrativo
 
@@ -40,6 +42,7 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`contencioso-administrativo-colombia`](contencioso-administrativo-colombia/) | Medios de control, conciliación previa, caducidad, recursos y cobro de sentencias al Estado. |  |
 | [`contratacion-estatal-colombia`](contratacion-estatal-colombia/) | Selección, inhabilidades, ejecución, multas, liquidación y controversias. | Recoge el Decreto 997 de 2026. |
 | [`derecho-peticion-colombia`](derecho-peticion-colombia/) | Pedir y responder: términos, reserva e insistencia, silencio, recursos y tutela. |  |
+| [`empleo-publico-carrera-colombia`](empleo-publico-carrera-colombia/) | Concursos, listas de elegibles, provisionales, encargos, retiro, reclamaciones y contrato realidad con el Estado. |  |
 
 ### Tributario
 
@@ -127,6 +130,12 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 |---|---|---|
 | [`familia-sucesiones-colombia`](familia-sucesiones-colombia/) | Alimentos, custodia, divorcio, unión marital, sociedad conyugal y herencias. | No cubre adopción. |
 
+### Género y violencias
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`violencia-genero-acoso-colombia`](violencia-genero-acoso-colombia/) | Rutas de atención, medidas de protección, incumplimiento, y acoso sexual o laboral en el trabajo y el estudio. | Primero la seguridad de la persona. Recoge la Ley 2365 de 2024. |
+
 ### Penal
 
 | Skill | Para qué sirve | Ten en cuenta |
@@ -142,6 +151,12 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`estabilidad-reforzada-transacciones`](estabilidad-reforzada-transacciones/) | Teoría del caso cuando un «mutuo acuerdo» pudo encubrir un despido con fuero. | Dos teorías: la de la Corte Constitucional y la de la Corte Suprema. |
 | [`liquidador-laboral-colombia`](liquidador-laboral-colombia/) | Liquidaciones, indemnizaciones, moratoria y reintegro con memoria de cálculo. | Trae el programa de cálculo. Valores de 2019 a 2027. |
 | [`procesos-disciplinarios-laborales`](procesos-disciplinarios-laborales/) | Citación a descargos, acta y decisión, con análisis previo de viabilidad. | Genera el documento en Word. |
+
+### Pensiones
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`pensiones-colombia`](pensiones-colombia/) | Vejez, invalidez, sobrevivientes, traslado de régimen, indemnización sustitutiva, reliquidación y reclamación. | Dice qué rige mientras la reforma pensional de 2024 sigue en discusión: confirma ese estado en cada caso. |
 
 Algunas mencionan otras skills que todavía no están en este repositorio. Las de aquí funcionan sin ellas. Seguimos agregando ramas del derecho.
 

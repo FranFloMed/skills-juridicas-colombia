@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lista-ascenso-vacante-posterior
+expected_outcome: |
+  Límite: vacante equivalente surgida después, lista por vencer y aplazamiento de 2026.

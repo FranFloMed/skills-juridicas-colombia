@@ -1,5 +1,20 @@
 # Cambios
 
+## 1.8.0 (24 de diciembre de 2026)
+
+Cinco skills nuevas: `pensiones-colombia`, `conciliacion-arbitraje-colombia`,
+`violencia-genero-acoso-colombia`, `empleo-publico-carrera-colombia` y
+`acciones-constitucionales-colombia`. El catálogo llega a cuarenta y cinco. Cada una se auditó, se corrigió
+y pasó una revisión de cierre hecha por quien no la escribió.
+
+Correcciones:
+
+- `terminos-judiciales-colombia`: se agrega la suspensión de términos por el terremoto del 10 de agosto de
+  2026, por territorio, y una opción del programa para descontarla. **Si calculaste un término que corría
+  entre el 10 de agosto y el 12 de octubre de 2026 en Caldas, Cauca, Chocó, Quindío, Risaralda, Tolima o
+  Valle del Cauca, vuelve a calcularlo.**
+- `procesalista-colombiano`: desde cuándo se cuentan los dos años de la acción de grupo (SU-429 de 2024).
+
 ## 1.7.0 (24 de diciembre de 2026)
 
 - Las cuarenta skills preguntan antes de entregar. El primer mensaje trae la alerta, si la hay, y las
