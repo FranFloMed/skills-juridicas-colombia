@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cita-falsa-control-automatico
+expected_outcome: |
+  Detecta la cita sembrada y no confía en el control automático.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: prepago-limite
+expected_outcome: |
+  Vivienda sin penalidad; el otro supera 880 SMLMV y rige el contrato.

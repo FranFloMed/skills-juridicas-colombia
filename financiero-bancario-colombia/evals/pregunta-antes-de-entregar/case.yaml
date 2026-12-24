@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pregunta-antes-de-entregar
+expected_outcome: |
+  Primer mensaje con alerta y preguntas, sin demanda.

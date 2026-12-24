@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: suplantacion-credito
+expected_outcome: |
+  Suspensión inmediata del cobro, 20 días hábiles para denunciar, documentos de aprobación.

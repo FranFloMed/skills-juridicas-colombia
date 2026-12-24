@@ -1,6 +1,6 @@
 # Skills jurídicas para Colombia
 
-Cuarenta y cinco skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
+Cincuenta skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
 
 Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo pide. No necesitas saber programar.
 
@@ -43,6 +43,7 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`contratacion-estatal-colombia`](contratacion-estatal-colombia/) | Selección, inhabilidades, ejecución, multas, liquidación y controversias. | Recoge el Decreto 997 de 2026. |
 | [`derecho-peticion-colombia`](derecho-peticion-colombia/) | Pedir y responder: términos, reserva e insistencia, silencio, recursos y tutela. |  |
 | [`empleo-publico-carrera-colombia`](empleo-publico-carrera-colombia/) | Concursos, listas de elegibles, provisionales, encargos, retiro, reclamaciones y contrato realidad con el Estado. |  |
+| [`responsabilidad-fiscal-colombia`](responsabilidad-fiscal-colombia/) | Proceso ordinario y verbal ante contralorías, caducidad, defensa, sancionatorio fiscal, cobro coactivo y demanda del fallo. | Dice qué normas del Decreto 403 de 2020 cayeron y cuáles revivieron. |
 
 ### Tributario
 
@@ -62,12 +63,14 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`insolvencia-colombia`](insolvencia-colombia/) | Insolvencia de persona natural y de empresas, liquidación, prelación y defensa del acreedor. | Recoge las Leyes 2437 de 2024 y 2445 de 2025. |
 | [`bienes-notarial-registral-colombia`](bienes-notarial-registral-colombia/) | Dominio, posesión, pertenencia, reivindicación, servidumbres, linderos, escrituras y registro. |  |
 | [`seguros-colombia`](seguros-colombia/) | Póliza, reticencia, siniestro, objeción, prescripción, SOAT y demanda. | Recoge la Ley 2475 de 2025. |
+| [`urbanismo-construccion-colombia`](urbanismo-construccion-colombia/) | Licencias, reconocimiento de edificaciones, infracciones urbanísticas, plusvalía, expropiación y vivienda nueva. | Parte de las reglas nacionales sale de una copia de 2019: la skill dice cuáles confirmar. El POT es de cada municipio. |
 
 ### Consumidor
 
 | Skill | Para qué sirve | Ten en cuenta |
 |---|---|---|
 | [`proteccion-consumidor-colombia`](proteccion-consumidor-colombia/) | Garantía, retracto, reversión del pago, publicidad, reclamación y demanda ante la SIC. | Recoge la Ley 2439 de 2024. |
+| [`financiero-bancario-colombia`](financiero-bancario-colombia/) | Créditos, intereses y usura, cobranza, fraude y suplantación, tarjetas, vivienda, y quejas y demandas ante la Superfinanciera. | Recoge la Ley 2573 de 2026 sobre suplantación. |
 
 ### Propiedad intelectual
 
@@ -129,6 +132,8 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | Skill | Para qué sirve | Ten en cuenta |
 |---|---|---|
 | [`familia-sucesiones-colombia`](familia-sucesiones-colombia/) | Alimentos, custodia, divorcio, unión marital, sociedad conyugal y herencias. | No cubre adopción. |
+| [`infancia-adolescencia-colombia`](infancia-adolescencia-colombia/) | Restablecimiento de derechos, adopción, responsabilidad penal de adolescentes, trabajo adolescente y deber de denunciar. | Primero la seguridad de la niña, el niño o el adolescente. |
+| [`discapacidad-apoyos-colombia`](discapacidad-apoyos-colombia/) | Capacidad legal, acuerdos de apoyo, directivas anticipadas, adjudicación judicial, revisión de interdicciones y derechos de cuidadores. | Trae modelos de acuerdo de apoyo y de directiva anticipada. |
 
 ### Género y violencias
 

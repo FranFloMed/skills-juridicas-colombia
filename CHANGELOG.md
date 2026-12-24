@@ -1,5 +1,16 @@
 # Cambios
 
+## 1.9.0 (24 de diciembre de 2026)
+
+Cinco skills nuevas: `infancia-adolescencia-colombia`, `discapacidad-apoyos-colombia`,
+`urbanismo-construccion-colombia`, `responsabilidad-fiscal-colombia` y `financiero-bancario-colombia`.
+El catálogo llega a cincuenta, con el mismo proceso de auditoría, corrección y revisión de cierre.
+
+Corrección:
+
+- `penal-colombia`: la exoneración de denunciar a cónyuge, compañero y parientes no cubre los delitos contra
+  la vida, la integridad, la libertad o la formación sexual de una persona menor de edad (C-848 de 2014).
+
 ## 1.8.0 (24 de diciembre de 2026)
 
 Cinco skills nuevas: `pensiones-colombia`, `conciliacion-arbitraje-colombia`,

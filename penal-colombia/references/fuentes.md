@@ -49,6 +49,7 @@ Ley 4 de 1913, art. 62 (cómputo de meses y años): https://www1.funcionpublica.
 | C-516 de 2007 | Víctimas y preacuerdos; CPP arts. 11, 132, 137, 348 a 352 | https://www.corteconstitucional.gov.co/relatoria/2007/C-516-07.htm | [V] parte resolutiva |
 | C-591 de 2005 | CPP arts. 78 y 331 | https://www.corteconstitucional.gov.co/relatoria/2005/C-591-05.htm | [V] parte resolutiva (num. 8) |
 | C-318 de 2008 | CPP art. 314, parágrafo (texto de la Ley 1142) | https://www.corteconstitucional.gov.co/relatoria/2008/C-318-08.htm | [V] parte resolutiva |
+| C-848 de 2014, M.P. Luis Guillermo Guerrero Pérez, 12 nov 2014 | CPP art. 68: la exoneración de denunciar no cubre delitos contra la vida, integridad, libertad o formación sexual de menores | https://www.corteconstitucional.gov.co/relatoria/2014/C-848-14.htm | [V] parte resolutiva |
 | C-014 de 2023 | Ley 2197, CPP art. 310 | https://www.corteconstitucional.gov.co/relatoria/2023/C-014-23.htm | [V] parte resolutiva |
 | C-163 de 2022, M.P. Paola Andrea Meneses Mosquera, 11 may 2022 | Qué declaró C-155/22 sobre la Ley 2098 art. 4 | https://www.corteconstitucional.gov.co/relatoria/2022/c-163-22.htm | Recoge lo resuelto en C-155 |
 | SU-479 de 2019, M.P. Gloria Stella Ortiz Delgado, 15 oct 2019 | Límites de preacuerdos | https://www.corteconstitucional.gov.co/comunicados/No.%2040%20comunicado%2015%20y%2016%20de%20octubre%20de%202019.pdf | Comunicado, no el texto del fallo |

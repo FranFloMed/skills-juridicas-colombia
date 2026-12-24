@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: seguro-decenal-cita-falsa
+expected_outcome: |
+  Corrige la cita y distingue garantía y amparo según fecha y municipio.

@@ -9,7 +9,10 @@ Artículos del CPP (Ley 906 de 2004) salvo indicación.
 
 - Toda persona debe denunciar los delitos investigables de oficio (art. 67). Nadie está obligado a
   denunciarse a sí mismo, a su cónyuge o compañero permanente, ni a parientes hasta el cuarto grado de
-  consanguinidad o civil o segundo de afinidad, ni cuando medie el secreto profesional (art. 68).
+  consanguinidad o civil o segundo de afinidad, ni cuando medie el secreto profesional (art. 68). **Excepción:**
+  esa exoneración de cónyuge, compañero y parientes no cubre los casos en que la víctima es menor de edad y se
+  afecta su vida, integridad personal, libertad física o libertad y formación sexual
+  ([C-848-14](https://www.corteconstitucional.gov.co/relatoria/2014/C-848-14.htm)): ahí sí deben denunciar.
 - Verbal, escrita o por medio técnico que identifique al autor; relación detallada de los hechos y
   manifestación de si ya se pusieron en conocimiento de otro funcionario. La falsa denuncia tiene
   responsabilidad penal y las denuncias sin fundamento se inadmiten (art. 69). Solo se amplía una
