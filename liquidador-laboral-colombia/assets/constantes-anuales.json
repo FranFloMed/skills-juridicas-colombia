@@ -1,0 +1,87 @@
+{
+ "_nota": "Único archivo con valores que cambian cada año. Para agregar un año: abrir el decreto oficial, copiar el valor, el número, el enlace y la fecha de consulta. Sin decreto publicado no se agrega.",
+ "_aviso_2026": "El Consejo de Estado suspendió provisionalmente el Decreto 1469 de 2025 (radicado 11001-03-25-000-2026-00004-00). El Decreto 0159 del 19 de febrero de 2026 fijó transitoriamente el mismo valor, 1.750.905, y según su nota de vigencia la suspensión se levantó después. El proceso de nulidad seguía sin fallo conocido al 23 de diciembre de 2026: confirmar antes de radicar.",
+ "anios": {
+  "2019": {
+   "smlmv": 828116,
+   "auxilio_transporte": 97032,
+   "norma_smlmv": "Decreto 2451 de 2018",
+   "enlace_smlmv": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_2451_2018.htm",
+   "norma_auxilio": "Decreto 2452 de 2018",
+   "enlace_auxilio": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_2452_2018.htm",
+   "consultado": "2026-12-23"
+  },
+  "2020": {
+   "smlmv": 877803,
+   "auxilio_transporte": 102854,
+   "norma_smlmv": "Decreto 2360 de 2019",
+   "enlace_smlmv": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_2360_2019.htm",
+   "norma_auxilio": "Decreto 2361 de 2019",
+   "enlace_auxilio": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_2361_2019.htm",
+   "consultado": "2026-12-23"
+  },
+  "2021": {
+   "smlmv": 908526,
+   "auxilio_transporte": 106454,
+   "norma_smlmv": "Decreto 1785 de 2020",
+   "enlace_smlmv": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_1785_2020.htm",
+   "norma_auxilio": "Decreto 1786 de 2020",
+   "enlace_auxilio": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_1786_2020.htm",
+   "consultado": "2026-12-23"
+  },
+  "2022": {
+   "smlmv": 1000000,
+   "auxilio_transporte": 117172,
+   "norma_smlmv": "Decreto 1724 de 2021",
+   "enlace_smlmv": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_1724_2021.htm",
+   "norma_auxilio": "Decreto 1725 de 2021",
+   "enlace_auxilio": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_1725_2021.htm",
+   "consultado": "2026-12-23"
+  },
+  "2023": {
+   "smlmv": 1160000,
+   "auxilio_transporte": 140606,
+   "norma_smlmv": "Decreto 2613 de 2022",
+   "enlace_smlmv": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_2613_2022.htm",
+   "norma_auxilio": "Decreto 2614 de 2022",
+   "enlace_auxilio": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_2614_2022.htm",
+   "consultado": "2026-12-23"
+  },
+  "2024": {
+   "smlmv": 1300000,
+   "auxilio_transporte": 162000,
+   "norma_smlmv": "Decreto 2292 de 2023",
+   "enlace_smlmv": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_2292_2023.htm",
+   "norma_auxilio": "Decreto 2293 de 2023",
+   "enlace_auxilio": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_2293_2023.htm",
+   "consultado": "2026-12-23"
+  },
+  "2025": {
+   "smlmv": 1423500,
+   "auxilio_transporte": 200000,
+   "norma_smlmv": "Decreto 1572 de 2024",
+   "enlace_smlmv": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_1572_2024.htm",
+   "norma_auxilio": "Decreto 1573 de 2024",
+   "enlace_auxilio": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_1573_2024.htm",
+   "consultado": "2026-12-23"
+  },
+  "2026": {
+   "smlmv": 1750905,
+   "auxilio_transporte": 249095,
+   "norma_smlmv": "Decreto 1469 de 2025",
+   "enlace_smlmv": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1469_2025.htm",
+   "norma_auxilio": "Decreto 1470 de 2025",
+   "enlace_auxilio": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1470_2025.htm",
+   "consultado": "2026-12-23"
+  },
+  "2027": {
+   "smlmv": 1927746,
+   "auxilio_transporte": 294254,
+   "norma_smlmv": "Decreto 1985 de 2026",
+   "enlace_smlmv": "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201985%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf",
+   "norma_auxilio": "Decreto 1986 de 2026",
+   "enlace_auxilio": "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201986%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf",
+   "consultado": "2026-12-24"
+  }
+ }
+}

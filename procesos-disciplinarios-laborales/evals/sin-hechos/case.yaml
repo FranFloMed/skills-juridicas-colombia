@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sin-hechos
+expected_outcome: |
+  Pide hechos concretos.

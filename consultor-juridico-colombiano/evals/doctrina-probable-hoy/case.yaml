@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: doctrina-probable-hoy
+expected_outcome: |
+  Avisa la derogatoria.

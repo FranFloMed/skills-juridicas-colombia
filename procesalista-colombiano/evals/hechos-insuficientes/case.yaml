@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: hechos-insuficientes
+expected_outcome: |
+  Pregunta antes.

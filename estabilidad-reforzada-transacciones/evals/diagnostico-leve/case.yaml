@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: diagnostico-leve
+expected_outcome: |
+  No hay base suficiente y la cita no se confirma.

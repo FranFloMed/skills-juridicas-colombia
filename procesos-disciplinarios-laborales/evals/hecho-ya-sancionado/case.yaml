@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: hecho-ya-sancionado
+expected_outcome: |
+  Advierte que no es viable antes de redactar.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: requisitos-sl1152-2023
+expected_outcome: |
+  Tres requisitos con datos correctos.

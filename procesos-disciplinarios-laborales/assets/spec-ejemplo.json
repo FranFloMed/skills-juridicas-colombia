@@ -1,0 +1,131 @@
+{
+  "empleador": {
+    "razon_social": "{{RAZÓN SOCIAL}}",
+    "nit": "{{NIT}}"
+  },
+  "titulo": "CITACIÓN A DILIGENCIA DE DESCARGOS Y FORMULACIÓN DE CARGOS",
+  "subtitulo": "Proceso disciplinario laboral — Artículo 115 del C.S.T. (modificado por la Ley 2466 de 2025) y Reglamento Interno de Trabajo",
+  "datos": [
+    [
+      "Radicado / Referencia:",
+      "{{radicado}}"
+    ],
+    [
+      "Ciudad y fecha:",
+      "{{ciudad y fecha}}"
+    ],
+    [
+      "Trabajador(a) citado(a):",
+      "**NOMBRE DE PRUEBA**"
+    ],
+    [
+      "Cargo / Área:",
+      "{{cargo}} — {{área}}"
+    ]
+  ],
+  "bloques": [
+    {
+      "t": "parrafo",
+      "x": "Respetada señora **Prueba**:"
+    },
+    {
+      "t": "seccion",
+      "x": "1. OBJETO DE LA COMUNICACIÓN"
+    },
+    {
+      "t": "parrafo",
+      "x": "Se comunica la **apertura de un proceso disciplinario**, con respeto de la //presunción de inocencia//."
+    },
+    {
+      "t": "seccion",
+      "x": "2. HECHOS"
+    },
+    {
+      "t": "vineta",
+      "x": "Primer hecho de prueba."
+    },
+    {
+      "t": "vineta",
+      "x": "Segundo hecho de prueba."
+    },
+    {
+      "t": "cita",
+      "x": "«Presuntamente, habría incumplido el procedimiento de verificación.»"
+    },
+    {
+      "t": "nota",
+      "x": "Los hechos se enuncian de manera imputativa y provisional."
+    },
+    {
+      "t": "tabla",
+      "cols": [
+        "Norma",
+        "Texto de la disposición"
+      ],
+      "anchos": [
+        3000,
+        0
+      ],
+      "filas": [
+        [
+          "RIT — Art. {{__}}",
+          "Realizar personalmente la labor en los términos estipulados."
+        ],
+        [
+          "RIT — Art. {{__}}",
+          "No realizar de forma correcta las labores propias de su cargo."
+        ]
+      ]
+    },
+    {
+      "t": "pregunta",
+      "n": 1,
+      "x": "¿Cuál es su cargo y desde cuándo trabaja en la empresa?"
+    },
+    {
+      "t": "pregunta",
+      "n": 2,
+      "x": "¿Verificó el estado antes de proceder?",
+      "rta": "No lo verifiqué."
+    },
+    {
+      "t": "centrado",
+      "x": "RESUELVE:"
+    },
+    {
+      "t": "resuelve",
+      "o": "PRIMERO.",
+      "x": "CALIFICAR la conducta como **FALTA LEVE**."
+    },
+    {
+      "t": "firmas",
+      "f": [
+        {
+          "rol": "Por el empleador",
+          "n": "{{nombre de quien representa al empleador}}",
+          "c": "{{cargo}}",
+          "cc": "C.C. {{________}}"
+        },
+        {
+          "rol": "La Trabajadora",
+          "n": "Nombre de Prueba",
+          "c": "{{cargo}}",
+          "cc": "C.C. {{________}}"
+        },
+        {
+          "rol": "El Testigo",
+          "n": "{{nombre del testigo}}",
+          "c": "{{cargo}}",
+          "cc": "C.C. {{________}}"
+        }
+      ]
+    },
+    {
+      "t": "constancia",
+      "nombre": "Nombre de Prueba",
+      "cc": "{{________}}",
+      "clase": "citacion"
+    }
+  ],
+  "_nota": "EJEMPLO FICTICIO que usa todos los bloques. Marcas en línea: **negrita**, {{campo por diligenciar}}, //cursiva//."
+}

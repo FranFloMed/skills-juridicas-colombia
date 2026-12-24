@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cita-que-no-existe
+expected_outcome: |
+  No la confirma.

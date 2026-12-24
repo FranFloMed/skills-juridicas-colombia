@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: liquidacion-seis-meses
+expected_outcome: |
+  Liquida 180 días con el auxilio de 2026 y muestra las operaciones.
