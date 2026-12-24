@@ -26,8 +26,8 @@ cálculo (cuotas, gananciales, legítimas), y entrega un borrador para que un ab
 No hace: adopción ni restablecimiento de derechos (`infancia-adolescencia-colombia`); apoyos de la Ley
 1996 de 2019 (`discapacidad-apoyos-colombia`); divorcios, sucesiones o alimentos con elemento extranjero
 y restitución internacional de menores, más allá de advertirlos (`internacional-privado-colombia`);
-medidas de protección por violencia (`violencia-genero-acoso-colombia`); defensa o denuncia penal;
-impuestos de la sucesión. Si la skill indicada no está instalada, di que ese punto queda fuera y hay que
+medidas de protección por violencia, más allá de la alerta, el término y la ruta básica
+(`violencia-genero-acoso-colombia`); defensa o denuncia penal; impuestos de la sucesión. Si la skill indicada no está instalada, di que ese punto queda fuera y hay que
 revisarlo en la norma vigente. No promete resultados.
 
 ## Primero pregunta, después entrega

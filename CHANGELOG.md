@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.10.1 (24 de diciembre de 2026)
+
+- `familia-sucesiones-colombia`: aclara que sí da la alerta, el término y la ruta básica de la medida de
+  protección por violencia, y que el desarrollo está en `violencia-genero-acoso-colombia`.
+
 ## 1.10.0 (24 de diciembre de 2026)
 
 Cinco skills nuevas: `laboral-colectivo-colombia`, `riesgos-laborales-colombia`, `ejecucion-penas-colombia`,
