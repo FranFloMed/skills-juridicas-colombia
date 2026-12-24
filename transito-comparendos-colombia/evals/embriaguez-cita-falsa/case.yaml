@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: embriaguez-cita-falsa
+expected_outcome: |
+  Rechaza la sentencia inventada; no hay descuento; apelar en audiencia.

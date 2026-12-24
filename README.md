@@ -1,6 +1,6 @@
 # Skills jurídicas para Colombia
 
-Veinticinco skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
+Veintiocho skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
 
 Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo pide. No necesitas saber programar.
 
@@ -53,6 +53,7 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`sociedades-colombia`](sociedades-colombia/) | Constituir y reformar sociedades, asambleas, administradores, conflictos y liquidación. |  |
 | [`contratos-colombia`](contratos-colombia/) | Redactar, revisar y negociar contratos: promesa, compraventa, mandato, agencia, préstamo, cláusula penal y nulidades. |  |
 | [`arrendamientos-inmuebles-colombia`](arrendamientos-inmuebles-colombia/) | Vivienda urbana, local comercial, reajuste, restitución, propiedad horizontal y compraventa de inmuebles. | Trae un programa de reajuste del canon y preaviso. |
+| [`insolvencia-colombia`](insolvencia-colombia/) | Insolvencia de persona natural y de empresas, liquidación, prelación y defensa del acreedor. | Recoge las Leyes 2437 de 2024 y 2445 de 2025. |
 
 ### Consumidor
 
@@ -65,6 +66,13 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | Skill | Para qué sirve | Ten en cuenta |
 |---|---|---|
 | [`proteccion-datos-personales-colombia`](proteccion-datos-personales-colombia/) | Autorizaciones, políticas, consultas y reclamos, incidentes, registro y sanciones de la SIC. | Las circulares de la SIC se leyeron en resumen: confirma su texto. |
+
+### Servicios públicos y tránsito
+
+| Skill | Para qué sirve | Ten en cuenta |
+|---|---|---|
+| [`servicios-publicos-colombia`](servicios-publicos-colombia/) | Reclamos por factura, consumo, corte y recuperación de consumos; recursos, silencio y tutela. | La regulación de la CREG, la CRA y la CRC debe confirmarse en cada caso. |
+| [`transito-comparendos-colombia`](transito-comparendos-colombia/) | Comparendos, fotomultas, descuentos, audiencia, caducidad, prescripción y cobro. | El valor de la UVB cambia cada año. |
 
 ### Familia
 

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: adjudicacion-derogada
+expected_outcome: |
+  Detecta que el art. 37 está derogado y orienta a la liquidación judicial.

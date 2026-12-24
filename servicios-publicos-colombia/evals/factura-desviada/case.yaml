@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: factura-desviada
+expected_outcome: |
+  Reclamar primero; desviación debe investigarse; no pagar no es requisito salvo lo no discutido.

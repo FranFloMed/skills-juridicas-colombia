@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: persona-natural-libranza
+expected_outcome: |
+  Procede negociación de deudas; las libranzas al día no cuentan para el 30 %.

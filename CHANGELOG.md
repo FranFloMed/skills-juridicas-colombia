@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.4.0 (24 de diciembre de 2026)
+
+- Tres skills nuevas: servicios públicos, tránsito y comparendos, e insolvencia.
+- Mismo proceso de auditoría y revisión de cierre. Sus casos de prueba todavía no se han ejecutado.
+
 ## 1.3.0 (24 de diciembre de 2026)
 
 - Seis skills nuevas: contratos, arrendamientos e inmuebles, protección al consumidor, derecho de petición, protección de datos personales y jurisprudencia del Consejo de Estado.
