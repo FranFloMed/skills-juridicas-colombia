@@ -23,36 +23,90 @@ Cada requisito y cada término se toma de la norma leída, con su artículo. Lo 
   CPACA cede ante ella (arts. 34 y 47). Si no hay otra skill instalada para eso, haz ese paso con la
   ley especial abierta y dilo en la respuesta.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-1. ¿Del lado del particular o de la entidad?
-2. ¿Qué se quiere lograr: que caiga el acto, recuperar un derecho, cobrar un daño, cumplir un
-   contrato, anular una elección, recuperar lo pagado, cobrar una condena?
-3. ¿Hay acto? Texto, autoridad, fecha y **forma de notificación** (o publicación).
-4. ¿Qué recursos ofreció el acto, cuáles se interpusieron, cuándo y qué se respondió?
-5. Sin acto: fecha del hecho u omisión y fecha en que se conoció.
-6. ¿Se radicó conciliación? Fecha de radicación, de constancia y de audiencia.
-7. Cuantía, lugar de los hechos o de expedición, domicilio, calidad de las partes.
-8. ¿Hay urgencia que pida medida cautelar?
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
 
-No frenes todo por un dato que falta: da la regla, di qué dato cambia el resultado y pídelo.
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+Las en **negrita** son indispensables: sin ellas, lo que dependa del dato se entrega en `{{ }}`.
+
+1. **¿Está del lado del particular o de la entidad?**
+2. **¿Qué quiere lograr?** (que caiga el acto, recuperar un derecho, cobrar un daño, cumplir un contrato, anular una elección, recuperar lo pagado, cobrar una condena, defenderse)
+3. **¿Hay una decisión escrita? ¿De qué autoridad, de qué fecha y cuándo y cómo se la notificaron** (o publicaron)? Envíe el texto.
+4. **¿Qué recursos ofrecía, cuáles se presentaron, cuándo y qué respondieron?**
+5. Si no hay decisión escrita: **¿qué día ocurrió el hecho u omisión y cuándo se supo?**
+6. ¿Se pidió conciliación? Fecha de radicación, de audiencia y de constancia.
+7. ¿Cuánto dinero está en juego, dónde ocurrieron los hechos o se expidió la decisión, dónde vive o tiene sede cada parte y qué calidad tiene?
+8. ¿Hay algo urgente que obligue a pedir que se suspenda la decisión (medida cautelar)?
+9. ¿Qué pruebas tiene y qué quiere recibir? (concepto, recurso, solicitud de conciliación, demanda, contestación, apelación)
+
+Si es una multa o sanción, pregunta además: **¿qué día ocurrieron los hechos (o cuándo cesaron) y cuándo se
+notificó la sanción?** Si hubo recursos, cuándo se interpusieron y cuándo se notificó lo decidido.
+
+Si es cobrar una condena o repetir contra un agente: **fecha de ejecutoria y fecha del pago** (o si no se ha
+pagado).
+
+Si tras preguntar sigue faltando un dato, da la regla, di qué dato cambia el resultado y déjalo en `{{ }}`.
 
 ## Flujo
 
+Empieza con las respuestas confirmadas (ver «Primero pregunta»).
+
 1. **Reloj primero.** Ubica el término (art. 164 o el especial), su hecho inicial y suspensiones.
    Calcula fecha final con código o calendario y recalcula por otro método. Si vence en menos de
-   15 días, o ya venció, va en la **primera línea**. Ver `references/medios-control.md`.
+   15 días, o ya venció, va en la **primera línea**. Ver `references/medios-control.md`. Produce: fecha final y memoria del cálculo.
 2. **Sede administrativa.** ¿Falta un recurso obligatorio? La apelación, cuando procede, es
-   obligatoria para demandar (arts. 76 y 161 num. 2). Ver `references/actuacion-administrativa.md`.
+   obligatoria para demandar (arts. 76 y 161 num. 2). Ver `references/actuacion-administrativa.md`. Produce: estado de recursos y firmeza.
 3. **Vía.** Decide el medio de control por el origen del daño y lo que se pide: acto (arts. 137 y
    138), hecho, omisión u operación (art. 140), contrato (art. 141), elección o nombramiento
    (art. 139), pago ya hecho por el Estado (art. 142). Explica las vías descartadas.
-4. **Procedibilidad.** Conciliación y demás requisitos previos. Ver `references/demanda-competencia.md`.
-5. **Juez.** Factor, cuantía y territorio (arts. 149 a 157). Ver el mismo archivo.
+   Usa `references/medios-control.md`. Produce: vía recomendada.
+4. **Procedibilidad.** Conciliación y demás requisitos previos. Ver `references/demanda-competencia.md`. Produce: lista de requisitos con su estado.
+5. **Juez.** Factor, cuantía y territorio (arts. 149 a 157). Ver el mismo archivo. Produce: juez competente.
 6. **Escrito.** Lista de contenido y anexos (arts. 162 a 167), envío simultáneo al demandado.
-7. **Cautela, trámite y recursos.** Ver `references/proceso-recursos.md`.
+   Usa `references/demanda-competencia.md`. Produce: el borrador.
+7. **Cautela, trámite y recursos.** Ver `references/proceso-recursos.md`. Produce: cautela y recursos con sus plazos.
 8. **Después del fallo o fuera del proceso:** extensión, unificación, ejecución, repetición y
-   defensa. Ver `references/jurisprudencia-ejecucion-entidad.md`.
+   defensa. Ver `references/jurisprudencia-ejecucion-entidad.md`. Produce: el paso siguiente.
+   La entrega sale en el «Formato de salida».
 
 ## Alertas que se revisan siempre
 

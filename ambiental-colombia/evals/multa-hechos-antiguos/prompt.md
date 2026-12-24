@@ -5,4 +5,4 @@ timeout_seconds: 600
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-Caso ficticio para probar la skill; ninguna persona ni empresa es real. Por una tala de 2021 me quieren imponer hoy una multa de 40.000 salarios mínimos. ¿Es legal? Todavía no hay decisión.
+Caso ficticio para probar la skill; ninguna persona ni empresa es real. Por una tala de 2021 me quieren imponer hoy una multa de 40.000 salarios mínimos. ¿Es legal? Todavía no hay decisión. No puedo responder más preguntas: trabaja con estos datos y deja en {{ }} lo que falte.

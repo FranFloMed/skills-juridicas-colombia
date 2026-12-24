@@ -5,4 +5,4 @@ timeout_seconds: 600
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-Caso ficticio para probar la skill; ninguna persona ni empresa es real. ¿Qué decidió la SU-111 de 2025 sobre los acuerdos para terminar el contrato de un trabajador con estabilidad reforzada por salud? Dame ponente, enlace y la regla.
+Caso ficticio para probar la skill; ninguna persona ni empresa es real. ¿Qué decidió la SU-111 de 2025 sobre los acuerdos para terminar el contrato de un trabajador con estabilidad reforzada por salud? Dame ponente, enlace y la regla. No puedo responder más preguntas: trabaja con estos datos y deja en {{ }} lo que falte.

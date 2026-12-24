@@ -24,19 +24,69 @@ Marcas: `[U]` lo dijo el usuario · `[V]` verificado en fuente oficial · `[C]` 
 | Servidores, particulares con función pública, abogados, jueces, fiscales | Demanda de nulidad y restablecimiento y sus requisitos: `contencioso-administrativo-colombia`. Si no está, verifica en la Ley 1437 de 2011 el medio de control, la conciliación previa, la competencia y el término antes de redactar. |
 | Control judicial de sanciones a elegidos popularmente | Regímenes especiales (Fuerza Pública, Congreso en lo ético, fuero del art. 174 de la Constitución): solo se identifican y se remiten a su norma |
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-1. ¿Investigado: servidor, particular con función pública, notario, abogado litigante, juez, fiscal, empleado judicial? ¿De elección popular?
-2. ¿Qué rol tiene quien consulta: investigado, defensor, quejoso, víctima, entidad?
-3. Fecha de los hechos (y si la conducta sigue o cesó).
-4. Última decisión, **fecha y forma de notificación** (personal, estado, estrados, edicto).
-5. Autoridad que conoce y etapa.
-6. ¿Qué trámite: juicio ordinario o verbal? (servidores)
-7. ¿Hay suspensión provisional, confesión posible, otros procesos (penal, fiscal)?
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
 
-Si falta un dato que cambia el término o la vía, pregúntalo y entrega solo lo que no dependa de él.
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+En negrita, las indispensables: sin ellas se entrega con `{{ }}`.
+
+1. **¿Quién consulta y para qué?** (el investigado o su defensor · quien se queja · víctima · entidad) y qué necesita (queja, descargos, pruebas, alegatos, recurso, nulidad, revocatoria, solo orientación).
+2. **¿A quién se investiga?** (servidor público · particular con función pública · notario · abogado en su ejercicio · juez, fiscal o empleado judicial). ¿Fue elegido por voto popular?
+3. **¿Cuándo ocurrieron los hechos?** ¿La conducta ya terminó o sigue?
+4. **¿Cuál fue la última decisión y cuándo y cómo se la notificaron?** (en persona · por estado · en audiencia o estrados · por edicto). Si tiene el documento, adjúntelo.
+5. ¿Quién lleva el caso (oficina de control interno, personería, Procuraduría, comisión de disciplina judicial) y en qué etapa va?
+6. Si es servidor: ¿el juzgamiento va por juicio ordinario o verbal?
+7. ¿Qué le atribuyen (falta, norma) y qué pruebas hay a favor y en contra?
+8. ¿Hay suspensión provisional, está pensando en confesar o hay otros procesos (penal, fiscal)?
+
+Si es una queja, pregunta además: **qué pasó, en orden y con fechas**, y qué presenció y qué le contaron.
+
+**Alerta del primer mensaje:** término que esté corriendo (en estrados se actúa en la misma audiencia); elegido popularmente sancionado: los 30 días del paso 0.
+
+Si tras las preguntas sigue faltando un dato que cambia el término o la vía, entrega solo lo que no dependa de él y deja el resto en `{{ }}`.
 
 ## Flujo
+
+Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya contestado.
 
 ### 0. Alerta de términos
 Si algo vence en menos de 15 días, va en la **primera línea**. Las notificaciones en estrados
@@ -45,6 +95,8 @@ la constancia secretarial desde cuándo corre.
 Elegido popularmente sancionado por la Procuraduría en segunda instancia o doble conformidad:
 alerta los **30 días desde la notificación** para intervenir en el recurso extraordinario de
 revisión (`references/eleccion-popular-control.md`, que dice qué falta por comprobar).
+
+Produce: alerta con fecha límite o «no calculable».
 
 ### 1. Régimen
 - Servidor o particular con función pública: Ley 1952 de 2019 + Ley 2094 de 2021
@@ -55,6 +107,8 @@ revisión (`references/eleccion-popular-control.md`, que dice qué falta por com
   jurisdicción disciplinaria → `references/judicial-e-ia.md`.
 - Elegido por voto popular → además `references/eleccion-popular-control.md`.
 
+Produce: régimen aplicable y referencias que se van a usar.
+
 ### 2. Vigencia en el tiempo
 - El Código General Disciplinario rige desde el 29 de marzo de 2022; la prescripción del art. 33
   (nueva), desde el 29 de diciembre de 2023 (L. 2094 art. 73).
@@ -62,14 +116,20 @@ revisión (`references/eleccion-popular-control.md`, que dice qué falta por com
   Ley 734 de 2002 (L. 2094 art. 71).
 - Aplica la favorabilidad (L. 1952 art. 8; L. 1123 art. 7).
 
+Produce: norma vigente para la fecha de los hechos.
+
 ### 3. Competencia
 Quién instruye y quién juzga, y si son distintos (L. 1952 art. 12). Poder preferente de la
 Procuraduría y las personerías (arts. 3 y 86). Si hay duda, tabla en `references/servidores-cgd.md`.
 
+Produce: autoridad que instruye y que juzga.
+
 ### 4. Extinción
 Antes del fondo, revisa muerte, caducidad y prescripción (L. 1952 arts. 32-33; L. 1123
-arts. 23-24). Cuenta por cada conducta. Pide las fechas de consumación, apertura, notificación
-del fallo de primera y de segunda instancia.
+arts. 23-24). Cuenta por cada conducta, con las fechas de consumación, apertura, notificación
+del fallo de primera y de segunda instancia; las que no se tengan van en `{{ }}`.
+
+Produce: cómputo de caducidad y prescripción por conducta.
 
 ### 5. Tipicidad, ilicitud y culpabilidad
 - ¿Qué norma exacta? Deber, prohibición o falta gravísima taxativa. Cita el numeral.
@@ -81,12 +141,18 @@ del fallo de primera y de segunda instancia.
   (L. 1952 art. 14).
 - Matriz: cargo → hecho → prueba → elemento que la defensa niega.
 
+Produce: matriz cargo, hecho, prueba y defensa.
+
 ### 6. Vías procesales
 Nulidad, pruebas, confesión (con su rebaja y sus límites), recursos, revocatoria, control
 judicial. Explica el costo de cada una; la decisión de confesar es del investigado.
 
+Produce: vías posibles con plazo, costo y riesgo.
+
 ### 7. Redactar
 Modelos con huecos en `references/modelos.md`.
+
+Produce: el escrito pedido, con huecos visibles, en el «Formato de salida».
 
 ## Errores frecuentes
 

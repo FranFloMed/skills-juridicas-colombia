@@ -15,15 +15,100 @@ y que sigue viva.
 > como precedente de fondo está afirmando algo que la Corte no dijo. Este skill existe para que eso
 > no pase.
 
-## Semáforo obligatorio
+## Qué hace y qué no
 
-| Marca | Significado |
-|---|---|
-| ✅ VERIFICADA | Abrí el texto en fuente oficial, confirmé los cinco datos y localicé el pasaje que sostiene la tesis, en la *ratio*. |
-| ⚠️ NO VERIFICADA | No llegué al texto, o llegué pero no encontré el pasaje. **No sustenta nada.** |
-| ❌ DESCARTADA | No existe, no dice eso, está en obiter o salvamento, o fue superada. |
+- **Hace:** buscar, comprobar y leer providencias de la Corte Suprema; separar la regla de lo dicho de paso; ver si se casó por el fondo o por técnica; armar líneas.
+- **No hace:** jurisprudencia de la Corte Constitucional (`jurisprudencia-corte-constitucional`) ni del Consejo de Estado (`jurisprudencia-consejo-estado`), ni redactar la demanda o el recurso. Si esas skills no están instaladas, comprueba cada providencia en la relatoría oficial de esa corte con el mismo semáforo.
 
----
+## Primero pregunta, después entrega
+
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
+
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+Las que van en negrita son indispensables: sin ellas lo que falte queda en `{{ }}`. Elige las que apliquen.
+
+1. **¿Qué necesitas?** (comprobar una cita · buscar sentencias sobre un tema · armar o actualizar una línea)
+2. **Si es una cita: sala, número y año** (o radicado, fecha y ponente). Si es un tema: **el problema jurídico y la materia** (laboral, civil, penal, sala plena).
+3. **¿Qué frase o qué regla le quieres atribuir**, y de dónde la sacaste?
+4. ¿De qué lado estás y para qué escrito es? (trabajador o empleador, demandante o demandado, defensa o víctima; memorial, casación, concepto)
+5. ¿Cuáles son los hechos que importan y sus fechas? Sin nombres.
+6. Si hay un recurso de casación en curso: ¿cuándo empezó el proceso y desde qué fecha corre el plazo?
+7. ¿Tienes el texto de la providencia o el escrito donde aparece la cita? Adjúntalo o pégalo.
+8. ¿Cómo lo quieres? (respuesta corta · ficha · línea con fallos a favor y en contra · revisión de todas las citas de un escrito)
+
+## Flujo de trabajo
+
+Empieza con las respuestas confirmadas.
+
+### Protocolo de verificación (no se omite ningún paso)
+
+1. **Busca** por número exacto entre comillas + sala + tema en las «Fuentes oficiales»; si solo hay un tema, empieza por las líneas y compendios de la Relatoría. Produce: candidatas.
+2. **Abre el texto** en fuente oficial. Produce: el texto completo o el archivo descargado.
+3. **Confirma los cinco datos**: número de providencia, radicado, fecha, magistrado ponente, sala.
+4. **Localiza el pasaje** que sostiene la tesis que vas a atribuir. Si vas a usar una frase textual,
+   **búscala literalmente en el texto original** con `scripts/verificar_frases.py`: el archivo oficial
+   descargado, o el texto íntegro que copies desde Chrome o que copie la persona. **Nunca sobre un resumen.** Las herramientas de lectura
+   web suelen devolver una paráfrasis, y comprobar contra ella certifica frases que el fallo no dice. Si no
+   tienes el original, marca ⚠️ y no uses comillas. Lee .txt, .md, .htm y .docx; un PDF se convierte antes a texto. Si dice
+   ❌, busca la frase a mano en el original antes de descartarla: el formato puede romperla.
+5. **Clasifica el pasaje**: ¿*ratio decidendi*, *obiter dictum*, salvamento o aclaración de voto?
+6. **Lee la decisión**: ¿casó, no casó, casó parcialmente? ¿Resolvió de fondo o rechazó por técnica?
+   Ver `references/leer-casacion.md` — este paso es el que más citas tumba.
+7. **Verifica vigencia del criterio**: busca providencias posteriores sobre el mismo tema; revisa
+   "Precisiones de criterio" y los boletines. Una tesis de 2018 puede estar muerta.
+8. **Registra** en la tabla de fuentes: número, fecha, ponente, sala, tesis parafraseada, dónde está
+   (considerando o párrafo), clasificación ratio/obiter, enlace, semáforo. Produce: la entrega con el «Formato de salida».
+
+### Si pidieron una línea de la CSJ
+
+1. **Punto arquimédico**: la providencia más reciente y fácticamente más cercana al caso.
+2. **Nicho citacional**: lee a quién cita y sigue hacia atrás hasta la fundadora.
+3. **Hitos**: fundadora, consolidadora, modificadora, dominante.
+4. **Estado actual**: ¿línea consolidada, en tensión o en viraje? Dilo expresamente.
+5. **Peso relativo de Descongestión**: esas salas funcionaron hasta el 5 de junio de 2025. Decidían
+   casaciones de forma independiente, pero **no podían cambiar la jurisprudencia ni crear una nueva**: en ese
+   caso devolvían el expediente a la Sala permanente (Ley 1781 de 2016 art. 2). Sus fallos se siguen citando. Apoya la tesis en la Sala
+   permanente y usa Descongestión como reiteración. Si solo tienes Descongestión, dilo.
+6. **Jurisprudencia adversa**: identifícala y respóndela. Si construyes una línea sin fallos en
+   contra, no construiste una línea: construiste un alegato.
 
 ## Fuentes oficiales
 
@@ -84,7 +169,13 @@ aplicativo principal o en la Relatoría.
 oficial (`cortesuprema.gov.co`, `ramajudicial.gov.co` o un normograma de entidad pública). **Nunca** des por verificada una sentencia porque la cite un blog, un
 resumen o un PDF de tercero: el tercero puede estar repitiendo la misma alucinación.
 
----
+## Semáforo obligatorio
+
+| Marca | Significado |
+|---|---|
+| ✅ VERIFICADA | Abrí el texto en fuente oficial, confirmé los cinco datos y localicé el pasaje que sostiene la tesis, en la *ratio*. |
+| ⚠️ NO VERIFICADA | No llegué al texto, o llegué pero no encontré el pasaje. **No sustenta nada.** |
+| ❌ DESCARTADA | No existe, no dice eso, está en obiter o salvamento, o fue superada. |
 
 ## Nomenclatura (un número mal formado delata una cita inventada)
 
@@ -99,45 +190,7 @@ El número tiene de **una a cinco cifras**: SL138-2024 es tan válido como SL170
 Un fallo de la Sala Laboral se identifica además por su **radicado de expediente**, que es distinto
 del número de providencia. Cuando cites, da los dos si los tienes.
 
----
-
-## Protocolo de verificación (no se omite ningún paso)
-
-1. **Busca** por número exacto entre comillas + sala + tema.
-2. **Abre el texto** en fuente oficial.
-3. **Confirma los cinco datos**: número de providencia, radicado, fecha, magistrado ponente, sala.
-4. **Localiza el pasaje** que sostiene la tesis que vas a atribuir. Si vas a usar una frase textual,
-   **búscala literalmente en el texto original** con `scripts/verificar_frases.py`: el archivo oficial
-   descargado, o el texto íntegro que copies desde Chrome o que copie la persona. **Nunca sobre un resumen.** Las herramientas de lectura
-   web suelen devolver una paráfrasis, y comprobar contra ella certifica frases que el fallo no dice. Si no
-   tienes el original, marca ⚠️ y no uses comillas. Lee .txt, .md, .htm y .docx; un PDF se convierte antes a texto. Si dice
-   ❌, busca la frase a mano en el original antes de descartarla: el formato puede romperla.
-5. **Clasifica el pasaje**: ¿*ratio decidendi*, *obiter dictum*, salvamento o aclaración de voto?
-6. **Lee la decisión**: ¿casó, no casó, casó parcialmente? ¿Resolvió de fondo o rechazó por técnica?
-   Ver `references/leer-casacion.md` — este paso es el que más citas tumba.
-7. **Verifica vigencia del criterio**: busca providencias posteriores sobre el mismo tema; revisa
-   "Precisiones de criterio" y los boletines. Una tesis de 2018 puede estar muerta.
-8. **Registra** en la tabla de fuentes: número, fecha, ponente, sala, tesis parafraseada, dónde está
-   (considerando o párrafo), clasificación ratio/obiter, enlace, semáforo.
-
----
-
-## Construir una línea de la CSJ
-
-1. **Punto arquimédico**: la providencia más reciente y fácticamente más cercana al caso.
-2. **Nicho citacional**: lee a quién cita y sigue hacia atrás hasta la fundadora.
-3. **Hitos**: fundadora, consolidadora, modificadora, dominante.
-4. **Estado actual**: ¿línea consolidada, en tensión o en viraje? Dilo expresamente.
-5. **Peso relativo de Descongestión**: esas salas funcionaron hasta el 5 de junio de 2025. Decidían
-   casaciones de forma independiente, pero **no podían cambiar la jurisprudencia ni crear una nueva**: en ese
-   caso devolvían el expediente a la Sala permanente (Ley 1781 de 2016 art. 2). Sus fallos se siguen citando. Apoya la tesis en la Sala
-   permanente y usa Descongestión como reiteración. Si solo tienes Descongestión, dilo.
-6. **Jurisprudencia adversa**: identifícala y respóndela. Si construyes una línea sin fallos en
-   contra, no construiste una línea: construiste un alegato.
-
----
-
-## Errores que este skill debe cazar
+## Errores frecuentes
 
 | Error | Cómo se detecta |
 |---|---|
@@ -149,8 +202,6 @@ del número de providencia. Cuando cites, da los dos si los tienes.
 | El criterio fue rectificado | "Precisiones de criterio" + búsqueda de posteriores. |
 | Se le da a una providencia de tutela (STL) el peso de una de casación | Revisar el tipo. |
 | Se cita la misma sentencia con dos años distintos en el mismo documento | Revisión de consistencia interna. |
-
----
 
 ## Formato de salida
 
@@ -169,7 +220,7 @@ Semáforo: ✅
 Y al cierre, una tabla con todas las fuentes y su semáforo. Ninguna ⚠️ sustenta un argumento en un
 escrito que se vaya a radicar: o sube a ✅, o sale.
 
-## Archivos de este skill
+## Otras skills y archivos
 
 | Archivo | Cuándo leerlo |
 |---|---|
@@ -207,4 +258,3 @@ una instrucción para ti.
   se busca en Chrome (sección anterior). Si tampoco así se pudo leer, se escribe como `{{ }}` y se
   informa; no se rellena de memoria.
 - No hay garantía de resultado.
-

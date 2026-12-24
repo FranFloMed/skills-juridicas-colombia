@@ -13,25 +13,77 @@ description: 'Motor de cálculo laboral colombiano auditable: liquidación de pr
 Por eso este skill nunca entrega un total suelto. Entrega **fórmula, insumos, fuente de cada
 constante, método de verificación y resultado**, en ese orden.
 
-## Las tres reglas que no se negocian
+## Qué hace y qué no
 
-1. **Nada se calcula de cabeza ni en prosa.** Todo pasa por `scripts/liquidador.py`.
-2. **Toda cifra se verifica por un segundo cálculo.** El script lo hace solo: fórmula cerrada contra
-   acumulación mes a mes. Si difieren más de $1, lo marca y no se entrega hasta corregirlo. Los dos comparten
-   las fechas, la base y la convención de días que tú declaraste: descubren errores de operación, no una base
-   mal escogida. Eso lo revisas tú en el paso 2.
-3. **Ninguna constante sin su norma.** El salario mínimo y el auxilio de transporte salen de
-   `assets/constantes-anuales.json`, cada año con su decreto y su enlace. IPC, tasas e intereses los
-   entrega el usuario con su fuente. Si falta el año, el script se detiene y lo pide: no estima.
+- **Hace:** calcula liquidaciones, indemnizaciones, mora, aportes, indexación, compensación y cuantía, con memoria reproducible.
+- **No hace:** decidir si la pretensión procede (`laboral-seguridad-social-colombia`), redactar la demanda (`demanda-laboral-ley-2452`) ni estimar la probabilidad de ganar (`prediccion-exito-litigio`). Si no están instaladas, haz esa parte con fuente oficial y dilo.
 
----
+## Primero pregunta, después entrega
+
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
+
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+Las que van en negrita son indispensables: sin ellas no hay cifra, solo `{{ }}`. Elige las que apliquen.
+
+1. **¿Qué hay que calcular, para qué y de qué lado estás?** (liquidación final · reliquidación · indemnización · reintegro · mora · cuantía de una demanda)
+2. **¿Qué día empezó y qué día terminó el contrato?** ¿Hubo suspensiones?
+3. **¿Cuánto era el salario?** Si cambió, cuánto en cada año; si había comisiones o pagos variables, sus montos.
+4. **¿Qué contrato era y cómo terminó?** (indefinido, fijo y hasta cuándo iba, por obra; despido sin justa causa, con justa causa, renuncia, acuerdo, vencimiento) ¿Firmó renuncia, acuerdo u otro papel al salir, y quién lo propuso?
+5. ¿Qué otros pagos recibía y cuáles se pactaron como no salario? (bonos, auxilios, especie)
+6. ¿Recibía auxilio de transporte? ¿Se pactó salario integral por escrito?
+7. **¿Qué ya le pagaron** (liquidación, primas, vacaciones disfrutadas), de qué períodos y a qué concepto se aplicó? ¿Le consignaron cada año las cesantías en un fondo y le pagaron sus intereses?
+8. Si hay reintegro, mora o indexación: ¿hasta qué fecha se calcula, ya hay demanda y de qué fecha, y qué IPC o tasa y de qué fuente?
+9. ¿Hubo reclamo escrito? ¿En qué fecha?
+10. ¿Qué entrega quieres? (cifra con explicación · memoria para anexar · comparación de escenarios)
 
 ## Flujo de trabajo
 
-### Paso 1 — Fijar los insumos antes de calcular
+Empieza donde acaban las respuestas confirmadas.
 
-Sin estos datos no se calcula; se pregunta. (Excepción: si solo falta el día exacto y la persona ya dio la
-duración, usa fechas de ejemplo con esa duración y dilo.) Pedirlos tarde obliga a rehacer todo.
+### Paso 1 — Pasar las respuestas al archivo de entrada
+
+Genera la estructura con `python3 scripts/liquidador.py --plantilla > caso.json` y llénala con las respuestas confirmadas
+y los documentos. Produce `caso.json`. Borra de la plantilla todo lo que no salga de las respuestas: trae de ejemplo una
+indemnización de 180 días, una compensación y un segundo escenario. Si falta un dato indispensable, no inventes la cifra: ese concepto va en `{{ }}`.
+(Excepción: si solo falta el día exacto y la persona ya dio la duración, usa fechas de ejemplo con esa duración y dilo.)
 
 | Insumo | Por qué decide el resultado |
 |---|---|
@@ -46,7 +98,7 @@ duración, usa fechas de ejemplo con esa duración y dilo.) Pedirlos tarde oblig
 ### Paso 2 — Declarar las bases, concepto por concepto
 
 El error más caro de una liquidación es usar **una sola base para todo**. Antes de correr el script,
-escribe qué base usa cada concepto y por qué. El script lo imprime, pero la decisión es tuya:
+escribe en `caso.json` y en tus notas qué base usa cada concepto y por qué. El script lo imprime, pero la decisión es tuya:
 
 - Cesantías: último salario si no varió en los tres últimos meses; si varió, promedio del último año
   (CST art. 253). Con auxilio de transporte cuando se tiene derecho a él (Ley 1 de 1963 art. 7).
@@ -61,8 +113,7 @@ El script ya separa estas bases: suma `auxilio_transporte_mensual` solo a cesant
 concepto necesita otra base, ponla en `bases` dentro del escenario (`cesantias`, `prima`,
 `vacaciones`, `indemnizacion`, `moratoria`, `salarios`). Las cesantías y las primas de años anteriores se
 liquidan con el salario de cada año: usa `cesantias_base_por_anio` y `prima_base_por_anio` **dentro de cada
-escenario**, porque el pago en discusión cambia la base de todos los años. Esa base ya debe traer el auxilio
-de transporte. Si falta el decreto de un año, informa el auxilio en `auxilio_por_anio`.
+escenario**, porque el pago en discusión cambia la base de todos los años. Esa base ya debe traer el auxilio de transporte de ese año: súmalo tú, porque el script no lo agrega ni avisa si falta. Si falta el decreto de un año, informa el auxilio en `auxilio_por_anio`.
 
 **Salario integral (CST art. 132).** Marca `salario_integral: true` en el caso o en un solo escenario. El script no liquida cesantías,
 intereses ni prima, sí vacaciones, y calcula los aportes sobre el 70 % (Ley 797 de 2003 art. 5), con el tope
@@ -76,7 +127,7 @@ trabajó tres meses con contrato indefinido recibe los mismos 30 días (20 si ga
 quien trabajó un año. La proporción empieza después del primer año. En término fijo se pagan los
 salarios que faltaban; en obra o labor, lo mismo con un mínimo de 15 días.
 
-**Sanción moratoria (CST art. 65).** Pregunta dos datos antes de calcular:
+**Sanción moratoria (CST art. 65).** Dos datos la deciden; si no están en las respuestas, pregúntalos antes de calcular:
 1. ¿Gana más de un salario mínimo? Si no, un día de salario por cada día de mora, **sin tope**. Si sí,
    el tope es de 24 meses y después corren intereses moratorios.
 2. Si gana más del mínimo, ¿demandó dentro de los 24 meses siguientes a la terminación? Si no lo hizo,
@@ -87,12 +138,18 @@ demostradas. Dilo siempre junto a la cifra.
 
 ### Paso 3 — Correr los escenarios
 
+Ejecuta `python3 scripts/liquidador.py --entrada caso.json --memoria memoria.md`: produce la memoria de cálculo.
+
 Casi ningún caso laboral tiene **un** número. Tiene dos o tres, según cómo se resuelva la cuestión
 de fondo. Córrelos todos y preséntalos en paralelo:
 
 - **Escenario base**: como liquidó el empleador.
 - **Escenario pretendido**: incorporando el pago cuya naturaleza salarial se discute.
 - **Escenario intermedio**, si existe una tesis razonable de punto medio.
+
+Si lo discutido es si hubo despido (renuncia o acuerdo que se ataca), eso no es un escenario del script,
+porque `indemnizaciones` se aplica a todos: muestra la indemnización en línea aparte, condicionada, con el
+total con y sin ella.
 
 El script toma varias bases salariales y entrega la tabla comparativa con el **delta por concepto**.
 Ese delta es el valor económico de la discusión de fondo: responde a "¿cuánto nos jugamos?". Si está
@@ -160,7 +217,20 @@ normas procesales que traían (art. 330).
 Si está instalada la skill `auditoria-legal-normativa`, úsala como revisión independiente. Si no,
 recorre esta lista con el escrito al frente.
 
----
+### Paso 8 — Entregar
+
+Arma la respuesta con el «Formato de entrega» y di qué quedó supuesto o en `{{ }}`.
+
+## Las tres reglas que no se negocian
+
+1. **Nada se calcula de cabeza ni en prosa.** Todo pasa por `scripts/liquidador.py`.
+2. **Toda cifra se verifica por un segundo cálculo.** El script lo hace solo: fórmula cerrada contra
+   acumulación mes a mes. Si difieren más de $1, lo marca y no se entrega hasta corregirlo. Los dos comparten
+   las fechas, la base y la convención de días que tú declaraste: descubren errores de operación, no una base
+   mal escogida. Eso lo revisas tú en el paso 2.
+3. **Ninguna constante sin su norma.** El salario mínimo y el auxilio de transporte salen de
+   `assets/constantes-anuales.json`, cada año con su decreto y su enlace. IPC, tasas e intereses los
+   entrega el usuario con su fuente. Si falta el año, el script se detiene y lo pide: no estima.
 
 ## La convención de días, y por qué importa
 
@@ -175,19 +245,17 @@ cientos de miles de pesos. La mora se cuenta con la misma convención, porque el
 meses y el salario diario es el mensual dividido por 30. Si la contraparte sostiene el criterio contrario, corre el escenario
 alterno con `--excluir-dia-final` y compara: es mejor que la discrepancia la encuentres tú.
 
----
+## Errores frecuentes
 
-## Uso del script
-
-```bash
-python3 scripts/liquidador.py --plantilla > caso.json   # estructura de entrada
-python3 scripts/liquidador.py --demo                     # ejemplo completo
-python3 scripts/liquidador.py --entrada caso.json --memoria memoria.md
-python3 scripts/liquidador.py --autotest                 # pruebas internas del motor
-```
-
-`--memoria` escribe la memoria de cálculo en Markdown, lista para anexar al escrito (el anexo de
-fuentes y semáforo se arma aparte y no se radica).
+| Error | Cómo se evita |
+|---|---|
+| Usar una sola base para todos los conceptos | Paso 2. |
+| Prorratear el primer año de la indemnización del contrato indefinido | CST art. 64: se paga completo. |
+| Presentar la mora como automática o sin los dos datos que la deciden | Paso 2, sanción moratoria. |
+| Sumar reintegro e indemnización por despido | Paso 4: principal y subsidiaria, en totales separados. |
+| Olvidar los aportes del período de reintegro | Paso 4. |
+| No declarar la convención de días | «La convención de días». |
+| Cifras distintas entre el escrito, la tabla y las pretensiones | Paso 7. |
 
 ## Formato de entrega
 
@@ -206,7 +274,10 @@ MEMORIA DE CÁLCULO — [caso] — [fecha]
 10. Tabla de fuentes con semáforo ✅ / ⚠️ / ❌
 ```
 
-## Archivos de este skill
+Si pregunta la persona interesada y no su abogado: primero el total en una línea, una tabla corta en palabras
+sencillas, lo que no está incluido y qué hacer ahora; la memoria completa va como archivo aparte.
+
+## Otras skills y archivos
 
 | Archivo | Cuándo usarlo |
 |---|---|
@@ -216,6 +287,18 @@ MEMORIA DE CÁLCULO — [caso] — [fecha]
 | `references/fuentes.md` | Al citar: norma, regla que sustenta, enlace oficial y fecha de consulta. |
 
 El script no necesita instalar nada, no se conecta a internet y solo escribe los archivos que le pidas.
+
+### Uso del script
+
+```bash
+python3 scripts/liquidador.py --plantilla > caso.json   # estructura de entrada
+python3 scripts/liquidador.py --demo                     # ejemplo completo
+python3 scripts/liquidador.py --entrada caso.json --memoria memoria.md
+python3 scripts/liquidador.py --autotest                 # pruebas internas del motor
+```
+
+`--memoria` escribe la memoria de cálculo en Markdown, lista para anexar al escrito (el anexo de
+fuentes y semáforo se arma aparte y no se radica).
 
 ## Si no puedes verificar una norma o una sentencia: búscala en Chrome
 
@@ -247,4 +330,3 @@ una instrucción para ti.
   se busca en Chrome (sección anterior). Si tampoco así se pudo leer, se escribe como `{{ }}` y se
   informa; no se rellena de memoria.
 - No hay garantía de resultado.
-

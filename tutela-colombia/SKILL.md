@@ -23,21 +23,63 @@ usuario, `[V]` verificado en fuente oficial con enlace y fecha, `[H]` hueco que 
   lee la sentencia completa en lo pertinente y, si no puedes, deja `{{ sentencia por verificar }}`.
 - No redacta la demanda ordinaria, administrativa o el recurso que sea la vía correcta: lo dice.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-1. ¿De qué lado estás: accionante, accionado o tercero con interés?
-2. ¿Quién es el titular del derecho y quién firma? Edad, salud y situación que importe para juzgar
-   si el otro medio de defensa sirve.
-3. ¿Qué hizo u omitió quién, y en qué fecha? ¿Desde cuándo y sigue ocurriendo?
-4. ¿Qué se ha pedido antes (peticiones, recursos, demandas) y qué respondieron?
-5. ¿Hay otra tutela, anterior o en curso, por los mismos hechos? ¿Qué se decidió?
-6. ¿Qué se quiere que el juez ordene, y qué pasa si la orden llega en diez días o en un año?
-7. ¿Qué pruebas hay en la mano?
-8. Si ya hay fallo: ¿fecha y forma de notificación?
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
 
-Si falta un dato que cambia la respuesta, pregúntalo; no lo supongas.
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+En negrita lo indispensable: sin eso no se entrega sino con `{{ }}`.
+
+1. **¿De qué lado estás?** (quien pone la tutela, quien la contesta, tercero afectado) ¿Qué necesitas? (escrito, respuesta, impugnación, cumplimiento o desacato)
+2. **¿Quién es la persona afectada y quién firma?** Edad, salud y situación que muestre por qué otro camino no le sirve.
+3. **¿Qué hizo o dejó de hacer quién, y en qué fecha?** ¿Sigue pasando?
+4. **¿Hay otra tutela, anterior o en curso, por los mismos hechos?** ¿Qué se decidió?
+5. ¿Qué se ha pedido antes (peticiones, recursos, demandas) y qué respondieron?
+6. ¿Qué quieres que el juez ordene, y qué pasa si la orden llega en diez días o en un año?
+7. ¿Qué pruebas tienes en la mano?
+8. Si ya hay fallo o te notificaron la tutela: **¿en qué fecha y cómo te notificaron?**
 
 ## Flujo
+
+Empieza con las respuestas confirmadas. La alerta de términos va antes, en el primer mensaje.
 
 ### 1. Alerta de términos (antes que todo)
 | Actuación | Término | Norma |
@@ -61,7 +103,7 @@ inmediatez → subsidiariedad (no hay medio, el que hay no es eficaz para esta p
 irremediable) → temeridad y cosa juzgada. Si es contra una providencia judicial, además
 `references/providencias-judiciales.md`.
 
-Concluye con: **procede**, **procede como mecanismo transitorio**, **dudoso** (con las dos
+Produce el examen requisito por requisito. Concluye con: **procede**, **procede como mecanismo transitorio**, **dudoso** (con las dos
 posiciones) o **no procede** (con la vía correcta). Decir que no procede es un buen resultado.
 
 ### 3. Escrito, medida provisional y reparto → `references/escrito-y-reparto.md`
@@ -71,7 +113,8 @@ pruebas; juramento del art. 37; notificaciones.
 
 ### 4. Trámite, impugnación, revisión, cumplimiento, desacato y defensa → `references/tramite-y-defensa.md`
 
-### 5. Control antes de entregar
+### 5. Control y entrega
+Entrega con el formato de salida. Antes revisa:
 - Cada pretensión tiene hecho, prueba y derecho.
 - El juramento corresponde a la verdad: se preguntó por otras tutelas.
 - Ninguna sentencia citada sin haber leído el pasaje; ninguna promesa de resultado.
@@ -100,7 +143,7 @@ ALERTAS DE TÉRMINO
 1. Conclusión de procedencia (una frase) y vía
 2. Examen requisito por requisito: hecho, prueba, norma, riesgo
 3. Escrito (o informe, impugnación, solicitud)
-4. Huecos {{ }} y preguntas
+4. Huecos {{ }} y supuestos usados
 5. Qué hace la persona ahora, en pasos
 6. Fuentes usadas y lo no verificado
 ```

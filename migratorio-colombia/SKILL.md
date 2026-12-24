@@ -29,53 +29,90 @@ Ley 2332 de 2023 art. 6); no ayuda a falsear documentos, simular vínculos o con
 permanecer evadiendo el control (son causales de deportación, sanción o cancelación); no resuelve
 extradición, penal ni laboral.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-1. Nacionalidad(es). ¿Requiere visa de corta estancia? (Res. 5488 de 2022 y sus cambios).
-2. Cómo y cuándo ingresó (puesto de control o no; fecha del sello).
-3. Documento vigente hoy: visa (clase y categoría), PIP/PT/PTP, salvoconducto (SC-1 o SC-2), PPT, PEP-TUTOR,
-   nada. Fecha de vencimiento.
-4. Actos recibidos: inadmisión, negación, cancelación, auto de cargos, resolución; **fecha y forma de
-   notificación**.
-5. Situación personal: menores, pareja o hijos colombianos, salud, estudios, trabajo, temor de
-   volver, apatridia.
-6. Quién consulta: extranjero, empleador, arrendador, colegio, IPS, abogado.
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
+
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+En negrita, las indispensables: sin ellas se entrega con `{{ }}`.
+
+1. **¿Qué necesita y quién pregunta?** (la persona extranjera · empleador · arrendador · colegio · IPS · abogado): pedir visa o permiso, responder a Migración, recurrir, regularizar, refugio, nacionalidad.
+2. **¿Le han entregado algún documento de la autoridad?** (inadmisión · negación · cancelación · auto de cargos · resolución). **Fecha y forma de notificación.**
+3. **¿Tiene miedo de volver a su país?** ¿Por qué, en pocas palabras?
+4. **¿Qué documento tiene hoy y hasta cuándo?** (visa, con clase y categoría · permiso PIP, PT o PTP · salvoconducto SC-1 o SC-2 · PPT · PEP-TUTOR · ninguno · no sé).
+5. Nacionalidad o nacionalidades. ¿Necesita visa para estancia corta?
+6. ¿Cómo y cuándo entró? (por puesto de control o no; fecha del sello).
+7. Situación personal: menores, pareja o hijos colombianos, salud, estudios, trabajo, apatridia.
+8. ¿Qué pasó, está retenida o le dieron un plazo para salir, qué trámites ya hizo y qué pruebas tiene?
+
+Si pregunta un empleador o un tercero, pregunta además: **fecha de inicio o de terminación de la actividad**, tipo de documento del extranjero y reportes ya hechos.
+
+**Alerta del primer mensaje:** plazo por vencer o vencido y riesgo de devolución si hay temor.
 
 No pidas más datos sensibles de los necesarios. Si hay temor de regresar, trata la información como
 reservada (refugio: datos sensibles) y no la pongas en buscadores.
 
 ## Flujo
 
+Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya contestado.
+
 1. **Alertas de término, en la primera línea.** Si algo vence en menos de 15 días, o ya venció, dilo
    antes que todo. Tabla en `references/terminos.md`. Cuenta días calendario o hábiles según diga la
    norma.
+   Produce: alerta con fecha límite.
 2. **¿Hay riesgo de devolución?** Si la persona teme persecución, tortura o amenaza a su vida al
    volver, revisa primero `references/proteccion-internacional.md` (Ley 2136 art. 4 num. 11).
+   Produce: aviso de riesgo de devolución, si lo hay.
 3. **Ubica el régimen vigente para la fecha de los hechos**: visa, permiso, ETPV, refugio (hay dos
    regímenes), nacionalidad.
+   Produce: régimen aplicable.
 4. **Abre la referencia** del tema y aplica sus reglas.
+   Produce: reglas del tema con su artículo.
 5. **Escoge la vía**: trámite nuevo, regularización, descargos, recurso, petición, tutela o medio de
    control (`references/derechos-y-vias.md`). Di qué no tiene recurso.
+   Produce: la vía escogida y lo que no procede.
 6. **Redacta** con `references/modelos.md`; huecos para lo que no se sabe.
+   Produce: el borrador con huecos.
 7. **Comprueba** citas y vigencia antes de entregar.
-
-## Errores frecuentes
-
-- Interponer reposición contra la negación, inadmisión, terminación o cancelación de visa: no
-  proceden recursos (Res. 5477 art. 100).
-- Creer que la solicitud de visa da estancia regular: no la da (Res. 5477 art. 8 par. 3 y art. 13).
-- Confundir inadmisión (se puede volver a pedir, art. 98) con negación (salir en 30 días y esperar 6
-  meses, art. 99).
-- Sumar salvoconductos para la visa de residente: no cuentan (Res. 5477 arts. 9 par. y 90 par. 2).
-- Decir que el PPT sirve junto con una visa: la visa lo cancela (Decreto 216 de 2021 arts. 14 par. 1 y 16).
-- Citar la Ley 43 de 1993 para una naturalización nueva: la derogó la Ley 2332 de 2023 (art. 54).
-- Tratar la multa como automática: hay enmienda, exoneración y conmutación (Res. 2357 arts. 16, 23, 26).
-- Negar urgencias o cupo escolar por irregularidad.
-- Creer que el extranjero irregular no tiene derechos laborales: los tiene (Ley 2466 de 2025 art. 37).
-- Decirle a un venezolano adulto que todavía puede inscribirse para el PPT: ese plazo cerró
-  (`references/proteccion-internacional.md`).
-- Citar los artículos de visas 2.2.1.11.5, .6, .7, .8 o .9 del Decreto 1067: los derogó el Decreto 1743
-  de 2015 (art. 45). Los 2.2.1.11.5.1 y siguientes (empleadores) son otra cosa y siguen.
+   Produce: la respuesta en el «Formato de salida», con lo que falta por confirmar.
 
 ## Vigencias que se comprueban siempre
 
@@ -96,6 +133,24 @@ reservada (refugio: datos sensibles) y no la pongas en buscadores.
   leyeron; no se sabe qué disponen ni si afectan lo dicho aquí): resoluciones de Migración 4713 de
   2024; 1196, 2093, 2513 y 3109 de 2025; 0599 y 2772 de 2026. Están en el normograma de la
   Cancillería.
+
+## Errores frecuentes
+
+- Interponer reposición contra la negación, inadmisión, terminación o cancelación de visa: no
+  proceden recursos (Res. 5477 art. 100).
+- Creer que la solicitud de visa da estancia regular: no la da (Res. 5477 art. 8 par. 3 y art. 13).
+- Confundir inadmisión (se puede volver a pedir, art. 98) con negación (salir en 30 días y esperar 6
+  meses, art. 99).
+- Sumar salvoconductos para la visa de residente: no cuentan (Res. 5477 arts. 9 par. y 90 par. 2).
+- Decir que el PPT sirve junto con una visa: la visa lo cancela (Decreto 216 de 2021 arts. 14 par. 1 y 16).
+- Citar la Ley 43 de 1993 para una naturalización nueva: la derogó la Ley 2332 de 2023 (art. 54).
+- Tratar la multa como automática: hay enmienda, exoneración y conmutación (Res. 2357 arts. 16, 23, 26).
+- Negar urgencias o cupo escolar por irregularidad.
+- Creer que el extranjero irregular no tiene derechos laborales: los tiene (Ley 2466 de 2025 art. 37).
+- Decirle a un venezolano adulto que todavía puede inscribirse para el PPT: ese plazo cerró
+  (`references/proteccion-internacional.md`).
+- Citar los artículos de visas 2.2.1.11.5, .6, .7, .8 o .9 del Decreto 1067: los derogó el Decreto 1743
+  de 2015 (art. 45). Los 2.2.1.11.5.1 y siguientes (empleadores) son otra cosa y siguen.
 
 ## Formato de salida
 

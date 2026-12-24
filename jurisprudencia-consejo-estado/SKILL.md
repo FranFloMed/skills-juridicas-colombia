@@ -21,32 +21,70 @@ a fondo sentencias de la Corte Constitucional o de la Corte Suprema (skills
 `jurisprudencia-corte-constitucional` y `jurisprudencia-corte-suprema`; si no están instaladas,
 comprueba cada sentencia en la relatoría oficial de esa corte con el mismo semáforo).
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-Pregunta solo lo que falte:
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
 
-1. ¿Tienes una cita que comprobar, un problema jurídico que investigar o un mecanismo que activar?
-2. Si es una cita: radicación, número interno, sección, fecha, ponente y de dónde la sacaste.
-3. Si es un tema: hechos relevantes (sin nombres), medio de control y fecha de los hechos o de la demanda.
-4. ¿Hay algún término corriendo? ¿Desde qué notificación, ejecutoria o respuesta?
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
 
-**Alerta de términos:** si uno vence en menos de 15 días, dilo en la primera línea de la respuesta.
+Casos especiales:
 
-## Semáforo obligatorio
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
 
-| Marca | Significa |
-|---|---|
-| ✅ VERIFICADA | Abrí el texto en fuente oficial, confirmé los datos y leí el pasaje, en las consideraciones que deciden. |
-| ⚠️ NO VERIFICADA | No llegué al texto o no encontré el pasaje. No sustenta nada. |
-| ❌ DESCARTADA | No dice eso, está en salvamento u obiter presentado como regla, o la regla fue cambiada. |
+### Preguntas de esta skill
 
-"No la encontré" no es "no existe": di dónde buscaste.
+Las que van en negrita son indispensables: sin ellas lo que falte queda en `{{ }}`. Elige las que apliquen.
+
+1. **¿Qué necesitas?** (comprobar una cita · investigar un problema · armar una línea o ficha · pedir extensión de jurisprudencia o interponer el recurso de unificación)
+2. **Si es una cita: radicación, número interno, sección, fecha, ponente**, la frase o regla que le atribuyen y de dónde la sacaste.
+3. **Si es un tema: hechos relevantes (sin nombres), medio de control y fecha de los hechos o de la demanda.**
+4. **¿Hay algún término corriendo?** ¿Desde qué notificación, ejecutoria o respuesta, y en qué fecha?
+5. Si es extensión: ¿qué sentencia quieres que te extiendan, cuándo la pediste a la entidad y qué respondió? ¿Ya hubo demanda o sentencia sobre lo mismo?
+6. Si es el recurso: ¿quién dictó la sentencia, en qué instancia, cuándo quedó ejecutoriada y de qué trata el asunto?
+7. ¿De qué lado estás y para qué es? (quien reclama, la entidad; demanda, memorial, concepto, estudio)
+8. ¿Tienes el texto de la providencia o el escrito donde aparece la cita?
+9. ¿Cómo lo quieres? (respuesta corta · ficha · línea)
+
+**Alerta de términos:** si uno vence en menos de 15 días, dilo en la primera línea del primer mensaje.
 
 ## Flujo
 
-1. **Busca** en las fuentes oficiales: `references/buscar-y-comprobar.md`.
+Empieza donde acaban las respuestas confirmadas.
+
+1. **Busca** en las fuentes oficiales: `references/buscar-y-comprobar.md`. Produce: candidatas con su enlace.
 2. **Comprueba la identidad**: radicación (23 dígitos), número interno, sala o sección y subsección,
-   ponente, fecha, clase de providencia. Si un dato no coincide, detente y dilo.
+   ponente, fecha, clase de providencia. Si un dato no coincide, detente y dilo. Produce: ficha de identidad.
 3. **Abre el texto completo** y lee, además de la parte resolutiva: problema jurídico, consideraciones,
    decisión, salvamentos y aclaraciones. Un extracto, un boletín o un resultado de buscador orientan,
    no verifican.
@@ -61,7 +99,17 @@ Pregunta solo lo que falte:
    el futuro?, ¿cambió la norma interpretada?
 7. **Cruza con la Corte Constitucional** cuando haya una norma constitucional en juego: sus
    decisiones se observan de manera preferente (C-634 y C-816 de 2011).
-8. **Entrega** con cita, ficha o línea y la advertencia de verificación.
+8. **Entrega** con el «Formato de salida»: cita, ficha o línea (`references/leer-citar-linea.md`) y la advertencia de verificación.
+
+## Semáforo obligatorio
+
+| Marca | Significa |
+|---|---|
+| ✅ VERIFICADA | Abrí el texto en fuente oficial, confirmé los datos y leí el pasaje, en las consideraciones que deciden. |
+| ⚠️ NO VERIFICADA | No llegué al texto o no encontré el pasaje. No sustenta nada. |
+| ❌ DESCARTADA | No dice eso, está en salvamento u obiter presentado como regla, o la regla fue cambiada. |
+
+"No la encontré" no es "no existe": di dónde buscaste.
 
 ## Reglas que no se olvidan
 

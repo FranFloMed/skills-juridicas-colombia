@@ -30,31 +30,81 @@ Remite la pertenencia (CGP 375, Ley 1561) a `bienes-notarial-registral-colombia`
 descartar que el predio sea baldío. Si no está instalada, lee el CGP art. 375 y la Ley 1561 en fuente
 oficial y dilo.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-1. Ubicación (municipio, vereda), área, matrícula inmobiliaria y cédula catastral.
-2. ¿Qué dice el certificado de tradición? ¿Cuál es la anotación más antigua? ¿Hay título del Estado?
-3. ¿Quién lo ocupa, desde cuándo, qué explota y en qué parte?
-4. ¿El interesado o su pareja tienen otros predios rurales? ¿Cuál es su patrimonio?
-5. ¿Hay acto de la Agencia Nacional de Tierras (inicio, decisión, notificación, registro) y en qué
-   fecha?
-6. ¿Hubo desplazamiento, amenazas o ventas forzadas? ¿Desde cuándo? ¿Hay inscripción o solicitud ante
-   la unidad de restitución?
-7. ¿Hay comunidad indígena, negra o campesina organizada, parque, reserva o zona de reserva campesina?
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
+
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+Las en **negrita** son indispensables: sin ellas, lo que dependa del dato se entrega en `{{ }}`.
+
+1. **¿Qué quiere lograr y de qué lado está?** (que le titulen, defender la finca, recuperar tierra perdida, responder a la Agencia Nacional de Tierras o a una demanda, hacer un contrato)
+2. **¿Le han notificado algo (Agencia Nacional de Tierras, juez, unidad de restitución)? ¿Qué es, en qué fecha y cómo le llegó?**
+3. **¿Dónde queda el predio (municipio, vereda), qué área tiene y tiene matrícula inmobiliaria o cédula catastral?** (o «no sé»)
+4. **¿Tiene certificado de tradición? ¿Cuál es su anotación más antigua y hay algún título dado por el Estado?**
+5. ¿Quién ocupa la tierra, desde cuándo, qué cultiva o explota y en qué parte?
+6. ¿Hubo desplazamiento, amenazas o ventas forzadas? ¿Desde cuándo? ¿Hay solicitud o inscripción ante la unidad de restitución?
+7. ¿Usted o su pareja tienen otros predios rurales? ¿Cuál es su patrimonio?
+8. ¿Hay comunidad indígena, negra o campesina organizada, parque, reserva o zona de reserva campesina?
+9. ¿Qué papeles y pruebas tiene y qué quiere recibir (explicación, pasos, escrito)?
+
+Si le demandan en restitución, pregunta además: **¿cómo, cuándo, a quién y por cuánto adquirió o entró al predio, qué averiguó antes y qué sabía de hechos de violencia?** ¿Vive o depende económicamente de ese predio y tiene otra vivienda o tierra?
+Si es un contrato (aparcería u otro), pregunta además quiénes son las partes, qué aporta cada una y cómo se reparte lo producido.
 
 ## Flujo
 
+Empieza con las respuestas confirmadas (ver «Primero pregunta»).
+
 1. **Términos primero.** Nulidad de adjudicación, revisión, nulidad agraria y oposición en
    restitución son cortos o fatales (`references/procesos-y-jurisdiccion.md`). Si vence en menos de 15
-   días, va en la primera línea.
+   días, va en la primera línea. Produce: fechas y vencimientos.
 2. **Naturaleza del predio** (`references/propiedad-y-baldios.md`): prueba del art. 48 de la Ley 160.
    Sin ella, no propongas pertenencia como si fuera privado.
+   Produce: privado acreditado, baldío presunto o duda, con la prueba que falta.
 3. **Elige la ruta:** adjudicación o formalización; defensa en procedimiento agrario; pertenencia
    (solo privado); restitución (`references/restitucion.md`); contrato
-   (`references/contratos-campesinado-etnicos.md`).
+   (`references/contratos-campesinado-etnicos.md`). Produce: ruta y pasos.
 4. **Competencia:** autoridad y juez según fecha del asunto; verifica si ya funciona el juzgado
-   agrario del lugar.
-5. **Redacta** con `references/modelos.md` y contrasta cada cita con `references/fuentes.md`.
+   agrario del lugar. Produce: autoridad competente, con artículo.
+5. **Redacta** con `references/modelos.md` y contrasta cada cita con `references/fuentes.md`. Produce: la
+   entrega en el «Formato de salida».
 
 ## Errores frecuentes
 

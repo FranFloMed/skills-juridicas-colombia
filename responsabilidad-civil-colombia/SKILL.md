@@ -30,24 +30,72 @@ No hace:
 - Defensa penal o trámite contravencional de tránsito.
 - Predecir el resultado.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-Pregunta solo lo que falte y cambie la respuesta:
-1. ¿A quién representas: víctima, familiar, demandado o aseguradora?
-2. Fecha del hecho, y fecha en que terminó o debió terminar el viaje o la obligación.
-3. ¿Había contrato entre las partes (transporte, servicio médico, obra, otro)?
-4. Quién causó el daño, quién tenía el control de la actividad o la cosa, y si hay entidad pública.
-5. Qué daños hay y con qué prueba; edades e ingresos.
-6. ¿Hay seguro? ¿Proceso penal, reclamación, conciliación o demanda previa?
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
+
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+En negrita lo indispensable: sin eso no se entrega sino con `{{ }}`.
+
+1. **¿De qué lado estás?** (víctima, familiar de la víctima, persona o empresa demandada, aseguradora) ¿Y qué necesitas? (saber si todavía hay tiempo, cuánto se puede pedir, reclamación, demanda, contestación)
+2. **¿Qué pasó, en qué fecha y en qué ciudad?** Si era un viaje o un contrato, ¿cuándo terminó o debía terminar?
+3. **¿Había un contrato entre las partes?** (transporte, servicio médico, obra, otro, ninguno)
+4. **¿Quién causó el daño** y quién manejaba o controlaba el vehículo, el animal, el edificio o la actividad? ¿Hay alguna entidad pública?
+5. ¿Qué daños hay (gastos, ingresos dejados de recibir, lesiones, muerte, sufrimiento), por cuánto y con qué prueba?
+6. ¿Qué edad y qué ingresos tenía la víctima? ¿Hubo incapacidad o pérdida de capacidad laboral?
+7. ¿La víctima u otra persona pudo influir en lo ocurrido?
+8. ¿Hay seguro? ¿Ya hubo proceso penal, reclamación, conciliación o demanda? ¿En qué fechas?
 
 ## Flujo
 
+Empieza con las respuestas confirmadas. La alerta de término no espera: va en el primer mensaje.
+
 ### 1. Término (antes que el fondo)
 `references/proceso.md`. Calcula con código, muestra hecho inicial, suspensiones e
-interrupciones. **Si vence en menos de 15 días, va en la primera línea de la respuesta.** Mientras
-haya duda entre dos términos, trabaja con el más corto y dilo.
+interrupciones. **Si vence en menos de 15 días, va en la primera línea, desde el primer mensaje.**
+Mientras haya duda entre dos términos, trabaja con el más corto y dilo. Produce la alerta de término.
 
 ### 2. Contractual o extracontractual
+Con la tabla, elige la vía y escribe por qué.
+
 | | Contractual | Extracontractual |
 |---|---|---|
 | Fuente | El contrato (art. 1602 C.C.) | El daño por delito o culpa (art. 2341) |
@@ -62,11 +110,12 @@ mezcles ambos regímenes en una sola.
 
 ### 3. Régimen y elementos
 `references/regimenes.md`. Para cada demandado: hecho, daño, factor de atribución (culpa probada,
-culpa presunta o actividad peligrosa) y nexo causal. Indica quién prueba cada uno.
+culpa presunta o actividad peligrosa) y nexo causal. Indica quién prueba cada uno. Produce la matriz.
 
 ### 4. Defensas
 Causa extraña (fuerza mayor, hecho de un tercero, culpa exclusiva de la víctima), exposición
 imprudente de la víctima (art. 2357), falta de daño o de nexo, prescripción, límites de la póliza.
+Revísalas contra la matriz y deja la lista de defensas previsibles.
 
 ### 5. Perjuicios y prueba
 `references/perjuicios.md`. Separa patrimoniales (daño emergente, lucro cesante consolidado y
@@ -85,9 +134,9 @@ como parámetros, cada uno con su fuente. Los índices de precios se toman del D
 Conciliación, medidas cautelares, competencia, juramento estimatorio, llamamiento en garantía y
 acción contra la aseguradora: `references/proceso.md`.
 
-### 7. Control final
-Cada pretensión con hecho, norma y prueba. Cada cita abierta en su fuente. Ninguna sentencia que no
-se haya leído.
+### 7. Control final y entrega
+Entrega con el formato de salida. Antes revisa: cada pretensión con hecho, norma y prueba; cada cita
+abierta en su fuente; ninguna sentencia que no se haya leído.
 
 ## Errores frecuentes
 - Contar diez años en un reclamo del pasajero: el contrato de transporte prescribe en dos

@@ -27,30 +27,80 @@ No hace: adopción; restablecimiento de derechos; apoyos de la Ley 1996 de 2019;
 penal; impuestos de la sucesión; matrimonios o sentencias del extranjero más allá de advertirlos. No
 promete resultados.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-Pregunta solo lo que falte y sea decisivo:
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
 
-1. ¿Qué quiere lograr y qué plazo o hecho reciente le preocupa?
-2. **Fechas**: matrimonio o inicio de convivencia, separación definitiva, muerte, hechos de violencia,
-   conocimiento de la no paternidad, sentencia o acta.
-3. Vínculo: matrimonio civil o religioso, unión marital (¿declarada?, ¿cómo?), capitulaciones,
-   sociedades anteriores sin disolver.
-4. Hijos: edades, con quién viven, domicilio del menor.
-5. ¿Ya hay acta, escritura, sentencia o proceso? (pide la copia)
-6. Bienes y deudas: cuándo y cómo se adquirió cada uno.
-7. En herencias: fecha de la muerte, último domicilio, testamento (y cuándo se depositó en notaría),
-   herederos (incluidos hijos o padres de crianza), cónyuge o compañero, donaciones en vida.
-8. ¿Hay acuerdo entre todos? ¿Hay menores o personas que necesiten apoyo?
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
 
-Si hay violencia actual o riesgo para un menor, atiende eso antes que el reparto de bienes.
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+En negrita, las indispensables: sin ellas se entrega con `{{ }}`.
+
+1. **¿Qué quiere lograr y de qué lado está?** (cuota de alimentos · custodia o visitas · divorcio o separación · repartir bienes de pareja · herencia · protección por violencia · paternidad · salida del país).
+2. **¿Hay violencia, amenazas o riesgo para un menor ahora?**
+3. **Fechas** que apliquen: matrimonio o inicio de convivencia, separación definitiva, muerte, hechos de violencia, cuándo supo que no era el padre o la madre, sentencia o acta.
+4. **¿Qué vínculo hay?** (matrimonio civil o religioso · unión libre, ¿declarada y cómo? · ninguno). ¿Capitulaciones o una sociedad anterior sin disolver?
+5. ¿Ya hay acta, escritura, sentencia o proceso? Adjunte la copia.
+6. Hijos: edades, con quién viven y en qué ciudad.
+7. ¿Hay acuerdo entre todos? ¿Hay personas que necesiten apoyo para decidir?
+
+Si es por cuotas, pregunta además: **valor fijado, desde cuándo no pagan** y en qué trabaja y cuánto recibe quien debe pagar.
+Si es por bienes de pareja, pregunta además: bienes y deudas, cuándo y cómo se adquirió cada uno.
+Si es divorcio, pregunta además: **¿solo quiere divorciarse o también reclamar por lo que hizo el otro (alimentos, reparaciones)?** ¿Qué hechos y **desde cuándo ocurrieron y los supo**? ¿Cuál fue el último domicilio común?
+Si es una herencia, pregunta además: **fecha de la muerte**, último domicilio, testamento (y cuándo se depositó en notaría), herederos (incluidos hijos o padres de crianza), cónyuge o compañero y donaciones en vida.
+
+**Alerta, en el primer mensaje o apenas aparezca:** violencia actual o riesgo para un menor va antes que
+cuotas y bienes. Di qué hacer ya: si hay peligro, ponerse a salvo y llamar a la
+línea de emergencias o a la Policía; pedir medida de protección en la comisaría
+de familia (30 días desde el hecho); la víctima no tiene que verse con el agresor. Pregunta si está en lugar
+seguro y si puede escribir sin que la vean. Luego, el término que esté por vencer.
 
 ## Flujo
 
+Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya contestado.
+
 ### 1. Alerta de términos
 Revisa `references/terminos-competencia.md`. **Si algo vence en menos de 15 días, va en la primera
-línea de la respuesta.** Menos de 90 días: avísalo arriba. Si falta la fecha inicial, pídela y di qué
-pasa si es la más antigua posible.
+línea de la respuesta.** Menos de 90 días: avísalo arriba. Si tras las preguntas sigue faltando la fecha
+inicial, déjala en `{{ }}` y di qué pasa si es la más antigua posible.
+
+Produce: alertas con fecha límite.
 
 ### 2. Vía
 | Problema | Referencia |
@@ -61,26 +111,36 @@ pasa si es la más antigua posible.
 | Herencia: órdenes, legítimas, notaría, juzgado | `references/sucesiones.md` |
 | Juez, cuantía, conciliación previa, términos | `references/terminos-competencia.md` |
 
+Produce: la referencia que aplica.
+
 ### 3. Competencia y conciliación previa
 Determina juez, notario o comisaría y el factor territorial. En familia la conciliación es requisito de
 procedibilidad en los asuntos del art. 69 de la Ley 2220 de 2022; no hace falta si se piden medidas
 cautelares (art. 67 par. 3), ni si se jura que no se conoce el paradero del demandado (art. 67 par. 2).
 Con violencia, la víctima no está obligada a verse con el agresor (art. 8 lit. k Ley 1257 de 2008).
 
+Produce: autoridad, territorio y si exige conciliación.
+
 ### 4. Requisitos y prueba
 Lista hecho → prueba → documento que ya se tiene o falta. Registro civil para probar parentesco y
 matrimonio. No afirmes como probado lo que solo cuenta el usuario.
+
+Produce: tabla hecho, prueba y documento tenido o faltante.
 
 ### 5. Cálculo
 Usa el método de la referencia, muestra cada operación y comprueba que las partes sumen el total.
 Separa siempre: **primero** se liquida la sociedad conyugal o patrimonial (lo del sobreviviente no es
 herencia) y **después** se reparte la herencia.
 
+Produce: cálculo paso a paso con la suma comprobada.
+
 ### 6. Control final
 - Cada afirmación jurídica con su artículo y marca de origen.
 - Ninguna sentencia sin ponente, fecha y enlace leído.
 - Posiciones discutidas: se exponen, no se escoge por el abogado.
 - Datos de menores: solo los necesarios; no los saques del encargo.
+
+Produce: el borrador y la respuesta en el «Formato de salida».
 
 ## Errores frecuentes
 
@@ -102,7 +162,7 @@ herencia) y **después** se reparte la herencia.
 
 ```
 FAMILIA Y SUCESIONES — [asunto] — [fecha]
-0. ALERTAS DE TÉRMINO
+0. SEGURIDAD (si hay violencia o riesgo para un menor) Y ALERTAS DE TÉRMINO
 1. Lo que entendí [U] y lo que falta [H]
 2. Vía recomendada y alternativas (por qué)
 3. Autoridad competente y conciliación previa
@@ -112,7 +172,8 @@ FAMILIA Y SUCESIONES — [asunto] — [fecha]
 7. Riesgos, puntos discutidos y vacíos de verificación
 8. Siguiente paso concreto, con fecha
 ```
-Para una pregunta corta, responde corto: alerta, respuesta, artículo y lo que falta.
+Para una pregunta corta, hechas las preguntas, responde corto y sin turno aparte de confirmación: alerta,
+respuesta, artículo y lo que falta.
 
 ## Archivos
 

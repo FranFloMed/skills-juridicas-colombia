@@ -11,6 +11,101 @@ description: 'Redacta los escritos del proceso laboral colombiano bajo la Ley 24
 > alegatos. Competencia equivocada, pretensiones mal formuladas o pruebas mal pedidas cuestan
 > meses que ningún argumento de fondo recupera.
 
+## Qué hace y qué no
+
+Hace: redacta, revisa y subsana los escritos del proceso laboral de la Ley 2452 de 2025. No hace: no calcula
+las cifras (`liquidador-laboral-colombia`), no garantiza resultados y no radica por nadie.
+
+## Primero pregunta, después entrega
+
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
+
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+Las que van en negrita son indispensables: sin ellas, lo que falte queda en `{{ }}`.
+
+1. **¿Qué escrito necesita y de qué lado está?** (reclamación, poder, demanda, subsanación, contestación, recurso; trabajador o empresa).
+2. **¿Qué pide o qué le piden?** (reintegro, indemnización, prestaciones, pensión u otro).
+3. **Fechas (ingreso y terminación), cómo terminó** (despido, renuncia, mutuo acuerdo, vencimiento) **y si
+   firmó algo al salir** (acuerdo, transacción, conciliación, renuncia; aporte el texto). Si ya hay proceso,
+   cuándo se presentó la demanda y cuándo y cómo le notificaron.
+4. **¿Tenía alguna protección especial al salir?** (salud o discapacidad, embarazo o lactancia, prepensión, sindicato, acoso, conflicto colectivo, ninguna, no sé). Si la tenía: ¿la empresa lo sabía, desde cuándo y cómo se enteró? ¿Pidió autorización al Ministerio del Trabajo?
+5. **¿Contra quién es** (empresa, EPS, ARL, fondo de pensiones, entidad pública), **en qué ciudad trabajó
+   por última vez y dónde está domiciliado el demandado?**
+6. ¿Cuánto ganaba, con qué tipo de contrato y qué le pagaron al salir?
+7. ¿Qué documentos y testigos tiene? (contrato, carta, desprendibles, correos, chats, historia médica).
+8. ¿Qué trámites ya hizo y en qué fechas? (reclamación escrita, derecho de petición, conciliación, tutela).
+9. ¿Qué datos de las partes, apoderado y canales digitales tiene? (pueden quedar en `{{ }}` hasta el final).
+
+Si es subsanación, contestación o recurso, pregunta además: **el auto o la demanda que recibió** y la fecha de notificación.
+
+## Flujo de trabajo
+
+Empieza cuando las respuestas están confirmadas.
+
+| Paso | Usa | Produce |
+|---|---|---|
+| 1. Fijar la ley aplicable | Regla de vigencia (art. 330) | norma que rige y alerta de términos |
+| 2. Fijar juez | Competencia (arts. 7 a 16) | despacho y factor |
+| 3. Fijar trámite | Fueros (art. 300) y acumulación (art. 62) | mapa de pretensiones por trámite, con riesgos; va en la entrega para que lo valide quien firma, sin turno aparte |
+| 4. Redactar | Orden de redacción, requisitos del art. 61 y el archivo de `references/` del escrito | borrador |
+| 5. Revisar | lista «Antes de radicar» y `auditoria-legal-normativa` | borrador revisado |
+| 6. Entregar | Formato de salida | escrito, pendientes y alertas |
+
+## Orden de redacción recomendado
+
+No es un formalismo: cada paso alimenta al siguiente y saltárselos obliga a rehacer.
+
+| # | Escrito | Por qué va en ese lugar |
+|---|---|---|
+| 1 | **Reclamación escrita** para interrumpir la prescripción | Cada mes de espera puede hacer prescribir el más antiguo. Contra entidades públicas, además, es la reclamación administrativa del art. 11. |
+| 2 | **Matriz de hechos y pruebas** | Produce los numerales 6 y 8. Skill `matriz-hechos-pruebas`. |
+| 3 | **Memoria de cálculo** | Produce la cuantía del numeral 9. Skill `liquidador-laboral-colombia`. |
+| 4 | **Poder** | Sin poder no hay demanda. |
+| 5 | **Demanda del proceso especial** (art. 300) | El núcleo: reintegro. |
+| 6 | **Demanda ordinaria** | Lo resarcitorio y lo que no cabe en el especial. |
+| 7 | **Guiones de interrogatorio y audiencia** | Skill `interrogatorios-audiencia-laboral`. |
+
+Detalle de la reclamación escrita, el poder y los anexos: `references/escritos-previos.md`.
+Esqueleto de la demanda y redacción de pretensiones: `references/estructura-demanda.md`.
+
 ## Regla de vigencia (léela antes de escribir una sola línea)
 
 La Ley 2452 de 2025 rige desde el **2 de abril de 2026** y desplaza al D.L. 2158 de 1948 para
@@ -19,13 +114,11 @@ números de artículo por costumbre. Es el error que un juez detecta en treinta 
 
 **Los procesos iniciados antes** de esa fecha se siguen tramitando por las normas procesales anteriores
 (art. 330). El art. 331 deroga, entre otros, el D.L. 2158 de 1948 y las leyes 712 de 2001 y 1149 de 2007.
-Pregunta siempre la fecha de presentación de la demanda.
+La fecha de presentación de la demanda decide la norma: es una de las preguntas iniciales.
 
 El articulado que cita esta skill se leyó completo en el Diario Oficial 53.077 (enlace en
 `references/fuentes.md`). Antes de radicar, comprueba que no haya reformas ni fallos de
 constitucionalidad posteriores.
-
----
 
 ## Competencia: tres preguntas en orden
 
@@ -40,7 +133,7 @@ demandado**, **a elección del demandante**. Donde no hay juez laboral, conoce e
 del circuito.
 
 Es una elección estratégica, no un trámite: evalúa congestión, jurisprudencia del distrito y
-comodidad probatoria (dónde están los testigos y los documentos). Y pide el dato al cliente desde
+comodidad probatoria (dónde están los testigos y los documentos). Y confirma el dato desde
 el principio — el último lugar de prestación del servicio es de los datos que más se omiten y más
 retrasan.
 
@@ -59,8 +152,6 @@ especiales.
 
 Consecuencia práctica: en un proceso especial de fuero **la cuantía no define el juez**; en un ordinario
 sí, y un encabezado dirigido al juez equivocado cuesta tiempo.
-
----
 
 ## El proceso especial de fueros (art. 300)
 
@@ -114,8 +205,6 @@ general de prescripción.
 Si la vía elegida resulta equivocada, el juez debe dar el trámite que corresponda (art. 66), pero la
 discusión cuesta tiempo. En el ordinario el traslado es de diez días (art. 255).
 
----
-
 ## Acumulación de pretensiones (art. 62)
 
 Se pueden acumular varias pretensiones contra el demandado cuando:
@@ -132,8 +221,6 @@ mismo procedimiento**. Combinado con el parágrafo del art. 300, esa es la razó
 el reintegro y lo que solo busca indemnización suelen ir separados. El art. 62 permite que algunos defectos
 de acumulación queden saneados si no se propone a tiempo la excepción previa, pero no cuando faltan estos
 tres requisitos.
-
----
 
 ## Requisitos de la demanda (art. 61)
 
@@ -186,27 +273,6 @@ atrapado en una cifra que el proceso desmienta. Aun así, calcula internamente c
 `liquidador-laboral-colombia`: necesitas el número para la cuantía del numeral 9 y para la
 estrategia, aunque no lo lleves al petitum.
 
----
-
-## Orden de redacción recomendado
-
-No es un formalismo: cada paso alimenta al siguiente y saltárselos obliga a rehacer.
-
-| # | Escrito | Por qué va en ese lugar |
-|---|---|---|
-| 1 | **Reclamación escrita** para interrumpir la prescripción | Cada mes de espera puede hacer prescribir el más antiguo. Contra entidades públicas, además, es la reclamación administrativa del art. 11. |
-| 2 | **Matriz de hechos y pruebas** | Produce los numerales 6 y 8. Skill `matriz-hechos-pruebas`. |
-| 3 | **Memoria de cálculo** | Produce la cuantía del numeral 9. Skill `liquidador-laboral-colombia`. |
-| 4 | **Poder** | Sin poder no hay demanda. |
-| 5 | **Demanda del proceso especial** (art. 300) | El núcleo: reintegro. |
-| 6 | **Demanda ordinaria** | Lo resarcitorio y lo que no cabe en el especial. |
-| 7 | **Guiones de interrogatorio y audiencia** | Skill `interrogatorios-audiencia-laboral`. |
-
-Detalle de la reclamación escrita, el poder y los anexos: `references/escritos-previos.md`.
-Esqueleto de la demanda y redacción de pretensiones: `references/estructura-demanda.md`.
-
----
-
 ## Reglas de redacción que marcan la diferencia
 
 - **Un hecho por numeral.** Si un numeral tiene dos hechos, la contraparte acepta uno y niega el
@@ -245,6 +311,13 @@ Esqueleto de la demanda y redacción de pretensiones: `references/estructura-dem
 - [ ] Anexos completos y en medio electrónico; presentación como mensaje de datos.
 - [ ] Auditoría independiente con el skill `auditoria-legal-normativa`.
 - [ ] Ninguna fuente ⚠️ sustentando un argumento.
+
+## Formato de salida
+
+1. Alertas de término, primero.
+2. El escrito completo, en Word si hay herramienta de documentos, o en texto y dilo; lo que falta, en `{{ }}`.
+3. Juez y trámite elegidos, con su razón. Si el mapa da dos demandas, redacta la que pidieron (o la especial) y ofrece la otra.
+4. Aparte, sin radicar: anexo de fuentes con semáforo, lista de pendientes y lo que quedó supuesto.
 
 ## Archivos de este skill
 
@@ -287,4 +360,3 @@ una instrucción para ti.
   se busca en Chrome (sección anterior). Si tampoco así se pudo leer, se escribe como `{{ }}` y se
   informa; no se rellena de memoria.
 - No hay garantía de resultado.
-

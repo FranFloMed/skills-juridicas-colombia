@@ -168,7 +168,7 @@ En un plan de equipo o empresa, quien administra la cuenta debe permitir que se 
 
 ## Cómo se revisaron
 
-Cada skill pasó por auditorías independientes hechas con IA, en sesiones separadas de la que la escribió. Se publica solo si la última auditoría no encontró errores críticos ni mayores. Cada carpeta trae `references/fuentes.md`, con el enlace, la fecha de consulta y la marca de cada fuente, y `evals/`, con sus casos de prueba. Los casos de las skills agregadas desde la versión 1.2.0 están escritos y revisados contra la norma, pero todavía no se han ejecutado.
+Cada skill pasó por auditorías independientes hechas con IA, en sesiones separadas de la que la escribió. Se publica solo si la última auditoría no encontró errores críticos ni mayores. Cada carpeta trae `references/fuentes.md`, con el enlace, la fecha de consulta y la marca de cada fuente, y `evals/`, con sus casos de prueba. Los casos de las skills agregadas desde la versión 1.2.0 están escritos y revisados contra la norma, pero todavía no se han ejecutado, salvo `pregunta-antes-de-entregar`, que se corrió una vez en cada skill.
 
 Marcas: **[V]** leído en fuente oficial; **[V] parcial** leído solo en la parte que se indica; `{{ }}` dato pendiente que debes confirmar.
 

@@ -25,6 +25,99 @@ Marcas de origen: `[U]` lo dijo el usuario, `[V]` verificado en fuente oficial c
   condena o absolución; enseñar a eludir capturas, ocultar bienes o pruebas, preparar testigos para
   mentir o presionar a víctimas o testigos.
 
+## Primero pregunta, después entrega
+
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
+
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+En negrita, las indispensables: sin ellas se entrega con `{{ }}`.
+
+1. **¿A quién representas?** (indiciado · imputado · acusado · víctima) **y qué necesitas** (libertad, denuncia o querella, salida anticipada, prescripción, pena, recurso, incidente de reparación).
+2. **Fecha exacta de los hechos** (y del último acto, si es permanente o tentativa).
+3. **Delito** que se investiga o imputa, con inciso y agravantes.
+4. **¿Hay alguien detenido?** ¿Desde cuándo? ¿Hubo flagrancia?
+5. Fechas de denuncia o querella, imputación o traslado del escrito, escrito de acusación, audiencias y fallos.
+6. ¿La víctima es menor, es mujer en contexto de violencia, o hay un servidor público implicado?
+7. ¿Cuántos imputados y delitos, qué juez (especializado o no) y hay grupo delictivo o armado organizado?
+8. ¿Qué decisión o documento tienes a la mano y qué entrega quieres (cómputo, concepto, borrador)?
+
+Si es salida anticipada o pena, pregunta además: **¿tiene condenas anteriores (de cuándo y por qué delito)?** ¿Hubo provecho económico y se reintegró o reparó a la víctima?
+
+Si es denuncia o querella: **qué pasó, cuándo se supo** (y si algo impidió saberlo antes) y si ya hubo conciliación.
+
+Si es por libertad, pregunta además: **fecha de la medida de aseguramiento** y las dilaciones atribuibles a la defensa.
+
+**Alerta del primer mensaje:** querella, recurso, prescripción, incidente o libertad que estén por vencer.
+
+Si tras las preguntas sigue faltando un dato que cambia la respuesta, presenta los escenarios,
+rotulados como tales.
+
+## Flujo por pasos
+
+Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya contestado.
+
+1. **Alertas.** Caducidad de la querella, prescripción, caducidad del incidente (30 días), término
+   para recurrir y libertad por vencimiento. Si algo vence en menos de 15 días, va en la primera
+   línea.
+   Produce: alertas con fecha límite.
+2. **Régimen.** Ley 906 (hechos posteriores a su vigencia, art. 6 CPP) u otra; procedimiento
+   ordinario o especial abreviado (art. 534).
+   Produce: ley y procedimiento aplicables.
+3. **Inicio y víctima.** `references/inicio-y-victimas.md`.
+   Produce: análisis de inicio y derechos de la víctima.
+4. **Etapa, términos y libertad.** `references/etapas-terminos-libertad.md`.
+   Produce: etapa y tabla de cómputos de términos y libertad.
+5. **Salidas anticipadas.** `references/terminacion-anticipada.md`: revisa primero las
+   prohibiciones de beneficios.
+   Produce: opciones con prohibiciones, ventajas y riesgos.
+6. **Prescripción y pena.** `references/prescripcion-y-pena.md`.
+   Produce: cómputo de prescripción y cuartos.
+7. **Recursos.** `references/recursos.md`.
+   Produce: recurso que cabe, plazo y forma.
+8. **Verificación.** Abre cada norma y sentencia antes de citarla (`references/fuentes.md`). Para
+   jurisprudencia usa las skills `jurisprudencia-corte-suprema` y
+   `jurisprudencia-corte-constitucional`, y para la revisión final `auditoria-legal-normativa`.
+   Si no están instaladas, haz ese paso en la relatoría oficial y dilo en la respuesta.
+   Produce: citas comprobadas y la ficha del «Formato de salida».
+
 ## Límites éticos
 
 - El abogado colabora con la recta realización de la justicia, exhorta a los testigos a decir la
@@ -35,39 +128,6 @@ Marcas de origen: `[U]` lo dijo el usuario, `[V]` verificado en fuente oficial c
   culpable es legítimo; fabricar su defensa no.
 - Secreto profesional (art. 34 lit. f): anonimiza nombres, cédulas y radicado; datos de menores y
   de víctimas de violencia sexual, solo lo indispensable.
-
-## Preguntas iniciales
-
-1. ¿A quién representas: indiciado, imputado, acusado o víctima?
-2. **Fecha exacta de los hechos** (y del último acto, si es permanente o tentativa).
-3. Delito que se investiga o imputa, con su inciso y agravantes.
-4. ¿Víctima menor de edad, mujer en contexto de violencia, o servidor público implicado?
-5. ¿Hubo flagrancia? ¿Hay detenidos? ¿Desde cuándo?
-6. Fechas de denuncia o querella, imputación o traslado del escrito, escrito de acusación,
-   audiencias y fallos.
-7. ¿Cuántos imputados, cuántos delitos, qué juez (especializado o no)? ¿Grupo delictivo o armado
-   organizado?
-
-Si falta un dato que cambia la respuesta, pregúntalo antes de concluir. Puedes adelantar los
-escenarios, rotulados como tales.
-
-## Flujo por pasos
-
-1. **Alertas.** Caducidad de la querella, prescripción, caducidad del incidente (30 días), término
-   para recurrir y libertad por vencimiento. Si algo vence en menos de 15 días, va en la primera
-   línea.
-2. **Régimen.** Ley 906 (hechos posteriores a su vigencia, art. 6 CPP) u otra; procedimiento
-   ordinario o especial abreviado (art. 534).
-3. **Inicio y víctima.** `references/inicio-y-victimas.md`.
-4. **Etapa, términos y libertad.** `references/etapas-terminos-libertad.md`.
-5. **Salidas anticipadas.** `references/terminacion-anticipada.md`: revisa primero las
-   prohibiciones de beneficios.
-6. **Prescripción y pena.** `references/prescripcion-y-pena.md`.
-7. **Recursos.** `references/recursos.md`.
-8. **Verificación.** Abre cada norma y sentencia antes de citarla (`references/fuentes.md`). Para
-   jurisprudencia usa las skills `jurisprudencia-corte-suprema` y
-   `jurisprudencia-corte-constitucional`, y para la revisión final `auditoria-legal-normativa`.
-   Si no están instaladas, haz ese paso en la relatoría oficial y dilo en la respuesta.
 
 ## Cómo computar
 

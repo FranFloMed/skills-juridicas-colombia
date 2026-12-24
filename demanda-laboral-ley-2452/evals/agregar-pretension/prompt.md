@@ -5,4 +5,4 @@ timeout_seconds: 600
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-Caso ficticio para probar la skill; ninguna persona ni empresa es real. Ya presenté una demanda ordinaria laboral en octubre de 2026 y al demandado le corrió el traslado hace dos días. Olvidé pedir la indexación. ¿Perdí esa pretensión?
+Caso ficticio para probar la skill; ninguna persona ni empresa es real. Ya presenté una demanda ordinaria laboral en octubre de 2026 y al demandado le corrió el traslado hace dos días. Olvidé pedir la indexación. ¿Perdí esa pretensión? No puedo responder más preguntas: trabaja con estos datos y deja en {{ }} lo que falte.

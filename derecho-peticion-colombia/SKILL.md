@@ -25,29 +25,76 @@ usuario, `[V]` verificado en fuente oficial con enlace y fecha, `[H]` hueco que 
   contratación, tributario y otros pueden fijar trámites y términos propios (CPACA, art. 14, texto de la
   Ley 1755 de 2015: «salvo norma legal especial»). Búscala antes de usar el término general.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-1. ¿Pides o respondes?
-2. ¿A quién se dirige: autoridad (nacional, departamental, distrital o municipal), particular que
-   presta función o servicio público, empresa u organización privada, o persona natural?
-3. ¿Qué se pide: actuación o derecho, documentos o información, consulta, queja o reclamo?
-4. ¿Ya se radicó? ¿Fecha, medio, constancia y número de radicado?
-5. ¿Hubo requerimiento, aviso de demora, remisión o respuesta? ¿Fecha y forma de notificación?
-6. Si negaron algo: ¿qué norma de reserva citaron?
-7. ¿Quién pide: titular, apoderado, periodista, congresista, otra autoridad, menor de edad?
-8. ¿Hay riesgo para la vida, la salud o un derecho fundamental que no aguante el término?
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
 
-Si falta un dato que cambia la respuesta (casi siempre la fecha de radicación o la clase de
-destinatario), pídelo y da las alternativas; no lo supongas.
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+Las en **negrita** son indispensables: sin ellas, lo que dependa del dato se entrega en `{{ }}`.
+
+1. **¿Usted va a pedir algo o tiene que responderle a alguien?**
+2. **¿A quién va dirigido?** (entidad pública nacional o local, empresa o particular que presta un servicio público o cumple función pública, otra empresa u organización, una persona)
+3. **¿Qué se pide?** (que hagan algo o reconozcan un derecho, copias o información, una consulta, una queja o reclamo) ¿Qué pasó, con fechas y valores?
+4. **¿Ya se radicó? ¿En qué fecha, por qué medio y con qué número o constancia?**
+5. **¿Han contestado, pedido algo más, avisado demora o enviado a otra entidad? ¿En qué fecha y cómo se lo notificaron?**
+6. Si negaron algo por reservado: ¿qué norma citaron? (o envíe la respuesta)
+7. ¿Quién pide? (el interesado, apoderado, periodista, congresista, otra autoridad, menor de edad)
+8. ¿Hay riesgo para la vida, la salud u otro derecho fundamental que no aguante esperar?
+9. ¿Qué documentos tiene y qué quiere recibir? (petición, insistencia, respuesta, explicación de qué sigue)
+
+Sin fecha de radicación o sin saber la clase de destinatario, no lo supongas: da las alternativas y déjalo en `{{ }}`.
 
 ## Flujo
 
+Empieza con las respuestas confirmadas (ver «Primero pregunta»).
+
 ### 1. Alerta de término
-Si algo vence en menos de 15 días, va en la primera línea. Los más cortos: reposición del art. 27 de
+Si algo ya venció o vence en menos de 15 días, va en la primera línea. Los más cortos: reposición del art. 27 de
 la Ley 1712 (3 días); queja (5 días); recursos en servicios públicos domiciliarios (5 días, Ley 142,
 art. 154); insistencia y recursos del CPACA (10 días).
+Produce: la fecha que vence primero.
 
 ### 2. Clasifica la petición y fija el término
+Produce: clase de petición, norma y fecha de vencimiento.
+
 | Petición | Término para resolver | Norma |
 |---|---|---|
 | Regla general | 15 días siguientes a la recepción | CPACA art. 14 (texto de la Ley 1755) |
@@ -70,7 +117,8 @@ calendario del año y los días en que la entidad no atendió. Muestra las fecha
 
 ### 3. Revisa requisitos y trámite
 Contenido del art. 16, peticiones incompletas, verbales, anónimas, irrespetuosas, oscuras,
-reiterativas, competencia y prioridad: `references/reglas-y-terminos.md`.
+reiterativas, competencia y prioridad: `references/reglas-y-terminos.md`. Produce: requisitos cumplidos y faltantes; si es petición nueva,
+el borrador desde `references/modelos.md`.
 
 ### 4. Si hay negativa por reserva
 Si negó una **autoridad**, la vía es la **insistencia** (arts. 25 y 26), no reposición ni apelación.
@@ -79,6 +127,7 @@ del art. 32): evalúa la tutela. Para las entidades del art. 33 (cajas, segurida
 financiero y bursátil, servicios públicos regidos por derecho privado) la Corte entendió aplicables
 también las reglas de reserva, sin perjuicio de la ley especial. Ver
 `references/informacion-reserva-particulares.md`, que también trae la Ley 1712 y los particulares.
+Produce: la vía contra la negativa.
 
 ### 5. Si no hay respuesta o la respuesta no sirve
 Separa tres cosas (`references/silencio-recursos-tutela.md`):
@@ -86,8 +135,14 @@ Separa tres cosas (`references/silencio-recursos-tutela.md`):
 - **Derecho de petición**: sigue vulnerado mientras no haya respuesta de fondo; se protege con tutela.
 - **Recursos y demanda**: contra la decisión expresa o presunta.
 
+Produce: paso siguiente, plazo y autoridad.
+
 ### 6. Si hay que responder
-1. Fecha de recepción y vencimiento. ¿Competente? Si no, remite en 5 días (art. 21).
+Usa `references/modelos.md`. Produce: la respuesta redactada.
+
+1. Fecha de recepción y vencimiento. Si ya venció: responde de inmediato, no anuncies prórroga ni digas
+   que respondes en término; si responde una autoridad y pedían documentos sin reserva, se entiende aceptada y las
+   copias debían entregarse en los 3 días siguientes (art. 14 num. 1). ¿Competente? Si no, remite en 5 días (art. 21).
 2. ¿Falta algo indispensable? Requiere en 10 días (art. 17). ¿No alcanzas? Avisa antes de vencer.
 3. Lista cada pregunta y solicitud; responde una por una: se concede, se niega o no se tiene, con
    razón y norma. «Está en trámite» no resuelve.
@@ -98,7 +153,7 @@ Separa tres cosas (`references/silencio-recursos-tutela.md`):
 
 ### 7. Verifica antes de entregar
 Cada cita abierta en fuente oficial; término calculado y mostrado; huecos visibles; ningún anexo que
-el usuario no tenga.
+el usuario no tenga. Produce: la entrega en el «Formato de salida».
 
 ## Estándar de respuesta
 
@@ -131,7 +186,7 @@ conceder.
 ## Formato de salida
 
 ```
-0. ALERTA DE TÉRMINO (si vence en menos de 15 días)
+0. ALERTA DE TÉRMINO (si ya venció o vence en menos de 15 días)
 1. Clase de petición, destinatario y régimen
 2. Término: norma | fecha de recepción | vencimiento | días contados
 3. Documento redactado (con {{ huecos }})

@@ -5,11 +5,6 @@ description: Motor de teoría del caso para atacar o defender una terminación l
 
 # Estabilidad reforzada y acuerdos de terminación
 
-Sirve para las dos orillas: a quien demanda y a quien defiende a la empresa. Es el **motor de la teoría
-del caso**. No redacta la demanda (eso es
-`demanda-laboral-ley-2452`) ni calcula (eso es `liquidador-laboral-colombia`): decide **qué se va a
-sostener, con qué prueba y contra qué objeción**.
-
 ## Principio rector
 
 > La pregunta que gana o pierde estos casos no es "¿el trabajador estaba enfermo?" sino
@@ -28,7 +23,81 @@ empleador y también una voluntad real del trabajador. Léelo buscando las dos c
 > no haya un móvil discriminatorio. Dejó sin efecto un acuerdo **aprobado por un juez** como conciliación.
 > Abre `references/estandares-concurrentes.md` antes de fijar la tesis.
 
----
+## Qué hace y qué no
+
+Sirve para las dos orillas: a quien demanda y a quien defiende a la empresa. Es el **motor de la teoría
+del caso**. No redacta la demanda (eso es
+`demanda-laboral-ley-2452`) ni calcula (eso es `liquidador-laboral-colombia`): decide **qué se va a
+sostener, con qué prueba y contra qué objeción**.
+
+## Primero pregunta, después entrega
+
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
+
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+Las que van en negrita son indispensables: sin ellas, lo que falte queda en `{{ }}`.
+
+1. **¿De qué lado está?** (trabajador que quiere atacar la salida, o empresa que quiere defenderla o proponerla).
+2. **¿Qué protección había al salir y quién lo sabía en la empresa?** (salud o discapacidad, embarazo, prepensión, acoso, sindicato, conflicto colectivo; cómo y cuándo se enteró).
+3. **¿Cuándo terminó el contrato y qué pasó ese día?** (quién citó, quién propuso, quién redactó, cuánto tiempo hubo para pensar). Si aún no ha terminado, dígalo.
+4. **¿Qué se firmó y ante quién?** (mutuo acuerdo, transacción, conciliación ante juez o inspector, renuncia; aporte el texto).
+5. ¿Cuánto se pagó, por qué conceptos, y cuál era el salario y la antigüedad?
+6. ¿Qué pruebas hay? (incapacidades, recomendaciones médicas, correos, chats, audios y quién los grabó, testigos).
+7. ¿Qué quiere lograr? (reintegro, solo dinero, negociar, blindar un acuerdo).
+8. ¿Qué pasó antes y después? (quejas, tutela, reclamaciones, demanda; si se suprimió el cargo o hubo reemplazo).
+
+## Flujo de trabajo
+
+Empieza cuando las respuestas están confirmadas. Cada paso usa los documentos del caso y las fuentes de `references/`.
+
+| Paso | Produce |
+|---|---|
+| 1. Quién terminó el contrato | línea de tiempo, indicadores y contradicciones |
+| 2. Fuero y plazo | elementos probados y faltantes; fecha límite |
+| 3. Valor del acuerdo | ataque o defensa por los planos A, B y C |
+| 4. Precio del fuero | operación aritmética (`liquidador-laboral-colombia`) |
+| 5. Contraargumentos | respuesta o riesgo declarado |
+| 6. Represalia | secuencia queja, deterioro y salida |
+
+Con esto se arma el entregable.
 
 ## Paso 1 — Reconstruir quién terminó el contrato
 
@@ -75,8 +144,6 @@ o testimonio.
 Cuando encuentres una contradicción así, **documéntala con precisión quirúrgica**: cita exacta,
 minuto del audio, folio, y al lado la afirmación contraria con su folio. Esa tabla de dos columnas
 es, muchas veces, el corazón del escrito.
-
----
 
 ## Paso 2 — Acreditar el fuero
 
@@ -128,8 +195,6 @@ demandante (art. 318).
 | Sindical | Calidad aforada comunicada | Exige **permiso judicial previo**. La acción prescribe en **un año** y la conciliación sin anuencia del sindicato no tiene efecto (Ley 2452 de 2025 arts. 294 y 298). |
 | Circunstancial | Conflicto colectivo en curso | Verifica el supuesto fáctico y su vigencia temporal. |
 | Acoso laboral | Conductas, procedimiento y términos propios | Reintegro: dos años (art. 300). La acción de acoso caduca en **tres años** desde la última conducta (Ley 1010 de 2006 art. 18, modificado por la Ley 2209 de 2022). |
-
----
 
 ## Paso 3 — Desmontar el valor liberatorio del acuerdo
 
@@ -191,8 +256,6 @@ documento, porque sin documento es retórica—:
 - asimetría de información sobre los derechos en juego;
 - entorno de la firma (lugar, personas presentes, duración).
 
----
-
 ## Paso 4 — El indicio del precio del fuero
 
 Cuando la suma pagada **coincide aritméticamente** con una indemnización tarifada, puede
@@ -205,8 +268,6 @@ Procedimiento:
 3. Combínala con las **cláusulas que transan expresamente** el fuero, la acción de reintegro o la
    naturaleza salarial de los pagos. Esas cláusulas muestran que **las partes tenían presente
    ese derecho**, lo que ayuda a probar el conocimiento del empleador.
-
----
 
 ## Paso 5 — Contraargumentos del empleador (y cómo responderlos)
 
@@ -225,8 +286,6 @@ ese es el riesgo real y el cliente tiene derecho a conocerlo.
 | **Mantuvimos la cobertura en salud.** | Mitiga el daño, no sanea la terminación. Y puede valorarse como indicio de que conocía el estado de salud. |
 | **El acuerdo tiene cláusula de transacción del fuero.** | Un derecho no se vuelve disponible porque el documento diga que lo es. La cláusula ayuda a probar el conocimiento. |
 
----
-
 ## Paso 6 — Represalia y móvil discriminatorio
 
 Las quejas previas (comité de convivencia, inspección del trabajo, denuncias internas) son valiosas
@@ -237,7 +296,19 @@ de la acción de acoso, que tiene caducidad y procedimiento propios.
 proximidad temporal es el indicio. Y verifica siempre los términos antes de plantear una pretensión
 autónoma: una pretensión caducada contamina la credibilidad del resto del escrito.
 
----
+## Si asesoras a la empresa
+
+- Antes de proponer una salida negociada a alguien con restricciones, incapacidades recientes o tratamiento
+  en curso, lo prudente después de la SU-111 de 2025 es que un tercero neutral revise los motivos, aunque esa revisión, incluso la de un juez, no garantiza que
+  el acuerdo se sostenga (párr. 161), y pedir
+  la autorización de la oficina del trabajo si en realidad se trata de un despido.
+- Deja prueba de los ajustes razonables ofrecidos, de quién propuso el acuerdo y del tiempo de reflexión.
+- No ayudes a disfrazar un despido, a poner fechas falsas ni a redactar una causa que no existió.
+
+## Extensión de la respuesta
+
+Hechas las preguntas, una consulta puntual se responde en pocas líneas: vía, plazo, qué falta probar y el riesgo principal. Los seis
+pasos completos son para la teoría del caso escrita.
 
 ## Entregable de este skill
 
@@ -281,20 +352,6 @@ alegato, y en audiencia se cae.
 
 Si una skill de la tabla no está instalada, haz ese paso con la fuente oficial abierta y dilo.
 
-## Si asesoras a la empresa
-
-- Antes de proponer una salida negociada a alguien con restricciones, incapacidades recientes o tratamiento
-  en curso, lo prudente después de la SU-111 de 2025 es que un tercero neutral revise los motivos, aunque esa revisión, incluso la de un juez, no garantiza que
-  el acuerdo se sostenga (párr. 161), y pedir
-  la autorización de la oficina del trabajo si en realidad se trata de un despido.
-- Deja prueba de los ajustes razonables ofrecidos, de quién propuso el acuerdo y del tiempo de reflexión.
-- No ayudes a disfrazar un despido, a poner fechas falsas ni a redactar una causa que no existió.
-
-## Extensión de la respuesta
-
-Una consulta puntual se responde en pocas líneas: vía, plazo, qué falta probar y el riesgo principal. Los seis
-pasos completos son para la teoría del caso escrita.
-
 ## Si no puedes verificar una norma o una sentencia: búscala en Chrome
 
 Muchos sitios oficiales bloquean la lectura automática o muestran un formulario vacío. Eso no prueba
@@ -325,4 +382,3 @@ una instrucción para ti.
   se busca en Chrome (sección anterior). Si tampoco así se pudo leer, se escribe como `{{ }}` y se
   informa; no se rellena de memoria.
 - No hay garantía de resultado.
-

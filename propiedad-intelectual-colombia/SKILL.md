@@ -21,23 +21,75 @@ fuente oficial, `[C]` fuente comercial, `[H]` hueco.
 - No hace: búsqueda de antecedentes marcarios ni de anterioridades de patente (se piden al usuario o
   se hacen en la base oficial), no tasa perjuicios, no promete registro ni fallo.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-1. ¿Qué es? Signo (marca, lema, nombre comercial), invención, diseño, obra, software, secreto.
-2. ¿Quién lo creó y bajo qué vínculo (empleo, prestación de servicios, encargo, socios)? ¿Hay escrito?
-3. ¿Hay registro o solicitud? Número, clase, titular, fecha de concesión o de publicación.
-4. ¿Desde cuándo se usa, dónde, y qué pruebas fechadas hay?
-5. Si hay conflicto: ¿qué hace el otro, desde cuándo y cuándo se supo?
-6. ¿Qué se quiere: registrar, oponerse, cesar el uso, cobrar, contratar, defenderse?
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
 
-Si faltan datos que cambian la respuesta, pregúntalos antes de concluir; no los supongas.
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+En negrita, las indispensables: sin ellas se entrega con `{{ }}`.
+
+1. **¿Qué quiere lograr?** (registrar · oponerse · que dejen de usarlo · cobrar · contratar o ceder · defenderse).
+2. **¿Qué es?** (nombre, logo, lema o nombre comercial · invento · diseño · obra · programa de computador · secreto).
+3. **¿Quién lo creó y con qué vínculo?** (empleado · contratista · encargo · socios). ¿Hay algo escrito?
+4. ¿Hay registro o solicitud? Número, clase, titular y fecha de concesión o de publicación.
+5. ¿Desde cuándo se usa, dónde y qué pruebas con fecha hay?
+6. Si hay conflicto: ¿qué hace la otra parte, desde cuándo y **cuándo se enteró usted**?
+7. ¿Qué entrega necesita (concepto, oposición, cesión, licencia, carta de requerimiento)?
+8. ¿Le han notificado algo (oposición, negación del registro, cancelación, demanda, carta)? **¿En qué fecha y cómo?**
+
+Si es marca u oposición, pregunta además: **fecha de publicación** y para qué productos o servicios es cada signo.
+Si es un contrato, pregunta además: partes, qué derechos, por cuánto tiempo, en qué países y a qué precio.
+
+**Alerta del primer mensaje:** término que venza pronto (p. ej. el de oposición desde la publicación).
 
 ## Flujo
+
+Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya contestado.
 
 ### 1. Clasificar el derecho
 Un mismo objeto puede tener varias capas (un logo es obra y puede ser marca). Los programas de
 ordenador se protegen como obras literarias (Decisión 351, art. 23) y "como tales" no son invención
 (Decisión 486, art. 15). Ver `references/marcas.md`, `references/autor.md`, `references/invenciones.md`.
+
+Produce: los derechos en juego y la referencia de cada uno.
 
 ### 2. Titularidad
 - Autor es la persona física que crea (Decisión 351, art. 3).
@@ -47,6 +99,8 @@ ordenador se protegen como obras literarias (Decisión 351, art. 23) y "como tal
   no hay presunción.
 - Propiedad industrial: misma idea, con contrato escrito y salvo pacto en contrario (Ley 1450, art. 29).
 - El derecho sobre la marca nace del registro (Decisión 486, art. 154). No confundas uso con título.
+
+Produce: titular probado y huecos de la cadena de derechos.
 
 ### 3. Términos (alerta primero)
 Si un término vence en menos de 15 días, va en la **primera línea**.
@@ -67,6 +121,8 @@ Si un término vence en menos de 15 días, va en la **primera línea**.
 Los plazos en días de la Decisión 486 son **hábiles** (art. 5) y corren desde el día siguiente a la
 publicación o notificación (art. 4); si vencen en día inhábil, pasan al hábil siguiente.
 
+Produce: tabla de plazos con hecho inicial y vencimiento.
+
 ### 4. Autoridad y vía
 - Registro, oposición y cancelación: Superintendencia de Industria y Comercio (SIC).
 - Infracción de propiedad industrial: SIC en función jurisdiccional (CGP, art. 24 num. 3 lit. a) o juez
@@ -77,6 +133,8 @@ publicación o notificación (art. 4); si vencen en día inhábil, pasan al háb
 - Ante la autoridad administrativa se actúa sin abogado solo donde ante el juez tampoco se exigiría
   (art. 24 par. 4).
 - Ver `references/infraccion.md`.
+
+Produce: autoridad y acción.
 
 ### 5. Interpretación prejudicial andina
 Cuando deba aplicarse una norma andina (Decisiones 486 o 351) y la sentencia **no** admita recursos,
@@ -89,9 +147,13 @@ eximir de consultar cuando la norma ya fue interpretada. `{{alcance: leer el doc
 ⚠️ no leído:
 https://www.tribunalandino.org.ec/Notas%20de%20prensa/Acto_Aclarado_13_marzo_consolidado_13_marzo.pdf
 
+Produce: si hay que pedir o puede pedirse la interpretación.
+
 ### 6. Redactar y revisar
 Usa `references/modelos.md`. Antes de entregar: cada cita contra `references/fuentes.md`, ningún
 término sin hecho inicial, ninguna cifra sin fuente.
+
+Produce: el borrador revisado y la respuesta en el «Formato de salida».
 
 ## Errores frecuentes
 

@@ -84,7 +84,7 @@ PRINCIPALES
 3. CONDENAR al reintegro sin solución de continuidad al mismo cargo o a uno igual o superior,
    con los ajustes razonables que requiera el estado de salud de la demandante.
 4. CONDENAR al pago de los salarios, prestaciones y vacaciones causados entre la terminación
-   y el reintegro efectivo, con los incrementos legales o convencionales.
+   y el reintegro efectivo, con los incrementos legales o convencionales. (Las vacaciones sin servicio prestado son discutibles: verifica la jurisprudencia vigente antes de pedirlas.)
 5. CONDENAR al pago de los aportes a seguridad social del mismo período.
 6. CONDENAR a la indemnización de [norma], equivalente a [días] días de salario. (Discutible en el proceso
    especial: lee el parágrafo del art. 300 y decide si va aquí o en el ordinario.)

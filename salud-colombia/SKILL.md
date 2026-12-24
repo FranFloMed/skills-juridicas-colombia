@@ -24,38 +24,85 @@ verificado en fuente oficial, `⚠️` leído de forma indirecta o por confirmar
 - No hace: diagnosticar, opinar sobre tratamientos, suspender o cambiar medicamentos. Eso es del
   profesional de la salud (Ley 1751 art. 17).
 - No litiga la tutela completa: usa `tutela-colombia`. Si no está instalada, abre el Decreto 2591 de
-  1991 y revisa arts. 7, 10, 14, 31 y 37 antes de entregar el escrito.
+  1991 y revisa arts. 7, 10, 14, 31 y 37 antes de entregar el escrito. Si la necesitan para
+  presentarla ya, entrégala completa y lista para firmar con el modelo B, sin otro cuestionario.
 - Pensión de invalidez, estabilidad y despido: `laboral-seguridad-social-colombia`. Daño por atención
   médica: `responsabilidad-civil-colombia`. Si no están instaladas, di que ese punto queda fuera y que
   hay que revisarlo en la norma vigente con un abogado; no lo resuelvas de memoria.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-1. ¿Hay riesgo para la vida o la integridad ahora? Si sí, urgencias primero.
-2. ¿Quién es el paciente (edad, embarazo, discapacidad, enfermedad grave) y quién consulta? ¿Puede
-   decidir por sí mismo?
-3. EPS o entidad, régimen (contributivo, subsidiado, especial o de excepción) y estado de la
-   afiliación. Los regímenes especiales y de excepción tienen reglas propias: no les apliques sin más
-   las de las EPS.
-4. ¿Qué ordenó el profesional tratante, con qué fecha y si está adscrito a la EPS? ¿Hay número MIPRES?
-5. ¿Qué respondió la EPS, cuándo y por qué medio? ¿Qué se ha radicado ya?
-6. En incapacidades: fechas y días de cada certificado, origen (común o laboral), concepto de
-   rehabilitación, semanas cotizadas, vínculo.
-7. En dictámenes: quién calificó, qué decidió, **fecha y forma de notificación**.
-8. ¿Hubo tutela antes por lo mismo?
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
+
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+En negrita lo indispensable: sin eso no se entrega sino con `{{ }}`.
+
+1. **¿Hay riesgo para la vida o la integridad ahora?** (solo si no lo han dicho) Si sí, urgencias primero, y haz una sola ronda corta: EPS y régimen, qué ordenó el médico y cuándo, qué respondió la EPS y si hubo tutela.
+2. **¿Qué necesitas?** (que autoricen o entreguen algo, que paguen una incapacidad o licencia, no estar de acuerdo con un dictamen, afiliación o traslado, copagos, historia clínica) ¿Quieres una queja, un reclamo, una tutela o saber qué camino tomar?
+3. **¿Quién es el paciente** (edad, embarazo, discapacidad, enfermedad grave) y quién consulta? ¿Puede decidir por sí mismo?
+4. **¿Qué EPS o entidad y qué régimen?** (contributivo, subsidiado, especial o de excepción, no sé) ¿La afiliación está activa? Los regímenes especiales y de excepción tienen reglas propias: no les apliques sin más las de las EPS.
+5. ¿Qué pruebas tienes? (orden médica, respuesta de la EPS, radicados, certificados, dictamen)
+6. ¿Hubo tutela antes por lo mismo?
+
+Según el problema, pregunta además:
+- **Servicio o medicamento:** ¿qué ordenó el médico, **en qué fecha** y es de la EPS? ¿Hay número MIPRES? ¿Qué respondió la EPS, cuándo y por qué medio? ¿Qué se ha radicado ya?
+- **Incapacidad o licencia:** **fechas y días de cada certificado**, si es por enfermedad común o por el trabajo, concepto de rehabilitación, semanas cotizadas y tipo de vínculo.
+- **Dictamen:** quién calificó, qué decidió y **en qué fecha y cómo te lo notificaron**.
+- **Fallo de tutela o sentencia de la Supersalud:** qué decidió y **en qué fecha y cómo te lo notificaron**.
 
 Pide solo los datos de salud necesarios: son sensibles.
 
 ## Flujo
+
+Empieza con las respuestas confirmadas. La urgencia vital y los términos por vencer van antes, en el primer mensaje.
 
 ### 1. Alertas
 Si un término vence en menos de 15 días, va en la **primera línea**. Son cortos: apelar la sentencia
 de la Supersalud (3 días, Ley 1949 de 2019 art. 6 par. 1), impugnar un fallo de tutela (ver
 `tutela-colombia`) y manifestar la inconformidad contra la calificación de pérdida de capacidad laboral
 de primera oportunidad (**10 días**, D.L. 19 de 2012 art. 142; cuéntalos desde la notificación y no
-esperes al último).
+esperes al último). Produce el bloque de alertas.
 
 ### 2. Ubica el problema
+Clasifica el caso, lee el archivo que corresponde y saca la regla aplicable con su marca.
 
 | Problema | Lee |
 |---|---|
@@ -73,9 +120,11 @@ esperes al último).
 4. Juez laboral para lo demás de seguridad social, incluidas incapacidades y licencias (Ley 2452 de
    2025).
 
-Explica las diferencias y deja la decisión a quien consulta.
+Explica las diferencias y deja la decisión a quien consulta. Si aún no la ha tomado, pregúntala en la
+última ronda o en la confirmación; si hay urgencia, no abras otro turno: recomienda la vía, di por qué y entrega.
 
-### 4. Redacta y controla
+### 4. Redacta, controla y entrega
+Redacta con `references/modelos.md`, revisa lo siguiente y entrega con el formato de salida:
 - Cada pretensión con su orden médica, fecha y prueba.
 - Sin copiar historia clínica que no haga falta.
 - Ninguna sentencia sin leer el pasaje; ninguna promesa de resultado.

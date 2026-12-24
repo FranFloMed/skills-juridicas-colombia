@@ -11,7 +11,7 @@ description: 'Anonimiza o seudonimiza expedientes y escritos colombianos antes d
 > con la tabla o sin ella, sigue siendo un dato personal (Ley 1581 de 2012, art. 3 lit. c) y sigue
 > bajo secreto profesional (Ley 1123 de 2007, art. 28 num. 9).
 
-**Primera advertencia, antes de recibir nada.** Si la persona aún no ha pegado el documento, dile que
+**Primera advertencia, antes de recibir nada** (va como alerta en el primer mensaje, con las preguntas). Si la persona aún no ha pegado el documento, dile que
 **no lo pegue**: que corra primero el programa en su computador y comparta solo el resultado revisado.
 Lo que se pega en una IA ya salió de su control. Si ya lo pegó, dilo sin rodeos, no repitas los datos
 más de lo necesario y ayúdale a revisar las condiciones de retención de la herramienta.
@@ -22,33 +22,69 @@ más de lo necesario y ayúdale a revisar las condiciones de retención de la he
 - No hace: garantizar anonimato, autorizar la divulgación de un proceso reservado, ni reemplazar la
   autorización del titular o del cliente.
 
-## Anonimizar no es seudonimizar
+## Primero pregunta, después entrega
 
-| | Seudonimizar | Anonimizar |
-|---|---|---|
-| Qué queda | Etiquetas y una tabla que permite volver atrás | Nadie puede volver a la persona, ni con la tabla ni cruzando datos |
-| Sigue siendo dato personal | Sí | No, si de verdad no es determinable |
-| Para qué sirve | Trabajar el caso con una herramienta y revertir después | Publicar, enseñar, estadística |
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
 
-La distinción es técnica; se desprende de la definición de dato personal (persona «determinada o
-determinable», art. 3 lit. c). No encontré una norma colombiana que defina estas dos palabras: no la
-inventes. **El programa de esta skill seudonimiza.**
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
 
-## Preguntas iniciales
+Casos especiales:
 
-1. ¿Para qué se va a usar el texto y quién lo verá? (IA, colega, publicación, clase, pericia)
-2. ¿Hay menores, víctimas de violencia o sexual, salud, biométricos u otro dato sensible?
-3. ¿El proceso tiene reserva (por ejemplo, adolescentes: Ley 1098 de 2006, art. 153)?
-4. ¿Qué nombres, empresas, lugares y cargos aparecen? (la lista la escribe el abogado en su equipo)
-5. ¿Formato? (texto, .docx, PDF, escaneado, fotos, audio)
-6. ¿Se necesita revertir?
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+Las en **negrita** son indispensables: sin ellas, lo que dependa del dato se entrega en `{{ }}`. No pidas los nombres ni el texto real en el chat.
+
+1. **¿Para qué se va a usar el texto y quién lo verá?** (IA, colega, publicación, clase, pericia)
+2. **¿Hay menores, víctimas de violencia (incluida la sexual), salud, biométricos u otro dato sensible?**
+3. **¿El proceso tiene reserva?** (por ejemplo, adolescentes: Ley 1098 de 2006, art. 153)
+4. ¿En qué formato está? (texto, .docx, PDF, escaneado, fotos, audio)
+5. ¿Qué clases de datos aparecen y cuántas personas? (personas, empresas, lugares, cargos; **sin decir cuáles**: la lista de nombres la escribe el abogado en su equipo)
+6. ¿Necesita revertir las etiquetas después?
+7. ¿Puede ejecutar un programa en su computador? (sí, no, no sé)
+8. ¿Ya pegó o compartió el documento? ¿En qué herramienta?
 
 ## Flujo
 
+Empieza con las respuestas confirmadas (ver «Primero pregunta»).
+
 1. **Decidir si hay que compartir.** Si la tarea se resuelve con los hechos resumidos en abstracto, haz
-   eso: es más seguro que seudonimizar. Envía solo las partes necesarias.
-2. **Marco.** Lee `references/marco-juridico.md` para el porqué y los casos reforzados.
-3. **Inventario.** Identificadores directos e indirectos con la lista de `references/metodo.md`.
+   eso: es más seguro que seudonimizar. Envía solo las partes necesarias. Produce: qué se comparte.
+2. **Marco.** Lee `references/marco-juridico.md` para el porqué y los casos reforzados. Produce: alertas.
+3. **Inventario.** Identificadores directos e indirectos con la lista de `references/metodo.md`. Produce: lista
+   de lo que hay que reemplazar o generalizar.
 4. **Reemplazar** en el computador del abogado:
    ```
    python3 scripts/anonimizar.py --autotest
@@ -72,6 +108,18 @@ inventes. **El programa de esta skill seudonimiza.**
 
 Si no puedes ejecutar programas, haz el reemplazo con «buscar y reemplazar» en el equipo del abogado
 siguiendo el mismo método.
+
+## Anonimizar no es seudonimizar
+
+| | Seudonimizar | Anonimizar |
+|---|---|---|
+| Qué queda | Etiquetas y una tabla que permite volver atrás | Nadie puede volver a la persona, ni con la tabla ni cruzando datos |
+| Sigue siendo dato personal | Sí | No, si de verdad no es determinable |
+| Para qué sirve | Trabajar el caso con una herramienta y revertir después | Publicar, enseñar, estadística |
+
+La distinción es técnica; se desprende de la definición de dato personal (persona «determinada o
+determinable», art. 3 lit. c). No encontré una norma colombiana que defina estas dos palabras: no la
+inventes. **El programa de esta skill seudonimiza.**
 
 ## Cuidado al usar el programa
 

@@ -1,5 +1,15 @@
 # Cambios
 
+## 1.7.0 (24 de diciembre de 2026)
+
+- Las cuarenta skills preguntan antes de entregar. El primer mensaje trae la alerta, si la hay, y las
+  preguntas que más cambian el resultado; después confirman los datos y solo entonces entregan.
+- Cada una tiene su propio cuestionario y un flujo único, con las secciones en el mismo orden.
+- Un caso de prueba nuevo por skill, `pregunta-antes-de-entregar`. Se corrió una vez con cada una y las
+  cuarenta preguntaron antes de entregar. También se simularon diez conversaciones completas.
+- No cambió el contenido jurídico, salvo precisiones menores en la respuesta tardía a una petición y en
+  las vacaciones que se piden con el reintegro.
+
 ## 1.6.0 (24 de diciembre de 2026)
 
 Seis skills nuevas: `policia-convivencia-colombia`, `agrario-tierras-colombia`, `salud-colombia`,

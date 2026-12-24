@@ -26,25 +26,67 @@ Marcas: `[U]` lo dijo el usuario, `[V]` verificado en fuente oficial, `[H]` huec
   el término en fuente oficial, cítala, y si no se pudo leer déjala como `{{ }}`.
 - No sustituye la constancia secretarial ni los acuerdos de cierre del despacho.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-Pregunta solo lo que falte. Sin los tres primeros datos no hay fecha.
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
 
-1. ¿Cuál es el término (cantidad y unidad) y de qué norma sale?
-2. ¿Qué hecho lo inicia y en qué fecha? Si es una notificación: ¿de qué clase? En mensaje de datos,
-   fecha de envío y fecha del acuse o del acceso.
-3. ¿Ante quién corre: juzgado o tribunal (civil, laboral, contencioso, familia), juez de control de
-   garantías, juez penal de conocimiento, o una entidad en sede administrativa?
-4. ¿Hubo cierres, suspensiones, paro, interrupción del proceso, entrada al despacho o recursos
-   contra la providencia?
-5. ¿Hubo solicitud de conciliación? Fechas de solicitud y de acta o constancia.
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+Las que van en negrita son indispensables: sin los tres primeros datos no hay fecha.
+
+1. **¿De cuántos días, meses o años es el plazo, y de qué norma sale?** Si no lo sabes: ¿qué quieres presentar (recurso, contestación, demanda)?
+2. **¿Qué pasó que lo pone a correr y en qué fecha?** Si te notificaron: ¿cómo? (en persona, aviso, estado, en audiencia, correo). Si fue por correo o mensaje: fecha de envío y fecha del acuse o de cuando lo abriste.
+3. **¿Ante quién corre?** (juzgado o tribunal civil, laboral, contencioso o de familia · juez de control de garantías · juez penal · una entidad pública, no un juzgado)
+4. ¿Hubo cierres del despacho, paro, suspensión, interrupción, entrada al despacho o algún recurso contra la decisión?
+5. ¿Pediste conciliación? Fechas de la solicitud y del acta o constancia.
+6. ¿Puedes adjuntar la providencia, el correo o la constancia de notificación?
+7. ¿En qué ciudad y a qué hora cierra el despacho o la entidad donde vas a radicar?
 
 ## Flujo
 
+Empieza donde acaban las respuestas confirmadas.
+
 1. **Fija la norma del término** y su unidad. Si el texto dice «días calendario», son calendario; si
-   no dice nada, los días son hábiles (Ley 4 de 1913 art. 62).
+   no dice nada, los días son hábiles (Ley 4 de 1913 art. 62). Produce: término, unidad y norma.
 2. **Fija el primer día** según la notificación (`references/notificaciones.md`). En regla general,
-   el término corre desde el día siguiente al de la notificación (CGP art. 118; Ley 2452 art. 324).
+   el término corre desde el día siguiente al de la notificación (CGP art. 118; Ley 2452 art. 324). Produce: hecho inicial y primer día.
 3. **Escoge el calendario** (`references/calendario-judicial.md`):
 
    | Dónde corre | Vacancia 20 dic a 10 ene y Semana Santa | Modo del programa |
@@ -55,7 +97,7 @@ Pregunta solo lo que falte. Sin los tres primeros datos no hay fecha.
    | Entidad en sede administrativa | No hay vacancia judicial | `--modo administrativo` |
 
 4. **Aplica interrupciones, suspensiones y cierres** (`references/reglas-computo.md`).
-5. **Calcula con el programa**, nunca de cabeza:
+5. **Calcula con el programa** `scripts/terminos.py`, nunca de cabeza; produce la fecha y la memoria del cálculo:
 
    ```
    python3 scripts/terminos.py --fecha 2026-12-10 --notificacion estado --dias 10
@@ -73,7 +115,7 @@ Pregunta solo lo que falte. Sin los tres primeros datos no hay fecha.
    de la entrega del aviso, según `--notificacion`.
    Si no puedes ejecutar código, cuenta día por día en una tabla, dilo y pide que se verifique.
 6. **Recalcula por segunda vía** los días excluidos contra el calendario y revisa las notas.
-7. **Entrega** con el formato de abajo.
+7. **Entrega** con el «Formato de salida».
 
 ## Errores frecuentes
 
@@ -111,7 +153,8 @@ VENCE: día, fecha y hora límite ({{horario del despacho}} si no se conoce)
 2. Hecho inicial y forma de notificación [U]
 3. Primer día del término
 4. Calendario aplicado y por qué
-5. Días excluidos, uno por uno, con su motivo
+5. Días excluidos con su motivo (agrupa en rangos los seguidos por la misma causa, p. ej. vacancia)
+   y los días que sí cuentan
 6. Suspensiones, interrupciones y cierres considerados
 7. Otras lecturas posibles y sus fechas (si alguna vence antes, «actúe a más tardar el…»)
 8. Por confirmar: cierres, constancia secretarial, acuse, {{ }}

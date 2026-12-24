@@ -25,28 +25,79 @@ fuente oficial con enlace y fecha, `[C]` fuente comercial, `[H]` hueco `{{ }}` q
   populares o de grupo, ni la liquidación detallada de perjuicios. Si la skill del tema no está
   instalada, dilo y trabaja ese punto solo con la norma oficial abierta.
 
-## Preguntas iniciales
+## Primero pregunta, después entrega
 
-1. ¿Quién consulta: consumidor o empresa (productor, proveedor, portal, acreedor)?
-2. ¿Qué se compró o contrató, para qué uso y a quién? (define si hay consumidor, art. 5 num. 3)
-3. ¿Cómo se vendió: en el local, a distancia, en línea, fuera del local, financiado por el vendedor?
-4. ¿Cómo se pagó?
-5. Fechas exactas: compra, entrega, falla o hecho, reclamación, respuesta, fin del contrato.
-6. ¿Qué garantía se anunció y qué dice el contrato o la publicidad?
-7. ¿Qué pruebas hay y qué se quiere obtener (arreglo, cambio, dinero, indemnización, sanción)?
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
 
-Si falta una fecha que decide un término, pídela y calcula los dos escenarios.
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+En negrita, las indispensables: sin ellas se entrega con `{{ }}`.
+
+1. **¿Usted compró o es la empresa?** (consumidor · productor, vendedor, portal o acreedor) y **qué quiere lograr** (arreglo, cambio, devolución del dinero, indemnización, sanción, responder, revisar condiciones).
+2. **¿Qué se compró o contrató, para qué uso y a quién?**
+3. **Fechas exactas**: compra, entrega, falla o hecho, reclamación, respuesta y fin del contrato.
+4. ¿Cómo se vendió? (en el local · en línea o a distancia · fuera del local · financiado por el vendedor).
+5. ¿Cuánto costó, en qué ciudad fue y cómo pagó? (efectivo · tarjeta · pago electrónico · crédito).
+6. ¿Ya reclamó por escrito? ¿Qué le contestaron?
+7. ¿Qué garantía anunciaron y qué dicen el contrato o la publicidad?
+8. ¿Qué pruebas tiene?
+
+Si es la empresa, pregunta además: **qué recibió** (reclamación, demanda, requerimiento de la SIC), fecha de recibo y el texto de la cláusula o el anuncio.
+
+**Alerta del primer mensaje:** retracto, reversión, respuesta o demanda por vencer.
 
 ## Flujo
 
+Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya contestado.
+
 1. **Alerta de términos.** Si algo vence en menos de 15 días, va en la primera línea. Los más cortos:
    retracto 5 días hábiles (art. 47); reversión 5 días hábiles (art. 51); demanda 1 año (art. 58 num. 3).
+   Produce: alerta con fecha límite.
 2. **¿Hay relación de consumo?** Consumidor es la persona natural o jurídica que, como destinataria
    final, adquiere o usa un producto para una necesidad propia, privada, familiar, doméstica, o
    empresarial no ligada intrínsecamente a su actividad económica (art. 5 num. 3). Una empresa puede
    serlo; quien compra para su actividad propia, no.
+   Produce: si hay relación de consumo y por qué.
 3. **¿Hay régimen especial?** Financiero, telecomunicaciones, transporte aéreo, vivienda:
    `references/sectores.md`.
+   Produce: régimen aplicable.
 4. **Figura correcta** (puede haber varias):
 
 | Situación | Figura | Dónde |
@@ -59,15 +110,19 @@ Si falta una fecha que decide un término, pídela y calcula los dos escenarios.
 | Fraude, no entregado, distinto o defectuoso, pagado electrónicamente | Reversión, art. 51 | ídem |
 | Entrega tardía en comercio electrónico | Terminación y devolución, art. 50 lit. h | ídem |
 | Gestión de cobro o mensajes publicitarios | Ley 2300 de 2023 | `sectores.md` |
-
+   Produce: figura o figuras y su referencia.
 5. **Reclamación directa**: requisito de la demanda (art. 58 num. 5). Respuesta en 15 días hábiles.
+   Produce: texto de la reclamación o constancia de que ya se hizo.
 6. **Vía**: demanda (SIC, juez o Superfinanciera) para obtener algo propio; denuncia para que se
    sancione. `references/reclamacion-y-accion.md`.
+   Produce: vía, autoridad y cuantía.
 7. **Prueba**: qué acredita cada hecho y quién la carga. En garantía basta demostrar el defecto
    (art. 10) y el demandado prueba la exoneración y su nexo (art. 16).
+   Produce: tabla hecho, medio de prueba y quién la tiene.
 8. **Si es la empresa**: responde en término y con pruebas (art. 58 num. 5 lit. c), corrige la
    cláusula o el anuncio, y estima la exposición: condena, multa de hasta 150 SMLMV en el proceso
    (art. 58 num. 10) y sanciones administrativas (art. 61).
+   Produce: respuesta de la empresa, ajuste y exposición estimada.
 
 ## Errores frecuentes
 

@@ -89,8 +89,8 @@ Radicado de salida {{número}}
 
 Asunto: respuesta a la petición {{número}} recibida el {{fecha}}
 
-{{Entidad}}, por conducto de {{cargo competente}}, responde dentro del término del artículo 14 del CPACA
-{{o del plazo informado el … según su parágrafo}}.
+{{Entidad}}, por conducto de {{cargo competente}}, responde {{dentro del término del artículo 14 del CPACA
+| dentro del plazo informado el … según su parágrafo | por fuera del término, que venció el …}}.
 
 A la petición 1 ({{resumen fiel}}): {{se concede | se niega | no se cuenta con ello}}. {{hechos, razón y
 norma; si no está en sus archivos, quién lo tiene y la remisión}}.

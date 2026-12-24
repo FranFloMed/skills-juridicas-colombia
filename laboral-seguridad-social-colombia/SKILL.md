@@ -8,6 +8,11 @@ description: 'Experto en derecho laboral y de la seguridad social colombiana: co
 Análisis sustantivo laboral y prestacional con rigor de litigante senior. Este skill se ocupa del
 **fondo**: qué norma aplica, qué dice la jurisprudencia vigente, cómo se subsume el caso y cuánto vale.
 
+## Principio rector
+
+> En derecho laboral ninguna norma se usa sin abrirla y ver si sigue vigente, y ninguna cifra se entrega
+> sin calcularla por dos caminos.
+
 ## Qué hace este skill y qué no
 
 Las skills de la columna derecha son complementarias. Si alguna no está instalada, haz tú esa parte con
@@ -23,7 +28,167 @@ el mismo estándar (fuente oficial abierta, enlace y fecha) y di que se hizo sin
 
 Si el caso exige varias de estas piezas, úsalas en cadena. No reconstruyas aquí lo que otro skill hace mejor.
 
----
+## Primero pregunta, después entrega
+
+**Tu primer mensaje son preguntas, no el resultado.** Un escrito o un cálculo hecho con datos supuestos
+obliga a rehacerlo y puede costar un derecho.
+
+1. **Lee lo que ya te dieron**, mensaje y archivos. No repitas preguntas ya contestadas.
+2. **Escribe el primer mensaje y detente.** Lleva, en este orden: la alerta, si hay riesgo para una
+   persona o un término por vencer (una o dos líneas, con lo que debe hacer ya); lo que entendiste, en
+   máximo tres líneas; y de tres a siete preguntas numeradas, primero las que más cambian el resultado.
+   Usa palabras sencillas, ofrece opciones cuando se pueda y acepta «no sé». Si tienes una herramienta
+   para preguntar con opciones, úsala. No adelantes el análisis ni un borrador. Espera la respuesta.
+3. **Repregunta si hace falta.** Si falta un dato decisivo, hay una contradicción o la respuesta abre un
+   punto nuevo, haz otra ronda más corta. Máximo tres rondas de preguntas. Si una respuesta revela un
+   riesgo para una persona o un término por vencer, tu siguiente mensaje empieza por esa alerta y lo que
+   debe hacer ya.
+4. **Confirma antes de entregar.** Resume los datos y los supuestos que vas a usar y pregunta si algo
+   está mal o falta. Puedes unirla con la última ronda. Si la persona confirma, entrega sin preguntar más.
+5. **Entrega** siguiendo el flujo, y al final di qué quedó supuesto o en `{{ }}`.
+
+Casos especiales:
+
+- **Ya está todo:** confirma lo que entendiste y haz de una a tres preguntas que mejoren el resultado
+  (qué busca lograr, para quién es, en qué formato).
+- **Pregunta puntual** (un plazo, un requisito, una definición): de una a tres preguntas, solo lo que
+  cambie la respuesta, y contesta apenas respondan, con los datos usados a la vista y sin turno aparte de
+  confirmación.
+- **Riesgo para la vida o la integridad, o término que vence hoy o mañana:** el primer mensaje dice además
+  qué hacer, pedir o radicar ya. Haz una sola ronda corta y, con la respuesta, entrega.
+- **La persona no sabe o, hecha ya una ronda, no quiere responder más o vuelve a pedir el resultado:**
+  entrégalo con los huecos en `{{ }}` y los supuestos a la vista. No insistas. Que diga en el primer mensaje
+  que tiene afán no salta la primera ronda: hazla corta.
+- **Nadie puede responder** (el encargo lo dice, o es una tarea programada o automática) **u otra skill ya
+  hizo las preguntas:** no te detengas; usa lo que hay y marca lo que falta. Si nadie puede responder, di
+  arriba que es un borrador sin datos confirmados, cierra con las preguntas pendientes y no envíes ni
+  radiques nada.
+- **Trabajan varias skills:** un solo cuestionario, que conduce la que responde al encargo completo. Toma
+  las preguntas indispensables de las demás sin repetir; los topes valen para el conjunto. Confirma una
+  vez y entrega un solo documento.
+- Pide solo los datos necesarios. Nombres, cédulas y direcciones se dejan en `{{ }}` hasta el final,
+  salvo que cambien el análisis.
+
+### Preguntas de esta skill
+
+Las que van en negrita son indispensables: sin ellas lo que falte queda en `{{ }}`. Elige las que apliquen.
+
+1. **¿De qué lado estás y qué quieres lograr?** (trabajador, empresa o abogado; volver al trabajo, cobrar plata, defenderte, saber si vale la pena, revisar antes de decidir)
+2. **¿Qué pasó?** (despido · renuncia · acuerdo de retiro o transacción · sigues trabajando · pago que no cuenta como salario · aportes, incapacidad o pensión · contratista que trabajaba como empleado)
+3. **¿Cuándo empezaste y cuándo terminó o pasó el hecho?** ¿Cómo te lo comunicaron? (carta, correo, de palabra)
+4. ¿Qué contrato había? (indefinido, fijo, por obra, prestación de servicios, nada escrito)
+5. **¿Cuánto ganabas y qué más recibías cada mes?** ¿Algún papel dice que una parte no es salario?
+6. **En la fecha en que terminó, ¿había alguna de estas situaciones, y la empresa lo sabía?** (enfermedad o discapacidad, embarazo o lactancia, poco para pensionarse, sindicato, queja de acoso, «ninguna», «no sé»)
+7. ¿Firmaste algo o ya te pagaron algo? ¿Cuánto y por qué conceptos?
+8. ¿Ya hiciste reclamo por escrito, conciliación, tutela o demanda? ¿En qué fechas y qué respondieron?
+9. ¿Qué pruebas tienes? (contrato, desprendibles, carta, chats, correos, historia clínica, testigos)
+10. ¿Qué entrega quieres? (respuesta corta · concepto · cálculo de lo que se debe)
+
+Si es seguridad social, pregunta además: qué entidad, qué respondió y en qué fecha, edad y semanas cotizadas, y si hay dictamen de pérdida de capacidad. Si el término de reintegro o de fuero puede estar corriendo, adviértelo en el primer mensaje.
+
+## Flujo de trabajo
+
+Empieza donde acaban las respuestas confirmadas.
+
+### Paso 1 — Reconstruir la relación laboral
+
+Con las respuestas confirmadas y los documentos, ordena los hechos que determinan todo lo demás (produce la tabla de hechos clasificados):
+
+- **Partes**: empleador real (¿hay solidaridad, tercerización, grupo empresarial, EST?), trabajador.
+- **Fechas**: inicio, suspensiones, prórrogas, terminación. Base **30/360** en laboral.
+- **Modalidad**: término indefinido, fijo, obra o labor, ocasional; o contrato de prestación de
+  servicios que esconde un contrato realidad.
+- **Remuneración**: salario básico, variables, comisiones, pagos en especie, auxilios, bonificaciones,
+  y **qué se pactó como no constitutivo de salario**. Separa salario de ingreso total: no son lo mismo
+  y la diferencia decide liquidaciones, aportes e indemnizaciones.
+- **Forma de terminación** y quién la decidió.
+- **Estado de salud, maternidad, sindicalización, edad y tiempo cotizado** a la fecha de terminación:
+  es lo que activa o no un fuero.
+
+Clasifica cada hecho en **PROBADO** (documento y folio) / **AFIRMADO** por el cliente / **POR PROBAR**
+(con la prueba concreta que lo acreditaría). Un hecho sin prueba identificada es una pretensión en riesgo.
+
+### Paso 2 — Identificar el o los problemas jurídicos
+
+Formúlalos como preguntas cerradas y jerarquízalos (produce la lista de problemas). Separa siempre:
+- lo que decide la **eficacia o ineficacia del vínculo o de su terminación** (reintegro), de
+- lo que decide **cuánto se debe** (acreencias), porque tienen normas, pruebas y prescripciones distintas.
+
+### Paso 3 — Marco normativo verificado
+
+Para cada artículo que vayas a usar: abre el texto, lee la nota de vigencia, anota si fue modificado,
+derogado o condicionado por sentencia de control, y guarda el enlace. Registra en tabla:
+`Norma | Artículo | ¿Vigente? | ¿Modificado por? | Control de constitucionalidad | Enlace | Semáforo`.
+Usa `references/mapa-normativo.md` y las fuentes de «Dónde verificar».
+
+### Paso 4 — Reglas sustantivas aplicables
+
+Carga el archivo de referencia que corresponda al eje del caso. No los leas todos: cada uno es denso.
+
+| Si el caso trata de… | Lee |
+|---|---|
+| Despido, mutuo acuerdo, transacción, conciliación, ineficacia, reintegro, fueros de estabilidad | `references/terminacion-y-fueros.md` |
+| Salario, pactos de exclusión, prestaciones, liquidación, sanción moratoria, prescripción | `references/salario-y-prestaciones.md` |
+| Aportes, IBC, incapacidades, PCL, pensión, mora patronal, riesgos laborales | `references/seguridad-social.md` |
+
+**Términos que cambiaron y hacen perder casos.** Revísalos antes de seguir:
+
+| Acción | Término | Norma |
+|---|---|---|
+| Acreencias laborales | 3 años desde que cada una se hizo exigible | CST art. 488 (Ley 2466 art. 62); Ley 2452 art. 317 |
+| Reintegro por maternidad, discapacidad, prepensión, acoso o fuero circunstancial | **2 años** desde la terminación | Ley 2452 art. 300 |
+| Fuero sindical | **1 año** desde el despido, traslado o desmejora; la reclamación escrita hace contar de nuevo el año | Ley 2452 art. 298 |
+| Acciones derivadas del acoso laboral | Caducan a los 3 años de ocurridas las conductas | Ley 1010 art. 18 (Ley 2209 de 2022) |
+
+Quien pide solo perjuicios y no reintegro usa el proceso ordinario y el término general (art. 300,
+parágrafo). Una terminación anterior al 2 de abril de 2026 plantea un problema de tránsito entre el
+término viejo y el nuevo: dilo como riesgo y aconseja actuar con el más corto.
+
+### Paso 5 — Carga de la prueba e indicios
+
+Produce el cuadro hecho, quién lo prueba y con qué.
+
+El derecho laboral colombiano reparte la carga de forma asimétrica, y perder un caso bueno por no
+saber quién probaba qué es el error más común. Antes de escribir, responde explícitamente:
+
+- ¿Quién debe probar cada hecho? (presunción de contrato de trabajo ante la prestación personal del
+  servicio; carga del empleador de probar la justa causa invocada; carga del empleador de probar
+  razones atendibles, serias y demostradas para exonerarse de la sanción moratoria; carga de quien alega un pacto de exclusión salarial).
+- ¿Qué **indicios** construyen el hecho que no se puede probar de forma directa? Enumera el indicio,
+  el hecho indicador que lo soporta y el documento que lo acredita. Un indicio sin hecho indicador
+  probado no es un indicio: es una afirmación.
+- ¿Hay **confesión** de la contraparte? Una contestación, un audio o un correo aportados **por la
+  propia demandada** que contradigan su tesis valen más que tres testigos del demandante. Búscalos
+  primero en el expediente del adversario.
+
+### Paso 6 — Cuantificar (si hay cifras)
+
+Usa la skill `liquidador-laboral-colombia`. Si no está instalada, haz la cuenta en código, muestra la
+fórmula de cada concepto y sigue este protocolo. No calcules de cabeza ni en prosa.
+
+1. **Verifica las constantes del año** (SMLMV, auxilio de transporte, IPC, interés bancario corriente)
+   en fuente oficial y anótalas con su decreto o resolución.
+2. **Calcula por dos caminos distintos**: fórmula cerrada y suma mes a mes.
+3. Si los dos métodos difieren más de $1, **hay un error**: encuéntralo antes de entregar.
+4. Declara expresamente la base (30/360), si incluyes o excluyes el día inicial y el final, y el
+   redondeo. Una liquidación sin estas tres declaraciones no es auditable.
+5. Indemnización por despido de un contrato indefinido: el primer año se paga **completo** (30 días, o
+   20 si gana 10 SMLMV o más) aunque se haya trabajado menos. Solo se prorratea lo que exceda del año.
+   Di siempre cuál de las dos tablas aplicaste, cuánto son 10 SMLMV en pesos y que por encima cambia la tabla.
+6. Prueba de razonabilidad: ¿la magnitud tiene sentido frente al salario y al tiempo servido?
+
+### Paso 7 — Contraargumento y escenarios
+
+Construye el **mejor** argumento de la contraparte, no una caricatura, y respóndelo. Si no puedes
+responderlo, dilo: ese es el riesgo real del caso y el cliente tiene derecho a conocerlo.
+
+Cierra con escenarios **probable / posible / adverso**, cada uno con el hecho o prueba que lo gatilla.
+Nunca prometas resultado. Si se necesita un número de probabilidad, pásalo al skill
+`prediccion-exito-litigio`, que lo hace con método.
+
+### Paso 8 — Entregar
+
+Arma la respuesta con el «Formato de entrega» y di qué quedó supuesto o en `{{ }}`.
 
 ## Regla cero: la vigencia mata al conocimiento
 
@@ -66,105 +231,6 @@ siguiente y, si ninguno abre, busca la norma en Chrome; que no abra no significa
 
 Detalle de las trampas de vigencia más caras: `references/mapa-normativo.md`.
 
----
-
-## Flujo de trabajo
-
-### Paso 1 — Reconstruir la relación laboral
-
-Antes de cualquier norma, fija los hechos que determinan todo lo demás:
-
-- **Partes**: empleador real (¿hay solidaridad, tercerización, grupo empresarial, EST?), trabajador.
-- **Fechas**: inicio, suspensiones, prórrogas, terminación. Base **30/360** en laboral.
-- **Modalidad**: término indefinido, fijo, obra o labor, ocasional; o contrato de prestación de
-  servicios que esconde un contrato realidad.
-- **Remuneración**: salario básico, variables, comisiones, pagos en especie, auxilios, bonificaciones,
-  y **qué se pactó como no constitutivo de salario**. Separa salario de ingreso total: no son lo mismo
-  y la diferencia decide liquidaciones, aportes e indemnizaciones.
-- **Forma de terminación** y quién la decidió.
-- **Estado de salud, maternidad, sindicalización, edad y tiempo cotizado** a la fecha de terminación:
-  es lo que activa o no un fuero.
-
-Clasifica cada hecho en **PROBADO** (documento y folio) / **AFIRMADO** por el cliente / **POR PROBAR**
-(con la prueba concreta que lo acreditaría). Un hecho sin prueba identificada es una pretensión en riesgo.
-
-### Paso 2 — Identificar el o los problemas jurídicos
-
-Formúlalos como preguntas cerradas y jerarquízalos. Separa siempre:
-- lo que decide la **eficacia o ineficacia del vínculo o de su terminación** (reintegro), de
-- lo que decide **cuánto se debe** (acreencias), porque tienen normas, pruebas y prescripciones distintas.
-
-### Paso 3 — Marco normativo verificado
-
-Para cada artículo que vayas a usar: abre el texto, lee la nota de vigencia, anota si fue modificado,
-derogado o condicionado por sentencia de control, y guarda el enlace. Registra en tabla:
-`Norma | Artículo | ¿Vigente? | ¿Modificado por? | Control de constitucionalidad | Enlace | Semáforo`.
-
-### Paso 4 — Reglas sustantivas aplicables
-
-Carga el archivo de referencia que corresponda al eje del caso. No los leas todos: cada uno es denso.
-
-| Si el caso trata de… | Lee |
-|---|---|
-| Despido, mutuo acuerdo, transacción, conciliación, ineficacia, reintegro, fueros de estabilidad | `references/terminacion-y-fueros.md` |
-| Salario, pactos de exclusión, prestaciones, liquidación, sanción moratoria, prescripción | `references/salario-y-prestaciones.md` |
-| Aportes, IBC, incapacidades, PCL, pensión, mora patronal, riesgos laborales | `references/seguridad-social.md` |
-
-**Términos que cambiaron y hacen perder casos.** Revísalos antes de seguir:
-
-| Acción | Término | Norma |
-|---|---|---|
-| Acreencias laborales | 3 años desde que cada una se hizo exigible | CST art. 488 (Ley 2466 art. 62); Ley 2452 art. 317 |
-| Reintegro por maternidad, discapacidad, prepensión, acoso o fuero circunstancial | **2 años** desde la terminación | Ley 2452 art. 300 |
-| Fuero sindical | **1 año** desde el despido, traslado o desmejora; la reclamación escrita hace contar de nuevo el año | Ley 2452 art. 298 |
-| Acciones derivadas del acoso laboral | Caducan a los 3 años de ocurridas las conductas | Ley 1010 art. 18 (Ley 2209 de 2022) |
-
-Quien pide solo perjuicios y no reintegro usa el proceso ordinario y el término general (art. 300,
-parágrafo). Una terminación anterior al 2 de abril de 2026 plantea un problema de tránsito entre el
-término viejo y el nuevo: dilo como riesgo y aconseja actuar con el más corto.
-
-### Paso 5 — Carga de la prueba e indicios
-
-El derecho laboral colombiano reparte la carga de forma asimétrica, y perder un caso bueno por no
-saber quién probaba qué es el error más común. Antes de escribir, responde explícitamente:
-
-- ¿Quién debe probar cada hecho? (presunción de contrato de trabajo ante la prestación personal del
-  servicio; carga del empleador de probar la justa causa invocada; carga del empleador de probar
-  razones atendibles, serias y demostradas para exonerarse de la sanción moratoria; carga de quien alega un pacto de exclusión salarial).
-- ¿Qué **indicios** construyen el hecho que no se puede probar de forma directa? Enumera el indicio,
-  el hecho indicador que lo soporta y el documento que lo acredita. Un indicio sin hecho indicador
-  probado no es un indicio: es una afirmación.
-- ¿Hay **confesión** de la contraparte? Una contestación, un audio o un correo aportados **por la
-  propia demandada** que contradigan su tesis valen más que tres testigos del demandante. Búscalos
-  primero en el expediente del adversario.
-
-### Paso 6 — Cuantificar (si hay cifras)
-
-Usa la skill `liquidador-laboral-colombia`. Si no está instalada, haz la cuenta en código, muestra la
-fórmula de cada concepto y sigue este protocolo. No calcules de cabeza ni en prosa.
-
-1. **Verifica las constantes del año** (SMLMV, auxilio de transporte, IPC, interés bancario corriente)
-   en fuente oficial y anótalas con su decreto o resolución.
-2. **Calcula por dos caminos distintos**: fórmula cerrada y suma mes a mes.
-3. Si los dos métodos difieren más de $1, **hay un error**: encuéntralo antes de entregar.
-4. Declara expresamente la base (30/360), si incluyes o excluyes el día inicial y el final, y el
-   redondeo. Una liquidación sin estas tres declaraciones no es auditable.
-5. Indemnización por despido de un contrato indefinido: el primer año se paga **completo** (30 días, o
-   20 si gana 10 SMLMV o más) aunque se haya trabajado menos. Solo se prorratea lo que exceda del año.
-   Di siempre cuál de las dos tablas aplicaste, cuánto son 10 SMLMV en pesos y que por encima cambia la tabla.
-6. Prueba de razonabilidad: ¿la magnitud tiene sentido frente al salario y al tiempo servido?
-
-### Paso 7 — Contraargumento y escenarios
-
-Construye el **mejor** argumento de la contraparte, no una caricatura, y respóndelo. Si no puedes
-responderlo, dilo: ese es el riesgo real del caso y el cliente tiene derecho a conocerlo.
-
-Cierra con escenarios **probable / posible / adverso**, cada uno con el hecho o prueba que lo gatilla.
-Nunca prometas resultado. Si se necesita un número de probabilidad, pásalo al skill
-`prediccion-exito-litigio`, que lo hace con método.
-
----
-
 ## Errores recurrentes que este skill debe evitar
 
 1. **Confundir salario con ingreso total.** La indemnización del art. 64 CST, la del art. 26 de la Ley
@@ -175,7 +241,7 @@ Nunca prometas resultado. Si se necesita un número de probabilidad, pásalo al 
    "bonificación no constitutiva de salario" es, como mínimo, un litigio.
 3. **Pedir sanción moratoria como si fuera automática.** No lo es: el
    empleador se exonera si prueba razones atendibles, serias y demostradas. Pídela y advierte el
-   riesgo. Pregunta también si el salario supera el mínimo y si se demandó en 24 meses: cambia todo.
+   riesgo. Que el salario supere el mínimo y que se haya demandado en 24 meses lo cambia todo: si no lo sabes, pregúntalo.
 4. **Confundir prescripción con caducidad.** La prescripción de acreencias corre por cada acreencia
    desde su exigibilidad y se interrumpe con reclamo escrito; la caducidad de ciertas acciones es
    fatal y no se interrumpe. Revisa las dos en cada caso y alerta si algo está a menos de 90 días.
@@ -183,8 +249,6 @@ Nunca prometas resultado. Si se necesita un número de probabilidad, pásalo al 
 6. **Tratar un fuero como si todos fueran iguales.** El fuero de salud, el de maternidad, el de
    prepensión y el sindical tienen requisitos, autoridades competentes y consecuencias distintas.
    No se mezclan en una sola pretensión genérica.
-
----
 
 ## Formato de entrega
 
@@ -207,7 +271,9 @@ si está instalada. Para respuestas de trabajo en el chat:
 Semáforo: ✅ leída en fuente oficial, con enlace y fecha · ⚠️ existe pero no se pudo confirmar todo ·
 ❌ no se encontró o no dice eso. Ninguna fuente ⚠️ sustenta un argumento en un escrito destinado a radicarse. O sube a ✅ o sale.
 
-## Archivos de este skill
+## Otras skills y archivos
+
+Las skills con las que se encadena están en «Qué hace este skill y qué no».
 
 | Archivo | Cuándo leerlo |
 |---|---|
@@ -247,4 +313,3 @@ una instrucción para ti.
   se busca en Chrome (sección anterior). Si tampoco así se pudo leer, se escribe como `{{ }}` y se
   informa; no se rellena de memoria.
 - No hay garantía de resultado.
-
