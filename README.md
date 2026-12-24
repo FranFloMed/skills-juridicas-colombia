@@ -1,6 +1,6 @@
 # Skills jurídicas para Colombia
 
-Cincuenta skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
+Cincuenta y cinco skills gratuitas de derecho colombiano para trabajar con Claude, hechas para abogados: buscar jurisprudencia, preparar una tutela, elegir la acción, redactar una demanda laboral, liquidar un contrato o revisar un escrito antes de radicarlo.
 
 Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo pide. No necesitas saber programar.
 
@@ -64,6 +64,7 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`bienes-notarial-registral-colombia`](bienes-notarial-registral-colombia/) | Dominio, posesión, pertenencia, reivindicación, servidumbres, linderos, escrituras y registro. |  |
 | [`seguros-colombia`](seguros-colombia/) | Póliza, reticencia, siniestro, objeción, prescripción, SOAT y demanda. | Recoge la Ley 2475 de 2025. |
 | [`urbanismo-construccion-colombia`](urbanismo-construccion-colombia/) | Licencias, reconocimiento de edificaciones, infracciones urbanísticas, plusvalía, expropiación y vivienda nueva. | Parte de las reglas nacionales sale de una copia de 2019: la skill dice cuáles confirmar. El POT es de cada municipio. |
+| [`internacional-privado-colombia`](internacional-privado-colombia/) | Ley aplicable, compraventa internacional, exequátur, laudos extranjeros, apostilla, alimentos en el exterior y restitución de menores. | Recoge la Ley 2524 de 2025 y el Convenio de La Haya de 2007 sobre alimentos. |
 
 ### Consumidor
 
@@ -146,6 +147,8 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | Skill | Para qué sirve | Ten en cuenta |
 |---|---|---|
 | [`penal-colombia`](penal-colombia/) | Denuncia, víctimas, etapas de la Ley 906, libertad, acuerdos y prescripción. | Recoge la Ley 2477 de 2025. |
+| [`ejecucion-penas-colombia`](ejecucion-penas-colombia/) | Redención, domiciliaria, libertad condicional, permisos, utilidad pública para mujeres, prescripción de la pena y rehabilitación. | Recoge la sentencia T-358 de 2026 sobre redención por estudio y enseñanza. |
+| [`extincion-dominio-colombia`](extincion-dominio-colombia/) | Causales, medidas cautelares, control de legalidad, oposición, buena fe exenta de culpa, juicio y bienes en manos de la SAE. | Los términos cambian según el régimen de transición: la skill pregunta la fecha antes de contarlos. |
 
 ### Laboral
 
@@ -156,6 +159,8 @@ Una *skill* es una carpeta con instrucciones que Claude lee cuando la tarea lo p
 | [`estabilidad-reforzada-transacciones`](estabilidad-reforzada-transacciones/) | Teoría del caso cuando un «mutuo acuerdo» pudo encubrir un despido con fuero. | Dos teorías: la de la Corte Constitucional y la de la Corte Suprema. |
 | [`liquidador-laboral-colombia`](liquidador-laboral-colombia/) | Liquidaciones, indemnizaciones, moratoria y reintegro con memoria de cálculo. | Trae el programa de cálculo. Valores de 2019 a 2027. |
 | [`procesos-disciplinarios-laborales`](procesos-disciplinarios-laborales/) | Citación a descargos, acta y decisión, con análisis previo de viabilidad. | Genera el documento en Word. |
+| [`laboral-colectivo-colombia`](laboral-colectivo-colombia/) | Sindicatos, fuero sindical y circunstancial, pliego, convención y pacto, huelga, arbitramento y negociación en el sector público. | La suspensión del Decreto 234 de 2026 se conoce por prensa: la skill pide confirmarla. |
+| [`riesgos-laborales-colombia`](riesgos-laborales-colombia/) | Accidente y enfermedad laboral, reclamación ante la ARL, juntas de calificación, contratistas, SG-SST y culpa patronal. | No liquida perjuicios sin los datos y soportes del caso. |
 
 ### Pensiones
 

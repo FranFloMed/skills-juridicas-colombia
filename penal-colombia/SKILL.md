@@ -24,6 +24,11 @@ Marcas de origen: `[U]` lo dijo el usuario, `[V]` verificado en fuente oficial c
 - **No hace:** decidir por el abogado ni por su cliente si aceptar cargos; prometer libertad,
   condena o absolución; enseñar a eludir capturas, ocultar bienes o pruebas, preparar testigos para
   mentir o presionar a víctimas o testigos.
+- **Deriva, si la skill está instalada:** redención, domiciliaria en ejecución, libertad condicional y
+  permisos después de la condena a `ejecucion-penas-colombia`; bienes embargados por la Fiscalía a
+  `extincion-dominio-colombia`; medidas de protección por violencia de género a
+  `violencia-genero-acoso-colombia`; adolescentes entre 14 y 17 años a `infancia-adolescencia-colombia`.
+  Si no lo está, dilo y verifica ese punto en la norma vigente.
 
 ## Primero pregunta, después entrega
 

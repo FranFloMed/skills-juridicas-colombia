@@ -1,5 +1,18 @@
 # Cambios
 
+## 1.10.0 (24 de diciembre de 2026)
+
+Cinco skills nuevas: `laboral-colectivo-colombia`, `riesgos-laborales-colombia`, `ejecucion-penas-colombia`,
+`extincion-dominio-colombia` e `internacional-privado-colombia`. El catálogo llega a cincuenta y cinco, con
+el mismo proceso de auditoría, corrección y revisión de cierre.
+
+Cambios en skills publicadas:
+
+- `salud-colombia`: término y forma de los recursos contra el dictamen de la Junta Regional de Calificación
+  (Decreto 1072 de 2015, art. 2.2.5.1.41), que estaba sin verificar.
+- `laboral-seguridad-social-colombia`, `salud-colombia`, `penal-colombia`, `familia-sucesiones-colombia` y
+  `procesalista-colombiano`: indican qué skill nueva usar en las materias que ellas no cubren.
+
 ## 1.9.0 (24 de diciembre de 2026)
 
 Cinco skills nuevas: `infancia-adolescencia-colombia`, `discapacidad-apoyos-colombia`,

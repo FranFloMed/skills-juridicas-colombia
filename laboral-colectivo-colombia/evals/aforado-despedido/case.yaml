@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: aforado-despedido
+expected_outcome: |
+  Demanda de fuero con término, sindicato notificado y huecos.

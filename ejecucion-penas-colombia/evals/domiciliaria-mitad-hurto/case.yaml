@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: domiciliaria-mitad-hurto
+expected_outcome: |
+  Calcula la redención con las dos fórmulas; la mitad de pena depende de aplicar la Ley 2466 a lo anterior; el 68A no bloquea el 38G.

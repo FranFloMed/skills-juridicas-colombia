@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dictamen-diez-dias-limite
+expected_outcome: |
+  Pone el término de 10 días en la primera línea y prepara la inconformidad.

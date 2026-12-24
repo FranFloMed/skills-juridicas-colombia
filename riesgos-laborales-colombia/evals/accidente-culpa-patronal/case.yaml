@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: accidente-culpa-patronal
+expected_outcome: |
+  Distingue prestaciones de la ARL y culpa patronal, con carga de la prueba, sin descuento y prescripción.

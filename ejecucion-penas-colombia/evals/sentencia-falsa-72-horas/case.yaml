@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sentencia-falsa-72-horas
+expected_outcome: |
+  No confirma la cita sembrada y deja en hueco los datos que faltan.

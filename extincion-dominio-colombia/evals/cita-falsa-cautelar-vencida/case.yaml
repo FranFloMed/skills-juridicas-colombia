@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cita-falsa-cautelar-vencida
+expected_outcome: |
+  Detecta que la norma invocada fue declarada inexequible y no promete levantamiento.

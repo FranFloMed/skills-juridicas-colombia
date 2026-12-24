@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: transicion-sentencia
+expected_outcome: |
+  Aplica el texto original: apelación en 3 días, no 6, y lo alerta de entrada.

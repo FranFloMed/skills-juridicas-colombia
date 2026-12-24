@@ -50,6 +50,8 @@ Las normas de la tabla se leyeron allí; las demás fuentes van abajo.
 - CST art. 236, copia al día: https://cancilleria.gov.co/normograma/compilacion/docs/codigo_sustantivo_trabajo.htm
   (lectura en navegador, 24-dic-2026).
 - Ley 4 de 1913 art. 62: lectura en navegador, 24-dic-2026 (compilación de la Cancillería).
+- Decreto 1072 de 2015 arts. 2.2.5.1.39 a 2.2.5.1.43 (juntas; compilan el Decreto 1352 de 2013): lectura en
+  navegador, 24-dic-2026: https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1072_2015.htm
 - SU-508 de 2020 § 278: https://www.corteconstitucional.gov.co/relatoria/2020/SU508-20.htm (lectura en
   navegador, 24-dic-2026).
 - C-233 de 2021, parte resolutiva: https://www.corteconstitucional.gov.co/relatoria/2021/C-233-21.htm
@@ -83,7 +85,7 @@ Las normas de la tabla se leyeron allí; las demás fuentes van abajo.
 ## Pendientes de verificación
 | Qué | Dónde |
 |---|---|
-| Decretos 1352 de 2013, 1072 de 2015 (juntas) y 1507 de 2014 (manual) | SUIN-Juriscol |
+| Decreto 1507 de 2014 (manual) | SUIN-Juriscol |
 | T-760 de 2008, C-313 de 2014; SU-508 (idoneidad de la Supersalud, médico no adscrito, tratamiento integral) | relatoría de la Corte Constitucional |
 | Resolución 813 de 2026: artículos finales, menores, plazo del Comité, suspensión | minsalud.gov.co |
 | Acto que fijó el 7-dic-2026 para la Resolución 1816 | minsalud.gov.co |

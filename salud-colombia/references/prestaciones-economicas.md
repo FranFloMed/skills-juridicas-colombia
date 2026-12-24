@@ -85,9 +85,12 @@ sentencias que anota la compilación al día.
   Regional es apelable ante la Junta Nacional, que decide en 5 días; contra esas decisiones proceden las
   acciones legales (D.L. 19 de 2012 art. 142) `[V]`. Son días hábiles por regla general (Ley 4 de 1913
   art. 62) `[V]`.
-- **Recursos contra el dictamen de la junta (término y forma):** `{{ Decreto 1352 de 2013 y su
-  compilación en el Decreto 1072 de 2015, sin verificar }}`. Lee la constancia de notificación y radica
-  de inmediato.
+- **Recursos contra el dictamen de la Junta Regional:** reposición, apelación o ambas, ante la misma
+  Junta Regional, dentro de los **10 días** siguientes a la notificación, con los motivos y las pruebas
+  (Decreto 1072 de 2015, art. 2.2.5.1.41) `[V]`. El texto no dice si son hábiles: radica antes de que
+  pasen 10 días calendario. Con la apelación se anexa la consignación de los honorarios de la Junta
+  Nacional, **salvo que recurra el trabajador** (par. 1). Pedir aclaración (3 días hábiles, art.
+  2.2.5.1.40) no reemplaza estos recursos. Si nadie recurre, el dictamen queda en firme (art. 2.2.5.1.43).
 - Manual de calificación: `{{ Decreto 1507 de 2014 y si sigue vigente }}`.
 - Dictamen en firme: la discusión pasa al juez laboral.
 - Qué atacar: origen, porcentaje, fecha de estructuración, diagnósticos omitidos, historia clínica no

@@ -1,6 +1,6 @@
 ---
 name: salud-colombia
-description: 'Derecho a la salud y prestaciones económicas en Colombia: afiliación, traslado y portabilidad; exclusiones y MIPRES; negación o demora de servicios y medicamentos; copagos y sus exenciones; urgencias; historia clínica; PQR, Supersalud y estructura de la tutela en salud; incapacidades, licencias de maternidad y paternidad, pérdida de capacidad laboral y nociones de invalidez; consentimiento informado, voluntad anticipada y salud mental. Se activa con frases como «la EPS me negó», «no me entregan el medicamento», «quién me paga la incapacidad», «no estoy de acuerdo con el dictamen», «me cobran copago», «quiero cambiar de EPS», «no me dan la historia clínica». No da consejo médico. No litiga la tutela completa (tutela-colombia), ni la pensión o el despido (laboral-seguridad-social-colombia), ni la indemnización por daño médico (responsabilidad-civil-colombia).'
+description: 'Derecho a la salud y prestaciones económicas en Colombia: afiliación, traslado y portabilidad; exclusiones y MIPRES; negación o demora de servicios y medicamentos; copagos y sus exenciones; urgencias; historia clínica; PQR, Supersalud y estructura de la tutela en salud; incapacidades, licencias de maternidad y paternidad, pérdida de capacidad laboral y nociones de invalidez; consentimiento informado, voluntad anticipada y salud mental. Se activa con frases como «la EPS me negó», «no me entregan el medicamento», «quién me paga la incapacidad», «no estoy de acuerdo con el dictamen», «me cobran copago», «quiero cambiar de EPS», «no me dan la historia clínica». No da consejo médico. No litiga la tutela completa (tutela-colombia), ni la pensión (pensiones-colombia), la ARL (riesgos-laborales-colombia) o el despido (laboral-seguridad-social-colombia), ni la indemnización por daño médico (responsabilidad-civil-colombia).'
 ---
 
 # Salud en Colombia
@@ -26,8 +26,9 @@ verificado en fuente oficial, `⚠️` leído de forma indirecta o por confirmar
 - No litiga la tutela completa: usa `tutela-colombia`. Si no está instalada, abre el Decreto 2591 de
   1991 y revisa arts. 7, 10, 14, 31 y 37 antes de entregar el escrito. Si la necesitan para
   presentarla ya, entrégala completa y lista para firmar con el modelo B, sin otro cuestionario.
-- Pensión de invalidez, estabilidad y despido: `laboral-seguridad-social-colombia`. Daño por atención
-  médica: `responsabilidad-civil-colombia`. Si no están instaladas, di que ese punto queda fuera y que
+- Pensión de invalidez: `pensiones-colombia`. Accidente o enfermedad laboral, ARL y culpa patronal:
+  `riesgos-laborales-colombia`. Estabilidad y despido: `laboral-seguridad-social-colombia`. Daño por
+  atención médica: `responsabilidad-civil-colombia`. Si no están instaladas, di que ese punto queda fuera y que
   hay que revisarlo en la norma vigente con un abogado; no lo resuelvas de memoria.
 
 ## Primero pregunta, después entrega

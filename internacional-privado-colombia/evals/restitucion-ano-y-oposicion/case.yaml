@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: restitucion-ano-y-oposicion
+expected_outcome: |
+  Aplica la Ley 2524 y el plazo de 3 días.

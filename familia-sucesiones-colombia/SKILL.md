@@ -23,9 +23,12 @@ Marcas de origen: `[U]` lo dijo el usuario, `[V]` verificado en fuente oficial c
 Hace: identifica la vía, el juez o notario, la conciliación previa, los términos, los requisitos y el
 cálculo (cuotas, gananciales, legítimas), y entrega un borrador para que un abogado lo revise.
 
-No hace: adopción; restablecimiento de derechos; apoyos de la Ley 1996 de 2019; defensa o denuncia
-penal; impuestos de la sucesión; matrimonios o sentencias del extranjero más allá de advertirlos. No
-promete resultados.
+No hace: adopción ni restablecimiento de derechos (`infancia-adolescencia-colombia`); apoyos de la Ley
+1996 de 2019 (`discapacidad-apoyos-colombia`); divorcios, sucesiones o alimentos con elemento extranjero
+y restitución internacional de menores, más allá de advertirlos (`internacional-privado-colombia`);
+medidas de protección por violencia (`violencia-genero-acoso-colombia`); defensa o denuncia penal;
+impuestos de la sucesión. Si la skill indicada no está instalada, di que ese punto queda fuera y hay que
+revisarlo en la norma vigente. No promete resultados.
 
 ## Primero pregunta, después entrega
 

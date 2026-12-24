@@ -193,6 +193,9 @@ norma y su marca, desde cuándo se cuenta, la fecha de vencimiento y la alerta.
 - `consultor-juridico-colombiano` para el fondo; `auditoria-legal-normativa` para la revisión final;
   `jurisprudencia-corte-constitucional` y `jurisprudencia-corte-suprema` para cada sentencia;
   `jurisprudencia-consejo-estado` para lo contencioso; `matriz-hechos-pruebas` para la matriz; `demanda-laboral-ley-2452` para lo laboral.
+- Por materia: `acciones-constitucionales-colombia` (popular, de grupo, cumplimiento, hábeas corpus),
+  `conciliacion-arbitraje-colombia` (requisito de procedibilidad y arbitraje), `laboral-colectivo-colombia`
+  (fuero sindical y huelga), `ejecucion-penas-colombia` y `extincion-dominio-colombia`.
 
 Si alguna no está instalada, haz ese paso con la fuente oficial abierta y dilo en la ficha.
 

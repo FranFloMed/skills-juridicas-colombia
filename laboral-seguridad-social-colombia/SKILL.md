@@ -25,6 +25,10 @@ el mismo estándar (fuente oficial abierta, enlace y fecha) y di que se hizo sin
 | Definir qué conceptos proceden y con qué base. | Hacer la cuenta con doble método y memoria → skill `liquidador-laboral-colombia`. |
 | Señalar términos y pretensiones en riesgo. | Auditar un escrito ya redactado → skill `auditoria-legal-normativa`. |
 | Escenarios cualitativos de resultado. | Pronóstico probabilístico cuantificado → skill `prediccion-exito-litigio`. |
+| Ubicar si hay un fuero sindical o un conflicto colectivo. | Sindicatos, fuero, convención, huelga y laudo → skill `laboral-colectivo-colombia`. |
+| Ubicar si hubo accidente o enfermedad laboral. | ARL, juntas de calificación y culpa patronal → skill `riesgos-laborales-colombia`. |
+| Señalar aportes y mora en pensiones. | Vejez, invalidez, sobrevivientes y traslado de régimen → skill `pensiones-colombia`. |
+| Relación individual de trabajo. | Concursos y carrera administrativa → skill `empleo-publico-carrera-colombia`. |
 
 Si el caso exige varias de estas piezas, úsalas en cadena. No reconstruyas aquí lo que otro skill hace mejor.
 
