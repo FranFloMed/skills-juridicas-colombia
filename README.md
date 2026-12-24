@@ -36,6 +36,8 @@ En un plan de equipo o empresa, quien administra la cuenta debe permitir que se 
 
 **En Claude Code:** copia la carpeta de la skill dentro de `~/.claude/skills/`.
 
+**Recomendado:** conecta [Claude en Chrome](https://claude.com/chrome). Muchos sitios oficiales bloquean la lectura automática. Con Chrome, las skills intentan abrir la norma o la sentencia en pantalla para comprobarla. Pide un plan pago de Claude. Sin Chrome también funcionan, pero te dirán qué debes buscar tú.
+
 ## Cuida el secreto profesional
 
 - No pegues nombres, cédulas, datos de salud ni documentos de tus clientes si no tienes autorización para hacerlo. Trabaja con iniciales o con roles («la trabajadora», «la empresa»).

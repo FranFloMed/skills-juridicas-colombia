@@ -117,7 +117,7 @@ Cada entrada es "dónde empezar a buscar", no una cita verificada.
 
 - Un artículo citado sin enlace y sin fecha de consulta **no está verificado**.
 - Si la fuente oficial y una fuente secundaria discrepan, gana la oficial y lo señalas.
-- Si no logras abrir la fuente oficial por una limitación técnica, marca ⚠️ y dilo: no la des por
+- Si no logras abrir la fuente oficial por una limitación técnica, búscala en Chrome. Si tampoco abre, marca ⚠️ y dilo: no la des por
   verificada porque "siempre ha dicho eso".
 - Las reformas no derogan de forma uniforme: un artículo puede estar modificado en un inciso y vigente
   en el resto. Cita el inciso, no solo el artículo.

@@ -43,7 +43,7 @@ Regla base del skill: **lo que no se verifica, no se cita.** Este archivo dice d
 
 ### Advertencia técnica
 Varios de estos buscadores son páginas interactivas y la lectura automática no siempre los abre.
-Estrategia que sí funciona:
+Ábrelos en Chrome y lee en pantalla. Si no tienes navegador:
 1. Buscar en la web el número exacto + corporación + tema (ej.: `"SL1234-2020" Corte Suprema sala laboral`).
 2. Abrir el resultado que apunte a un dominio oficial o a un espejo normativo confiable.
 3. Confirmar en el texto: número, fecha, magistrado ponente, tema y **la tesis exacta** que se le atribuye.
@@ -85,7 +85,7 @@ Para **cada** providencia que se pretenda usar:
 5. **Confirmar vigencia** de la regla: ¿fue superada por una posterior? ¿La norma interpretada sigue viva?
 6. **Registrar** en la tabla de fuentes con enlace y semáforo.
 
-Si en el paso 2, 3 o 4 falla algo → **❌ DESCARTADA**. Si no se logra acceso al texto → **⚠️ NO
+Si en el paso 2, 3 o 4 falla algo → **❌ DESCARTADA**. Si no se logra acceso al texto, ni siquiera en Chrome → **⚠️ NO
 VERIFICADA** y no puede sustentar nada; se declara en "Vacíos de verificación".
 
 ---

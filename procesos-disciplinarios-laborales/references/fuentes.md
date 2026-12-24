@@ -19,4 +19,4 @@ Marca **[V]**: leído en fuente oficial en la fecha indicada. Los PDF de la Rama
 
 ## Retirado por no poderse verificar
 
-SL5264-2018, SL1146-2018, SL2342-2019 y el art. 2.2.2.2.1 del Decreto 1072 de 2015 estaban en una versión anterior. No se pudo abrir su texto oficial, así que no se usan.
+SL5264-2018, SL1146-2018, SL2342-2019 y el art. 2.2.2.2.1 del Decreto 1072 de 2015 estaban en una versión anterior. No se pudo abrir su texto oficial, así que no se usan. Si un caso necesita alguna, búscala en Chrome antes de decidir.
