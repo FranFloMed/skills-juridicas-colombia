@@ -27,7 +27,7 @@ Algunas mencionan otras skills que no están en este repositorio (`matriz-hechos
 
 Estos pasos se comprobaron en el [centro de ayuda de Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) el 24 de diciembre de 2026. Los nombres de los menús pueden cambiar.
 
-1. Entra a [**Releases**](https://github.com/FranFloMed/skills-juridicas-colombia/releases/latest) y descarga el archivo ZIP de la skill que quieras. Hay uno por skill. No lo descomprimas.
+1. Entra a la carpeta [**descargas**](descargas/), abre el ZIP de la skill que quieras y pulsa el botón de descarga (**Download raw file**). Hay uno por skill. No lo descomprimas.
 2. En Claude, abre **Ajustes > Capacidades** y activa la creación de archivos y ejecución de código. Las skills la necesitan.
 3. Abre **Plugins** en la barra lateral, pulsa **Add** y luego **Upload plugin**, y elige el archivo. Si en tu barra lateral dice **Customize**, entra a **Customize > Skills**, pulsa **+**, luego **Create skill**, y elige **Upload a skill**.
 4. Abre una conversación nueva y pide lo que necesitas con tus palabras. Por ejemplo: «Liquida un contrato indefinido del 1 de marzo de 2024 al 30 de septiembre de 2026, con salario de 2.400.000 y despido sin justa causa».
