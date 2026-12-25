@@ -2,7 +2,15 @@
 
 Fuente: Diario Oficial 46.519 (PDF de la biblioteca de la Rama Judicial, ver `fuentes.md`), consultado el 24-12-2026. Extracción automática del PDF: **antes de transcribir un aparte en un escrito, cotéjalo con el PDF**. El texto no trae notas de vigencia.
 
-Condicionamientos vistos en el normograma de Cancillería (sin número de sentencia; verifícalo): art. 29 (un aparte del parágrafo) y art. 34 lit. f, «condicionalmente exequibles».
+Sentencias que cambian su lectura (parte resolutiva leída el 24-12-2026; verifícalas antes de citar):
+
+- Art. 29 num. 1 par.: la excepción de los profesores de «universidades oficiales» comprende también a los de
+  instituciones técnicas profesionales, instituciones universitarias y escuelas tecnológicas oficiales. C-879 de
+  2014, M.P. Jorge Ignacio Pretelt Chaljub. [sentencia](https://www.corteconstitucional.gov.co/relatoria/2014/C-879-14.htm)
+- Art. 29 num. 3: exequible «de una medida de aseguramiento», por los cargos analizados. C-398 de 2011, M.P.
+  Gabriel Eduardo Mendoza Martelo. [sentencia](https://www.corteconstitucional.gov.co/relatoria/2011/C-398-11.htm)
+- Art. 34 lit. f: revelar secretos para evitar un delito, siempre que encaje en la causal del art. 22 num. 4.
+  C-301 de 2012, M.P. Jorge Ignacio Pretelt Chaljub. [sentencia](https://www.corteconstitucional.gov.co/relatoria/2012/C-301-12.htm)
 
 ## Índice
 
@@ -116,7 +124,7 @@ Artículo 33. Son faltas contra la recta y leal realización de la justicia y lo
 
 2. Promover una causa o actuación manifiestamente contraria a derecho.
 
-3. Promover la presentación de varias acciones de tutela respecto de los mismos hechos y derechos, caso en el cual se aplicarán las sanciones previstas en el artículo 38 del Decreto 2591 de 1991.
+3. [Falta del abogado: Ley 1123 de 2007, art. 33 num. 3] Promover la presentación de varias acciones de tutela respecto de los mismos hechos y derechos, caso en el cual se aplicarán las sanciones previstas en el artículo 38 del Decreto 2591 de 1991.
 
 4. Recurrir en sus gestiones profesionales a las amenazas o a las alabanzas a los funcionarios, a sus colaboradores o a los auxiliares de la justicia.
 

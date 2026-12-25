@@ -1,5 +1,24 @@
 # Cambios
 
+## 1.12.2 (24 de diciembre de 2026)
+
+Dos skills corregidas. Cada regla nombra ahora la ley de la que sale, y se revisó la vigencia de los artículos citados;
+lo que no se pudo confirmar está en la tabla «No verificado» de cada `references/fuentes.md`.
+
+`disciplinario-colombia` corrige tres puntos que en versiones anteriores estaban imprecisos:
+
+- Poder preferente de la Comisión Nacional de Disciplina Judicial (Ley 1952 de 2019, art. 239 par. 1): trae sus tres
+  causales y advierte que la C-134 de 2023 declaró inconstitucional uno muy parecido.
+- Recurso de revisión de personas elegidas por voto popular: lo conoce el Consejo de Estado, no los tribunales
+  administrativos.
+- Variación del pliego de cargos (art. 225D): remite al art. 225A, según el Decreto 1656 de 2021, y no al art. 227.
+
+También distingue las reglas de notificación por correo electrónico de cada autoridad y agrega las sentencias que
+condicionan artículos de las Leyes 1123 de 2007 y 1952 de 2019.
+
+`procesos-ejecutivos-colombia` agrega que los animales de compañía y de soporte emocional no se pueden embargar, con sus
+excepciones (Ley 2473 de 2025), y precisa los bienes inembargables y los requisitos de la factura electrónica.
+
 ## 1.12.1 (24 de diciembre de 2026)
 
 Dos skills corregidas para que cada regla de consumo diga de qué ley es, sin tener que buscarlo en otra parte:

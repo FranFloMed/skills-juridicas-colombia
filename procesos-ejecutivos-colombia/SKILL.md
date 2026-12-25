@@ -86,8 +86,8 @@ Si es el deudor, pregunta además: **qué le embargaron**, de qué ingresos vive
 **Si hay insolvencia:** desde la aceptación no se inician ejecutivos **contra el deudor** y se suspenden
 los que están en curso (CGP art. 545 num. 1, texto de la Ley 2445 de 2025). Contra codeudores, fiadores,
 avalistas y terceros garantes los procesos ya iniciados continúan, salvo manifestación en contrario del
-acreedor, y si no se habían iniciado, el acreedor conserva sus derechos: art. 547. No dejes correr su
-prescripción.
+acreedor, y si no se habían iniciado, el acreedor conserva sus derechos (CGP art. 547). No dejes correr
+su prescripción.
 
 ## Flujo
 
@@ -95,38 +95,44 @@ Empieza cuando la persona confirmó sus respuestas; no vuelvas a pedir lo ya con
 
 ### 1. Término, primero
 - Acción cambiaria directa (letra, pagaré): **3 años** desde el vencimiento (C. de Co. art. 789).
-- Regreso del último tenedor: **1 año** (art. 790). Entre obligados de regreso: **6 meses**
-  (art. 791).
-- Cheque: **6 meses** (art. 730), y hay caducidad del art. 729.
-- Acción ejecutiva civil: **5 años** (C.C. art. 2536).
+- Acción de regreso del último tenedor: **1 año** (C. de Co. art. 790). Entre obligados de regreso:
+  **6 meses** (C. de Co. art. 791).
+- Acción del cheque: prescribe en **6 meses** (C. de Co. art. 730), y además puede caducar (C. de Co.
+  art. 729).
+- Acción ejecutiva civil: prescribe en **5 años** (C.C. art. 2536).
 - Si vence en menos de 15 días, va en la primera línea de la respuesta.
 - Detalle, interrupción y renuncia: `references/titulos-valores.md`.
 
 Produce: tabla de términos con fecha de vencimiento.
 
 ### 2. Título
-- Obligación expresa, clara y exigible, en documento que provenga del deudor o de su causante y
-  sea plena prueba contra él, o providencia o documento al que la ley dé mérito (CGP art. 422).
-- Si es título valor, además los requisitos del C. de Co. (art. 621 y los propios).
+- Título ejecutivo: obligación expresa, clara y exigible, en documento que provenga del deudor o de su
+  causante y sea plena prueba contra él, o providencia o documento al que la ley dé mérito (CGP art.
+  422).
+- Si es título valor, además los requisitos comunes (C. de Co. art. 621) y los propios de cada título.
 - Si falta un requisito: no presentes la ejecución a ciegas; evalúa la causa, el declarativo o el
   monitorio.
 
 Produce: lista de requisitos cumple, no cumple o falta.
 
 ### 3. Vía, juez y cuantía
-- Mínima hasta 40 SMLMV, menor hasta 150, mayor por encima, con el salario mínimo vigente al
+- Cuantía mínima hasta 40 SMLMV, menor hasta 150, mayor por encima, con el salario mínimo vigente al
   presentar (CGP art. 25). Confirma el valor en el decreto del año.
-- Juez civil municipal: mínima en única instancia (art. 17) y menor en primera (art. 18); del
-  circuito: mayor (art. 20).
-- Domicilio del demandado o lugar de cumplimiento (art. 28 nums. 1 y 3).
-- Cuantía: pretensiones al presentar la demanda, sin accesorios posteriores (art. 26 num. 1).
+- Juez civil municipal: mínima cuantía en única instancia (CGP art. 17) y menor en primera instancia
+  (CGP art. 18); juez civil del circuito: mayor cuantía (CGP art. 20).
+- Lugar: juez del domicilio del demandado o del lugar de cumplimiento (CGP art. 28 nums. 1 y 3).
+- La cuantía es el valor de las pretensiones al presentar la demanda, sin accesorios posteriores (CGP
+  art. 26 num. 1).
 - La conciliación previa no se exige en ejecutivos (CGP art. 613).
 
 Produce: vía, juez y cuantía.
 
 ### 4. Demanda, cautelas y notificación
-`references/proceso-ejecutivo.md` y `references/medidas-cautelares.md`. Pide las cautelas desde la
-demanda (art. 599) y notifica dentro del año del art. 94: es el error que más créditos pierde.
+Lee `references/proceso-ejecutivo.md` y `references/medidas-cautelares.md`.
+
+- Pide las medidas cautelares desde la presentación de la demanda (CGP art. 599).
+- Notifica el mandamiento al demandado dentro del año siguiente a su notificación al demandante (CGP
+  art. 94): es el error que más créditos pierde.
 
 Produce: demanda, medidas y plan de notificación.
 
@@ -137,9 +143,12 @@ certificación de la Superintendencia Financiera de cada periodo.
 Produce: cuenta de intereses y plan de cobro.
 
 ### 6. Si es el deudor
-`references/defensa-deudor.md`. Dos relojes distintos: **3 días** para reposición (requisitos
-formales del título y excepciones previas: arts. 318, 430 y 442 num. 3) y **10 días** para
-excepciones de mérito (art. 442 num. 1). La reposición interrumpe los 10 días (art. 118).
+Lee `references/defensa-deudor.md`. Son dos relojes distintos:
+
+- **3 días** para la reposición contra el mandamiento, por requisitos formales del título y excepciones
+  previas (CGP arts. 318, 430 y 442 num. 3).
+- **10 días** para las excepciones de mérito (CGP art. 442 num. 1). La reposición interrumpe ese término
+  (CGP art. 118).
 
 Produce: reposición o excepciones con su plazo.
 
@@ -151,16 +160,17 @@ Produce: la respuesta revisada en el «Formato de salida».
 
 ## Errores frecuentes
 
-- Creer que radicar la demanda basta para interrumpir la prescripción (art. 94: notificación del
-  mandamiento dentro del año).
-- Aplicar 3 años al cheque.
-- Alegar en la contestación defectos formales del título que solo caben en reposición (art. 430).
+- Creer que radicar la demanda basta para interrumpir la prescripción: hay que notificar el
+  mandamiento dentro del año (CGP art. 94).
+- Aplicar al cheque los 3 años de la letra y el pagaré: prescribe en 6 meses (C. de Co. art. 730).
+- Alegar en la contestación defectos formales del título que solo caben en reposición (CGP art. 430).
 - Esperar que el juez declare de oficio la prescripción: debe alegarse (C.C. art. 2513).
 - Dividir la tasa efectiva anual entre 12.
 - Aplicar a la factura el plazo anterior de aceptación: hoy son 3 días hábiles (Ley 1676 de 2013,
   art. 86).
-- No decir desde cuándo se usa la cláusula aceleratoria (art. 431).
-- Embargar o dejar embargado el salario mínimo (C.S.T. art. 154; ver excepciones del art. 156).
+- No decir en la demanda desde cuándo se usa la cláusula aceleratoria (CGP art. 431).
+- Embargar o dejar embargado el salario mínimo, salvo las excepciones de cooperativas y alimentos (Código
+  Sustantivo del Trabajo, arts. 154 y 156).
 - Creer que la insolvencia del deudor detiene el cobro a codeudores y avalistas (CGP art. 547).
 
 ## Formato de salida

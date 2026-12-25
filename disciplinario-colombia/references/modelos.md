@@ -45,7 +45,7 @@ VI. Pruebas: {{medio, hecho que prueba, conducencia y pertinencia}}
 VII. Peticiones: {{nulidad | archivo o absolución | en subsidio, ...}}
 Notificaciones: {{ }}   Firma
 ```
-No ofrezcas aceptación de cargos en un borrador sin decisión expresa del investigado (art. 161).
+No ofrezcas aceptación de cargos en un borrador sin decisión expresa del investigado (Ley 1952 de 2019, art. 161).
 
 ## 3. Apelación del fallo
 ```

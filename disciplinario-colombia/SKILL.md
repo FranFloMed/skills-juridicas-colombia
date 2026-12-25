@@ -110,22 +110,26 @@ Produce: alerta con fecha límite o «no calculable».
 Produce: régimen aplicable y referencias que se van a usar.
 
 ### 2. Vigencia en el tiempo
-- El Código General Disciplinario rige desde el 29 de marzo de 2022; la prescripción del art. 33
-  (nueva), desde el 29 de diciembre de 2023 (L. 2094 art. 73).
+- El Código General Disciplinario rige desde el 29 de marzo de 2022; la prescripción nueva (Ley
+  1952 de 2019, art. 33), desde el 29 de diciembre de 2023 (Ley 2094 de 2021, art. 73).
 - Procesos con pliego notificado o audiencia instalada antes de la vigencia siguen por la
-  Ley 734 de 2002 (L. 2094 art. 71).
-- Aplica la favorabilidad (L. 1952 art. 8; L. 1123 art. 7).
+  Ley 734 de 2002 (Ley 2094 de 2021, art. 71).
+- Aplica la favorabilidad (Ley 1952 de 2019 art. 8; Ley 1123 de 2007 art. 7).
 
 Produce: norma vigente para la fecha de los hechos.
 
 ### 3. Competencia
-Quién instruye y quién juzga, y si son distintos (L. 1952 art. 12). Poder preferente de la
-Procuraduría y las personerías (arts. 3 y 86). Si hay duda, tabla en `references/servidores-cgd.md`.
+Quién instruye y quién juzga, y si son distintos.
+
+- El instructor no puede ser el mismo que juzga (Ley 1952 de 2019, art. 12). Poder preferente de la
+  Procuraduría y las personerías (Ley 1952 de 2019, arts. 3 y 86).
+
+Si hay duda, tabla en `references/servidores-cgd.md`.
 
 Produce: autoridad que instruye y que juzga.
 
 ### 4. Extinción
-Antes del fondo, revisa muerte, caducidad y prescripción (L. 1952 arts. 32-33; L. 1123
+Antes del fondo, revisa muerte, caducidad y prescripción (Ley 1952 de 2019 arts. 32-33; Ley 1123 de 2007
 arts. 23-24). Cuenta por cada conducta, con las fechas de consumación, apertura, notificación
 del fallo de primera y de segunda instancia; las que no se tengan van en `{{ }}`.
 
@@ -133,12 +137,12 @@ Produce: cómputo de caducidad y prescripción por conducta.
 
 ### 5. Tipicidad, ilicitud y culpabilidad
 - ¿Qué norma exacta? Deber, prohibición o falta gravísima taxativa. Cita el numeral.
-- Ilicitud: afectación sustancial del deber funcional sin justificación (L. 1952 art. 9);
-  en abogados, antijuridicidad (L. 1123 art. 4).
-- Dolo o culpa; proscrita la responsabilidad objetiva (L. 1952 art. 10).
-- Causales de exclusión (L. 1952 art. 31; L. 1123 art. 22).
-- Prueba: la sanción exige certeza (L. 1952 art. 160; L. 1123 art. 97). La duda favorece
-  (L. 1952 art. 14).
+- Ilicitud: afectación sustancial del deber funcional sin justificación (Ley 1952 de 2019 art. 9);
+  en abogados, antijuridicidad (Ley 1123 de 2007 art. 4).
+- Dolo o culpa; proscrita la responsabilidad objetiva (Ley 1952 de 2019 art. 10).
+- Causales de exclusión (Ley 1952 de 2019 art. 31; Ley 1123 de 2007 art. 22).
+- Prueba: la sanción exige certeza (Ley 1952 de 2019 art. 160; Ley 1123 de 2007 art. 97). La duda favorece
+  (Ley 1952 de 2019 art. 14).
 - Matriz: cargo → hecho → prueba → elemento que la defensa niega.
 
 Produce: matriz cargo, hecho, prueba y defensa.
@@ -157,12 +161,12 @@ Produce: el escrito pedido, con huecos visibles, en el «Formato de salida».
 ## Errores frecuentes
 
 - Aplicar la Ley 734 de 2002 a un proceso que ya va por la Ley 1952.
-- Decir que la prescripción disciplinaria de servidores nunca se interrumpe, o que la de abogados sí: el art. 33 la interrumpe con el fallo de primera instancia; el art. 24 de la Ley 1123 no prevé interrupción.
+- Decir que la prescripción disciplinaria de servidores nunca se interrumpe, o que la de abogados sí: el art. 33 de la Ley 1952 de 2019 la interrumpe con la notificación del fallo de primera instancia; el art. 24 de la Ley 1123 de 2007 no prevé interrupción.
 - Decir que la Procuraduría ejerce funciones jurisdiccionales: la C-030 de 2023 lo declaró inexequible.
 - Demandar de inmediato la sanción de un elegido popularmente sin mirar el recurso extraordinario de revisión automático.
 - Tratar al quejoso como sujeto procesal, o negarle los recursos que sí tiene.
 - Dar 10 días para apelar un fallo verbal o uno de abogado: cada trámite tiene su plazo.
-- Creer que desistir la queja cierra el proceso (L. 1952 art. 32 par.; L. 1123 art. 23 par.).
+- Creer que desistir la queja cierra el proceso (Ley 1952 de 2019 art. 32 par.; Ley 1123 de 2007 art. 23 par.).
 - Citar de memoria una sentencia. En escritos, una cita inexistente es un riesgo disciplinario propio (`references/judicial-e-ia.md`).
 
 ## Formato de salida
@@ -186,7 +190,7 @@ ALERTA DE TÉRMINO: [qué vence y cuándo | "no calculable: falta {{ }}"]
 | `references/procedimiento-cgd.md` | Etapas, juicios, recursos, nulidades, suspensión, revocatoria |
 | `references/eleccion-popular-control.md` | Elegidos popularmente y control judicial |
 | `references/abogados-ley-1123.md` | Sanciones y procedimiento contra abogados |
-| `references/faltas-abogado-texto.md` | Texto de los arts. 28, 29 y 30 a 39 |
+| `references/faltas-abogado-texto.md` | Texto de los arts. 28, 29 y 30 a 39 de la Ley 1123 de 2007 |
 | `references/judicial-e-ia.md` | Jueces, fiscales, citas falsas e IA |
 | `references/modelos.md` | Queja, descargos, recurso |
 | `references/fuentes.md` | Enlaces, fecha y alcance de lo leído |
